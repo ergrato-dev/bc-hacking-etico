@@ -47,3 +47,8 @@
  create mode 100644 bootcamp/semana-01/4-recursos/videos-tutoriales.md
  create mode 100644 bootcamp/semana-01/5-glosario/glosario-semana-01.md
 ✅ Auto-commit realizado: 2025-12-08 17:05:01
+[main 7d54d3b] chore(auto): work in progress snapshot
+ 4 files changed, 668 insertions(+), 26 deletions(-)
+ create mode 100644 bootcamp/semana-02/1-teoria/01-modelo-osi.md
+ create mode 100644 bootcamp/semana-02/1-teoria/02-modelo-tcpip.md
+✅ Auto-commit realizado: 2025-12-08 17:10:02
