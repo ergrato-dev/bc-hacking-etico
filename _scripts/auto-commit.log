@@ -52,3 +52,10 @@
  create mode 100644 bootcamp/semana-02/1-teoria/01-modelo-osi.md
  create mode 100644 bootcamp/semana-02/1-teoria/02-modelo-tcpip.md
 ✅ Auto-commit realizado: 2025-12-08 17:10:02
+[main 85159a8] chore(auto): work in progress snapshot
+ 5 files changed, 1710 insertions(+)
+ create mode 100644 bootcamp/semana-02/1-teoria/03-protocolos-esenciales.md
+ create mode 100644 bootcamp/semana-02/1-teoria/04-direccionamiento-ip.md
+ create mode 100644 bootcamp/semana-02/2-ejercicios/01-comandos-red.md
+ create mode 100644 bootcamp/semana-02/2-ejercicios/02-wireshark-basico.md
+✅ Auto-commit realizado: 2025-12-08 17:15:01
