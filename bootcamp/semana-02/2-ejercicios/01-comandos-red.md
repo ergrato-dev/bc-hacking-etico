@@ -105,11 +105,11 @@ PING 192.168.56.1 (192.168.56.1) 56(84) bytes of data.
 2 packets transmitted, 2 received, 0% packet loss, time 1001ms
 ```
 
-| Campo | Significado |
-|-------|-------------|
-| ttl=64 | Time To Live (Linux típico: 64, Windows: 128) |
-| time | Latencia en milisegundos |
-| packet loss | Porcentaje de paquetes perdidos |
+| Campo       | Significado                                   |
+| ----------- | --------------------------------------------- |
+| ttl=64      | Time To Live (Linux típico: 64, Windows: 128) |
+| time        | Latencia en milisegundos                      |
+| packet loss | Porcentaje de paquetes perdidos               |
 
 ---
 
@@ -271,14 +271,14 @@ ss -tln dport = :80
 
 **Interpretación de flags:**
 
-| Flag | Significado |
-|------|-------------|
-| -t | TCP |
-| -u | UDP |
-| -l | Listening (escuchando) |
-| -n | No resolver nombres (más rápido) |
-| -p | Mostrar proceso (requiere sudo) |
-| -a | Todas las conexiones |
+| Flag | Significado                      |
+| ---- | -------------------------------- |
+| -t   | TCP                              |
+| -u   | UDP                              |
+| -l   | Listening (escuchando)           |
+| -n   | No resolver nombres (más rápido) |
+| -p   | Mostrar proceso (requiere sudo)  |
+| -a   | Todas las conexiones             |
 
 ---
 
@@ -410,6 +410,7 @@ cat /etc/resolv.conf
 ```
 
 **Preguntas:**
+
 1. ¿Cuál es tu IP en la red Host-Only?
 2. ¿Cuál es tu gateway por defecto?
 3. ¿Qué servidor DNS estás usando?
@@ -426,6 +427,7 @@ ping -c 4 google.com        # DNS + Internet
 ```
 
 **Preguntas:**
+
 1. ¿Qué TTL devuelve cada destino?
 2. ¿Cuál tiene mayor latencia?
 

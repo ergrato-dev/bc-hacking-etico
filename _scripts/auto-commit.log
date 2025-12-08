@@ -59,3 +59,8 @@
  create mode 100644 bootcamp/semana-02/2-ejercicios/01-comandos-red.md
  create mode 100644 bootcamp/semana-02/2-ejercicios/02-wireshark-basico.md
 ✅ Auto-commit realizado: 2025-12-08 17:15:01
+[main 41fb81c] chore(auto): work in progress snapshot
+ 3 files changed, 821 insertions(+)
+ create mode 100644 bootcamp/semana-02/2-ejercicios/03-analisis-trafico.md
+ create mode 100644 bootcamp/semana-02/2-ejercicios/04-dns-en-accion.md
+✅ Auto-commit realizado: 2025-12-08 17:20:00

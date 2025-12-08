@@ -137,6 +137,7 @@ curl http://192.168.56.20/mutillidae/
 ### Analizar Request y Response
 
 **Request HTTP:**
+
 ```
 GET / HTTP/1.1
 Host: 192.168.56.20
@@ -145,6 +146,7 @@ Accept: */*
 ```
 
 **Response HTTP:**
+
 ```
 HTTP/1.1 200 OK
 Date: Sun, 08 Dec 2025 12:00:00 GMT
@@ -155,12 +157,12 @@ Content-Type: text/html
 
 ### Información Útil
 
-| Campo | Valor de Ejemplo | Utilidad |
-|-------|------------------|----------|
-| Server | Apache/2.2.8 | Versión para buscar exploits |
-| X-Powered-By | PHP/5.2.4 | Tecnología backend |
-| Set-Cookie | PHPSESSID=... | Tokens de sesión |
-| Content-Type | text/html | Tipo de contenido |
+| Campo        | Valor de Ejemplo | Utilidad                     |
+| ------------ | ---------------- | ---------------------------- |
+| Server       | Apache/2.2.8     | Versión para buscar exploits |
+| X-Powered-By | PHP/5.2.4        | Tecnología backend           |
+| Set-Cookie   | PHPSESSID=...    | Tokens de sesión             |
+| Content-Type | text/html        | Tipo de contenido            |
 
 ---
 
@@ -282,6 +284,7 @@ nmap -sT 192.168.56.20 -p 21-25
 ### Identificar el Patrón
 
 **Puerto Abierto:**
+
 ```
 → SYN
 ← SYN-ACK    ✓ Puerto abierto
@@ -290,12 +293,14 @@ nmap -sT 192.168.56.20 -p 21-25
 ```
 
 **Puerto Cerrado:**
+
 ```
 → SYN
 ← RST-ACK    ✗ Puerto cerrado
 ```
 
 **Filtro para ver solo SYN:**
+
 ```
 tcp.flags.syn == 1 and tcp.flags.ack == 0
 ```
@@ -336,6 +341,7 @@ nmap -sT 192.168.56.20 -p 22,80
 
 3. **Detén la captura**
 4. **Identifica cada tipo de tráfico** usando filtros:
+
    - ICMP (ping)
    - HTTP
    - FTP (busca credenciales)

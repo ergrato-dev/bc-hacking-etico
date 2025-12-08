@@ -98,11 +98,11 @@ Aplicaciones > Sniffing & Spoofing > Wireshark
 
 ### Paneles Principales
 
-| Panel | Contenido | Uso |
-|-------|-----------|-----|
-| **Lista de paquetes** | Todos los paquetes capturados | Vista general |
-| **Detalles** | Estructura del paquete seleccionado | Análisis por capas |
-| **Bytes** | Datos en hexadecimal y ASCII | Ver contenido raw |
+| Panel                 | Contenido                           | Uso                |
+| --------------------- | ----------------------------------- | ------------------ |
+| **Lista de paquetes** | Todos los paquetes capturados       | Vista general      |
+| **Detalles**          | Estructura del paquete seleccionado | Análisis por capas |
+| **Bytes**             | Datos en hexadecimal y ASCII        | Ver contenido raw  |
 
 ---
 
@@ -166,47 +166,47 @@ protocolo.campo operador valor
 
 ### Filtros por Protocolo
 
-| Filtro | Descripción |
-|--------|-------------|
-| `tcp` | Solo paquetes TCP |
-| `udp` | Solo paquetes UDP |
+| Filtro | Descripción               |
+| ------ | ------------------------- |
+| `tcp`  | Solo paquetes TCP         |
+| `udp`  | Solo paquetes UDP         |
 | `icmp` | Solo paquetes ICMP (ping) |
-| `http` | Solo tráfico HTTP |
-| `dns` | Solo consultas DNS |
-| `arp` | Solo paquetes ARP |
-| `ssh` | Solo tráfico SSH |
-| `ftp` | Solo tráfico FTP |
-| `smtp` | Solo correo saliente |
-| `tls` | Solo tráfico TLS/SSL |
+| `http` | Solo tráfico HTTP         |
+| `dns`  | Solo consultas DNS        |
+| `arp`  | Solo paquetes ARP         |
+| `ssh`  | Solo tráfico SSH          |
+| `ftp`  | Solo tráfico FTP          |
+| `smtp` | Solo correo saliente      |
+| `tls`  | Solo tráfico TLS/SSL      |
 
 ### Filtros por IP
 
-| Filtro | Descripción |
-|--------|-------------|
-| `ip.addr == 192.168.1.1` | Origen O destino es esa IP |
-| `ip.src == 192.168.1.1` | Origen es esa IP |
-| `ip.dst == 192.168.1.1` | Destino es esa IP |
-| `ip.addr == 192.168.1.0/24` | Toda la subred |
+| Filtro                      | Descripción                |
+| --------------------------- | -------------------------- |
+| `ip.addr == 192.168.1.1`    | Origen O destino es esa IP |
+| `ip.src == 192.168.1.1`     | Origen es esa IP           |
+| `ip.dst == 192.168.1.1`     | Destino es esa IP          |
+| `ip.addr == 192.168.1.0/24` | Toda la subred             |
 
 ### Filtros por Puerto
 
-| Filtro | Descripción |
-|--------|-------------|
-| `tcp.port == 80` | Puerto TCP 80 (origen o destino) |
-| `tcp.srcport == 443` | Puerto origen 443 |
-| `tcp.dstport == 22` | Puerto destino 22 |
-| `udp.port == 53` | Puerto UDP 53 (DNS) |
+| Filtro               | Descripción                      |
+| -------------------- | -------------------------------- |
+| `tcp.port == 80`     | Puerto TCP 80 (origen o destino) |
+| `tcp.srcport == 443` | Puerto origen 443                |
+| `tcp.dstport == 22`  | Puerto destino 22                |
+| `udp.port == 53`     | Puerto UDP 53 (DNS)              |
 
 ### Filtros Combinados
 
-| Filtro | Descripción |
-|--------|-------------|
-| `ip.addr == 192.168.1.1 and tcp` | IP específica Y TCP |
-| `http or dns` | HTTP O DNS |
-| `tcp.port == 80 and ip.src == 192.168.1.1` | Combinación |
-| `!(arp or icmp)` | Todo excepto ARP e ICMP |
-| `http.request` | Solo peticiones HTTP |
-| `http.response` | Solo respuestas HTTP |
+| Filtro                                     | Descripción             |
+| ------------------------------------------ | ----------------------- |
+| `ip.addr == 192.168.1.1 and tcp`           | IP específica Y TCP     |
+| `http or dns`                              | HTTP O DNS              |
+| `tcp.port == 80 and ip.src == 192.168.1.1` | Combinación             |
+| `!(arp or icmp)`                           | Todo excepto ARP e ICMP |
+| `http.request`                             | Solo peticiones HTTP    |
+| `http.response`                            | Solo respuestas HTTP    |
 
 ### Filtros Útiles para Hacking
 
@@ -235,14 +235,14 @@ tcp.flags.reset == 1                          # Conexiones rechazadas
 
 Wireshark colorea automáticamente según el protocolo:
 
-| Color | Protocolo/Estado |
-|-------|------------------|
-| Verde claro | HTTP |
-| Azul claro | TCP |
-| Azul oscuro | UDP |
-| Negro | Errores TCP |
-| Rojo | Errores |
-| Amarillo | SMB/CIFS |
+| Color       | Protocolo/Estado |
+| ----------- | ---------------- |
+| Verde claro | HTTP             |
+| Azul claro  | TCP              |
+| Azul oscuro | UDP              |
+| Negro       | Errores TCP      |
+| Rojo        | Errores          |
+| Amarillo    | SMB/CIFS         |
 
 Puedes personalizar: `Vista > Reglas de coloreado`
 
@@ -297,6 +297,7 @@ ping -c 5 192.168.56.1
 ```
 
 **Analizar:**
+
 - ¿Cuántos paquetes Echo Request?
 - ¿Cuántos Echo Reply?
 - ¿Cuál es el TTL?
@@ -315,6 +316,7 @@ nslookup twitter.com
 ```
 
 **Analizar:**
+
 - ¿Qué tipo de queries se envían?
 - ¿Qué IPs devuelve cada dominio?
 - ¿A qué servidor DNS se consulta?
@@ -332,6 +334,7 @@ curl http://httpbin.org/get
 ```
 
 **Analizar:**
+
 - ¿Qué método HTTP se usa?
 - ¿Qué User-Agent envía curl?
 - ¿Cuál es el código de respuesta?
@@ -386,13 +389,13 @@ wireshark captura-tcpdump.pcap &
 
 ## 📋 Atajos de Teclado
 
-| Atajo | Acción |
-|-------|--------|
-| Ctrl + E | Iniciar/Detener captura |
-| Ctrl + F | Buscar paquete |
-| Ctrl + G | Ir a paquete número |
-| Ctrl + Shift + O | Exportar objetos |
-| / | Aplicar filtro rápido |
+| Atajo            | Acción                  |
+| ---------------- | ----------------------- |
+| Ctrl + E         | Iniciar/Detener captura |
+| Ctrl + F         | Buscar paquete          |
+| Ctrl + G         | Ir a paquete número     |
+| Ctrl + Shift + O | Exportar objetos        |
+| /                | Aplicar filtro rápido   |
 
 ---
 

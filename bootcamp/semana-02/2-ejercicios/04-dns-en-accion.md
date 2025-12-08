@@ -12,16 +12,16 @@ Entender el funcionamiento de DNS a través de ejercicios prácticos de resoluci
 
 ## 📚 Recordatorio: Tipos de Registros DNS
 
-| Tipo | Función | Ejemplo |
-|------|---------|---------|
-| A | IPv4 | example.com → 93.184.216.34 |
-| AAAA | IPv6 | example.com → 2606:2800:220:1:... |
-| CNAME | Alias | www → example.com |
-| MX | Servidor de correo | mail.example.com |
-| NS | Servidor de nombres | ns1.example.com |
-| TXT | Texto/verificación | SPF, DKIM, verificaciones |
-| SOA | Autoridad de zona | Info del dominio |
-| PTR | Reverso (IP→nombre) | 34.216.184.93 → example.com |
+| Tipo  | Función             | Ejemplo                           |
+| ----- | ------------------- | --------------------------------- |
+| A     | IPv4                | example.com → 93.184.216.34       |
+| AAAA  | IPv6                | example.com → 2606:2800:220:1:... |
+| CNAME | Alias               | www → example.com                 |
+| MX    | Servidor de correo  | mail.example.com                  |
+| NS    | Servidor de nombres | ns1.example.com                   |
+| TXT   | Texto/verificación  | SPF, DKIM, verificaciones         |
+| SOA   | Autoridad de zona   | Info del dominio                  |
+| PTR   | Reverso (IP→nombre) | 34.216.184.93 → example.com       |
 
 ---
 
