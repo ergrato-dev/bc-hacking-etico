@@ -137,3 +137,23 @@
 [main 6c14dbf] chore(auto): work in progress snapshot
  2 files changed, 144 insertions(+), 103 deletions(-)
 ✅ Auto-commit realizado: 2025-12-08 18:35:02
+[main cff9714] chore(auto): work in progress snapshot
+ 31 files changed, 244 insertions(+), 217 deletions(-)
+ rename bootcamp/semana-01/0-assets/{tipos-hackers.svg => 01-tipos-hackers.svg} (100%)
+ rename bootcamp/semana-01/0-assets/{pilares-hacking-etico.svg => 02-pilares-hacking-etico.svg} (100%)
+ rename bootcamp/semana-01/0-assets/{metodologias-pentest.svg => 03-metodologias-pentest.svg} (100%)
+ rename bootcamp/semana-01/0-assets/{ciclo-pentesting.svg => 04-ciclo-pentesting.svg} (100%)
+ rename bootcamp/semana-01/0-assets/{documento-autorizacion.svg => 05-documento-autorizacion.svg} (100%)
+ rename bootcamp/semana-01/0-assets/{arquitectura-laboratorio.svg => 06-arquitectura-laboratorio.svg} (100%)
+ rename bootcamp/semana-02/0-assets/{modelo-osi-capas.svg => 01-modelo-osi-capas.svg} (100%)
+ rename bootcamp/semana-02/0-assets/{osi-vs-tcpip.svg => 02-osi-vs-tcpip.svg} (100%)
+ rename bootcamp/semana-02/0-assets/{protocolos-red.svg => 03-protocolos-red.svg} (100%)
+ rename bootcamp/semana-02/0-assets/{tcp-handshake.svg => 04-tcp-handshake.svg} (100%)
+ rename bootcamp/semana-02/0-assets/{direccionamiento-ip.svg => 05-direccionamiento-ip.svg} (100%)
+ rename bootcamp/semana-02/0-assets/{dns-resolucion.svg => 06-dns-resolucion.svg} (100%)
+ create mode 100644 bootcamp/semana-03/0-assets/01-linux-filesystem.svg
+ rename bootcamp/semana-03/0-assets/{linux-permisos.svg => 02-linux-permisos.svg} (100%)
+ rename bootcamp/semana-03/0-assets/{comandos-linux.svg => 03-comandos-linux.svg} (100%)
+ rename bootcamp/semana-03/0-assets/{admin-sistema.svg => 04-admin-sistema.svg} (100%)
+ delete mode 100644 bootcamp/semana-03/0-assets/linux-filesystem.svg
+✅ Auto-commit realizado: 2025-12-08 18:40:00
