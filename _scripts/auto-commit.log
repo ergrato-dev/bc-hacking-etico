@@ -101,3 +101,7 @@
  create mode 100644 bootcamp/semana-03/2-ejercicios/03-busqueda-filtrado.md
  create mode 100644 bootcamp/semana-03/2-ejercicios/04-scripting-bash.md
 ✅ Auto-commit realizado: 2025-12-08 17:50:00
+[main 4b1d59c] chore(auto): work in progress snapshot
+ 3 files changed, 608 insertions(+)
+ create mode 100644 bootcamp/semana-03/3-proyecto/proyecto-entorno-pentesting.md
+✅ Auto-commit realizado: 2025-12-08 17:55:04
