@@ -112,3 +112,10 @@
  create mode 100644 bootcamp/semana-03/4-recursos/03-herramientas.md
  create mode 100644 bootcamp/semana-03/5-glosario/glosario-linux.md
 ✅ Auto-commit realizado: 2025-12-08 18:00:00
+[main 04118fd] chore(auto): work in progress snapshot
+ 10 files changed, 841 insertions(+), 117 deletions(-)
+ create mode 100644 bootcamp/semana-03/0-assets/admin-sistema.svg
+ create mode 100644 bootcamp/semana-03/0-assets/comandos-linux.svg
+ create mode 100644 bootcamp/semana-03/0-assets/linux-filesystem.svg
+ create mode 100644 bootcamp/semana-03/0-assets/linux-permisos.svg
+✅ Auto-commit realizado: 2025-12-08 18:05:00
