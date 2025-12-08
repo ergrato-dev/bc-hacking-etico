@@ -6,14 +6,15 @@
 
 **Descripción:** Analizador de protocolos de red con interfaz gráfica.
 
-| Información | Detalle |
-|-------------|---------|
-| **Sitio Oficial** | [wireshark.org](https://www.wireshark.org/) |
-| **Documentación** | [docs.wireshark.org](https://www.wireshark.org/docs/) |
-| **Instalación Kali** | Pre-instalado |
-| **Alternativas** | tshark (CLI), tcpdump |
+| Información          | Detalle                                               |
+| -------------------- | ----------------------------------------------------- |
+| **Sitio Oficial**    | [wireshark.org](https://www.wireshark.org/)           |
+| **Documentación**    | [docs.wireshark.org](https://www.wireshark.org/docs/) |
+| **Instalación Kali** | Pre-instalado                                         |
+| **Alternativas**     | tshark (CLI), tcpdump                                 |
 
 **Instalación:**
+
 ```bash
 # Ya incluido en Kali Linux
 # En otras distribuciones:
@@ -21,6 +22,7 @@ sudo apt install wireshark
 ```
 
 **Uso Básico:**
+
 ```bash
 # Iniciar interfaz gráfica
 wireshark
@@ -38,14 +40,15 @@ wireshark -i eth0 -w captura.pcapng
 
 **Descripción:** Escáner de red y auditoría de seguridad.
 
-| Información | Detalle |
-|-------------|---------|
-| **Sitio Oficial** | [nmap.org](https://nmap.org/) |
-| **Documentación** | [nmap.org/book](https://nmap.org/book/) |
-| **Instalación Kali** | Pre-instalado |
-| **GUI** | Zenmap |
+| Información          | Detalle                                 |
+| -------------------- | --------------------------------------- |
+| **Sitio Oficial**    | [nmap.org](https://nmap.org/)           |
+| **Documentación**    | [nmap.org/book](https://nmap.org/book/) |
+| **Instalación Kali** | Pre-instalado                           |
+| **GUI**              | Zenmap                                  |
 
 **Instalación:**
+
 ```bash
 # Ya incluido en Kali Linux
 # En otras distribuciones:
@@ -53,6 +56,7 @@ sudo apt install nmap
 ```
 
 **Uso Básico:**
+
 ```bash
 # Descubrimiento de hosts
 nmap -sn 192.168.1.0/24
@@ -73,13 +77,14 @@ nmap -A 192.168.1.1
 
 **Descripción:** Capturador de paquetes en línea de comandos.
 
-| Información | Detalle |
-|-------------|---------|
-| **Documentación** | `man tcpdump` |
-| **Instalación Kali** | Pre-instalado |
-| **Ventaja** | Ligero, ideal para servidores |
+| Información          | Detalle                       |
+| -------------------- | ----------------------------- |
+| **Documentación**    | `man tcpdump`                 |
+| **Instalación Kali** | Pre-instalado                 |
+| **Ventaja**          | Ligero, ideal para servidores |
 
 **Uso Básico:**
+
 ```bash
 # Capturar todo en una interfaz
 sudo tcpdump -i eth0
@@ -100,12 +105,13 @@ sudo tcpdump -i eth0 port 80
 
 **Descripción:** "Navaja suiza" de redes - cliente/servidor TCP/UDP.
 
-| Información | Detalle |
-|-------------|---------|
-| **Instalación Kali** | Pre-instalado |
-| **Variantes** | netcat-traditional, netcat-openbsd, ncat |
+| Información          | Detalle                                  |
+| -------------------- | ---------------------------------------- |
+| **Instalación Kali** | Pre-instalado                            |
+| **Variantes**        | netcat-traditional, netcat-openbsd, ncat |
 
 **Uso Básico:**
+
 ```bash
 # Cliente - conectar a puerto
 nc 192.168.1.1 80
@@ -181,10 +187,10 @@ host -t mx google.com
 
 **Descripción:** Enumeración DNS automatizada.
 
-| Información | Detalle |
-|-------------|---------|
-| **Instalación Kali** | Pre-instalado |
-| **Repositorio** | [github.com/darkoperator/dnsrecon](https://github.com/darkoperator/dnsrecon) |
+| Información          | Detalle                                                                      |
+| -------------------- | ---------------------------------------------------------------------------- |
+| **Instalación Kali** | Pre-instalado                                                                |
+| **Repositorio**      | [github.com/darkoperator/dnsrecon](https://github.com/darkoperator/dnsrecon) |
 
 ```bash
 # Instalación
@@ -283,27 +289,27 @@ sudo apt install whois
 
 ## 📋 Resumen de Herramientas
 
-| Herramienta | Función Principal | Comando Ejemplo |
-|-------------|-------------------|-----------------|
-| Wireshark | Análisis de paquetes GUI | `wireshark -i eth0` |
-| tcpdump | Captura de paquetes CLI | `tcpdump -i eth0` |
-| nmap | Escaneo de puertos/hosts | `nmap -sV target` |
-| netcat | Cliente/servidor TCP/UDP | `nc -lvp 4444` |
-| dig | Consultas DNS | `dig +short domain` |
-| dnsrecon | Enumeración DNS | `dnsrecon -d domain` |
-| ip | Configuración de red | `ip addr show` |
-| ss | Estado de conexiones | `ss -tlnp` |
+| Herramienta | Función Principal        | Comando Ejemplo      |
+| ----------- | ------------------------ | -------------------- |
+| Wireshark   | Análisis de paquetes GUI | `wireshark -i eth0`  |
+| tcpdump     | Captura de paquetes CLI  | `tcpdump -i eth0`    |
+| nmap        | Escaneo de puertos/hosts | `nmap -sV target`    |
+| netcat      | Cliente/servidor TCP/UDP | `nc -lvp 4444`       |
+| dig         | Consultas DNS            | `dig +short domain`  |
+| dnsrecon    | Enumeración DNS          | `dnsrecon -d domain` |
+| ip          | Configuración de red     | `ip addr show`       |
+| ss          | Estado de conexiones     | `ss -tlnp`           |
 
 ---
 
 ## 🔗 Enlaces de Descarga
 
-| Herramienta | Link |
-|-------------|------|
-| Wireshark | [wireshark.org/download](https://www.wireshark.org/download.html) |
-| Nmap | [nmap.org/download](https://nmap.org/download.html) |
-| Kali Linux | [kali.org/get-kali](https://www.kali.org/get-kali/) |
-| SecLists | [github.com/danielmiessler/SecLists](https://github.com/danielmiessler/SecLists) |
+| Herramienta | Link                                                                             |
+| ----------- | -------------------------------------------------------------------------------- |
+| Wireshark   | [wireshark.org/download](https://www.wireshark.org/download.html)                |
+| Nmap        | [nmap.org/download](https://nmap.org/download.html)                              |
+| Kali Linux  | [kali.org/get-kali](https://www.kali.org/get-kali/)                              |
+| SecLists    | [github.com/danielmiessler/SecLists](https://github.com/danielmiessler/SecLists) |
 
 ---
 

@@ -68,3 +68,10 @@
  6 files changed, 566 insertions(+), 80 deletions(-)
  create mode 100644 bootcamp/semana-02/3-proyecto/proyecto-analisis-red.md
 ✅ Auto-commit realizado: 2025-12-08 17:25:02
+[main 241f3c2] chore(auto): work in progress snapshot
+ 5 files changed, 898 insertions(+)
+ create mode 100644 bootcamp/semana-02/4-recursos/01-lecturas.md
+ create mode 100644 bootcamp/semana-02/4-recursos/02-videos.md
+ create mode 100644 bootcamp/semana-02/4-recursos/03-herramientas.md
+ create mode 100644 bootcamp/semana-02/5-glosario/glosario-redes.md
+✅ Auto-commit realizado: 2025-12-08 17:30:00

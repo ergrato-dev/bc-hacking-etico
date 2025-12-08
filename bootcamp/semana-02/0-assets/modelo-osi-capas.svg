@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500">
+  <defs>
+    <style>
+      .bg { fill: #1a1a2e; }
+      .layer { stroke: #4ecca3; stroke-width: 2; fill: none; }
+      .layer-fill { fill-opacity: 0.1; fill: #4ecca3; }
+      .text-main { fill: #e0e0e0; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; }
+      .text-num { fill: #4ecca3; font-family: Arial, sans-serif; font-size: 16px; font-weight: bold; }
+      .text-desc { fill: #888; font-family: Arial, sans-serif; font-size: 11px; }
+      .title { fill: #4ecca3; font-family: Arial, sans-serif; font-size: 18px; font-weight: bold; }
+      .bracket { stroke: #ff6b6b; stroke-width: 2; fill: none; }
+      .bracket-text { fill: #ff6b6b; font-family: Arial, sans-serif; font-size: 12px; font-weight: bold; }
+    </style>
+  </defs>
+  
+  <!-- Background -->
+  <rect class="bg" width="400" height="500"/>
+  
+  <!-- Title -->
+  <text class="title" x="200" y="35" text-anchor="middle">MODELO OSI - 7 CAPAS</text>
+  
+  <!-- Layer 7 - Application -->
+  <rect class="layer layer-fill" x="60" y="55" width="220" height="45" rx="5"/>
+  <text class="text-num" x="30" y="82">7</text>
+  <text class="text-main" x="170" y="75" text-anchor="middle">APLICACIÓN</text>
+  <text class="text-desc" x="170" y="92" text-anchor="middle">HTTP, FTP, DNS, SSH</text>
+  
+  <!-- Layer 6 - Presentation -->
+  <rect class="layer layer-fill" x="60" y="105" width="220" height="45" rx="5"/>
+  <text class="text-num" x="30" y="132">6</text>
+  <text class="text-main" x="170" y="125" text-anchor="middle">PRESENTACIÓN</text>
+  <text class="text-desc" x="170" y="142" text-anchor="middle">SSL/TLS, JPEG, ASCII</text>
+  
+  <!-- Layer 5 - Session -->
+  <rect class="layer layer-fill" x="60" y="155" width="220" height="45" rx="5"/>
+  <text class="text-num" x="30" y="182">5</text>
+  <text class="text-main" x="170" y="175" text-anchor="middle">SESIÓN</text>
+  <text class="text-desc" x="170" y="192" text-anchor="middle">NetBIOS, RPC</text>
+  
+  <!-- Layer 4 - Transport -->
+  <rect class="layer layer-fill" x="60" y="205" width="220" height="45" rx="5"/>
+  <text class="text-num" x="30" y="232">4</text>
+  <text class="text-main" x="170" y="225" text-anchor="middle">TRANSPORTE</text>
+  <text class="text-desc" x="170" y="242" text-anchor="middle">TCP, UDP</text>
+  
+  <!-- Layer 3 - Network -->
+  <rect class="layer layer-fill" x="60" y="255" width="220" height="45" rx="5"/>
+  <text class="text-num" x="30" y="282">3</text>
+  <text class="text-main" x="170" y="275" text-anchor="middle">RED</text>
+  <text class="text-desc" x="170" y="292" text-anchor="middle">IP, ICMP, ARP</text>
+  
+  <!-- Layer 2 - Data Link -->
+  <rect class="layer layer-fill" x="60" y="305" width="220" height="45" rx="5"/>
+  <text class="text-num" x="30" y="332">2</text>
+  <text class="text-main" x="170" y="325" text-anchor="middle">ENLACE DE DATOS</text>
+  <text class="text-desc" x="170" y="342" text-anchor="middle">Ethernet, MAC, Switch</text>
+  
+  <!-- Layer 1 - Physical -->
+  <rect class="layer layer-fill" x="60" y="355" width="220" height="45" rx="5"/>
+  <text class="text-num" x="30" y="382">1</text>
+  <text class="text-main" x="170" y="375" text-anchor="middle">FÍSICA</text>
+  <text class="text-desc" x="170" y="392" text-anchor="middle">Cables, Señales, Bits</text>
+  
+  <!-- Right side brackets -->
+  <!-- Software layers bracket -->
+  <path class="bracket" d="M 290 60 L 300 60 L 300 195 L 290 195"/>
+  <text class="bracket-text" x="310" y="130" text-anchor="start">Software</text>
+  
+  <!-- Heart of OSI bracket -->
+  <path class="bracket" d="M 290 210 L 300 210 L 300 295 L 290 295"/>
+  <text class="bracket-text" x="310" y="255" text-anchor="start">Core</text>
+  
+  <!-- Hardware layers bracket -->
+  <path class="bracket" d="M 290 310 L 300 310 L 300 395 L 290 395"/>
+  <text class="bracket-text" x="310" y="355" text-anchor="start">Hardware</text>
+  
+  <!-- Data units on left -->
+  <text class="text-desc" x="15" y="430">PDU:</text>
+  <text class="text-desc" x="60" y="445">7-5: Datos</text>
+  <text class="text-desc" x="60" y="460">4: Segmento</text>
+  <text class="text-desc" x="60" y="475">3: Paquete</text>
+  <text class="text-desc" x="170" y="445">2: Frame</text>
+  <text class="text-desc" x="170" y="460">1: Bits</text>
+  
+  <!-- Arrows showing data flow -->
+  <path d="M 370 80 L 370 380" stroke="#4ecca3" stroke-width="1" stroke-dasharray="5,5" fill="none"/>
+  <polygon points="370,385 365,375 375,375" fill="#4ecca3"/>
+  <text class="text-desc" x="380" y="235" transform="rotate(90 380 235)">Encapsulación ↓</text>
+</svg>

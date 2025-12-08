@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 350">
+  <defs>
+    <style>
+      .bg { fill: #1a1a2e; }
+      .box { stroke: #4ecca3; stroke-width: 2; fill: #4ecca3; fill-opacity: 0.1; }
+      .box-orange { stroke: #f9a825; stroke-width: 2; fill: #f9a825; fill-opacity: 0.1; }
+      .arrow { stroke: #4ecca3; stroke-width: 2; fill: none; }
+      .text-main { fill: #e0e0e0; font-family: Arial, sans-serif; font-size: 11px; font-weight: bold; }
+      .text-ip { fill: #4ecca3; font-family: monospace; font-size: 10px; }
+      .title { fill: #4ecca3; font-family: Arial, sans-serif; font-size: 16px; font-weight: bold; }
+      .subtitle { fill: #e0e0e0; font-family: Arial, sans-serif; font-size: 12px; font-weight: bold; }
+      .text-small { fill: #888; font-family: Arial, sans-serif; font-size: 9px; }
+      .dns-server { stroke: #f9a825; stroke-width: 2; fill: #f9a825; fill-opacity: 0.15; }
+      .step { fill: #ff6b6b; font-family: Arial, sans-serif; font-size: 12px; font-weight: bold; }
+    </style>
+  </defs>
+  
+  <!-- Background -->
+  <rect class="bg" width="500" height="350"/>
+  
+  <!-- Title -->
+  <text class="title" x="250" y="25" text-anchor="middle">RESOLUCIÓN DNS</text>
+  
+  <!-- Client -->
+  <rect class="box" x="20" y="60" width="80" height="50" rx="5"/>
+  <text class="text-main" x="60" y="85" text-anchor="middle">Cliente</text>
+  <text class="text-ip" x="60" y="100" text-anchor="middle">192.168.1.10</text>
+  
+  <!-- Local DNS Resolver -->
+  <rect class="box-orange" x="140" y="60" width="90" height="50" rx="5"/>
+  <text class="text-main" x="185" y="80" text-anchor="middle">Resolver</text>
+  <text class="text-main" x="185" y="93" text-anchor="middle">DNS Local</text>
+  <text class="text-ip" x="185" y="105" text-anchor="middle">192.168.1.1</text>
+  
+  <!-- Root DNS -->
+  <rect class="dns-server" x="280" y="45" width="80" height="40" rx="5"/>
+  <text class="text-main" x="320" y="63" text-anchor="middle">Root DNS</text>
+  <text class="text-small" x="320" y="78" text-anchor="middle">.root-servers</text>
+  
+  <!-- TLD DNS -->
+  <rect class="dns-server" x="380" y="45" width="90" height="40" rx="5"/>
+  <text class="text-main" x="425" y="63" text-anchor="middle">TLD DNS</text>
+  <text class="text-small" x="425" y="78" text-anchor="middle">.com servers</text>
+  
+  <!-- Authoritative DNS -->
+  <rect class="dns-server" x="380" y="100" width="90" height="45" rx="5"/>
+  <text class="text-main" x="425" y="118" text-anchor="middle">Auth DNS</text>
+  <text class="text-small" x="425" y="133" text-anchor="middle">ns1.google.com</text>
+  
+  <!-- Arrows with steps -->
+  <!-- Step 1: Query to resolver -->
+  <text class="step" x="90" y="55">1</text>
+  <line class="arrow" x1="100" y1="80" x2="135" y2="80"/>
+  <polygon points="135,80 128,76 128,84" fill="#4ecca3"/>
+  
+  <!-- Step 2: To Root -->
+  <text class="step" x="220" y="55">2</text>
+  <path class="arrow" d="M 230 70 Q 255 35, 280 55"/>
+  <polygon points="280,55 272,50 274,59" fill="#4ecca3"/>
+  
+  <!-- Step 3: Root response -->
+  <text class="step" x="335" y="35">3</text>
+  <line class="arrow" x1="360" y1="55" x2="375" y2="55"/>
+  <polygon points="375,55 368,51 368,59" fill="#4ecca3"/>
+  
+  <!-- Step 4: To TLD -->
+  <text class="step" x="345" y="80">4</text>
+  
+  <!-- Step 5: TLD response -->
+  <text class="step" x="365" y="95">5</text>
+  <line class="arrow" x1="425" y1="85" x2="425" y2="95"/>
+  <polygon points="425,95 421,88 429,88" fill="#4ecca3"/>
+  
+  <!-- Step 6: To Auth -->
+  <text class="step" x="350" y="125">6</text>
+  
+  <!-- Step 7: Final response -->
+  <text class="step" x="240" y="155">7</text>
+  <path class="arrow" d="M 380 130 Q 280 160, 230 105"/>
+  <polygon points="230,105 234,113 239,106" fill="#4ecca3"/>
+  
+  <!-- Step 8: Response to client -->
+  <text class="step" x="90" y="115">8</text>
+  <line class="arrow" x1="140" y1="100" x2="105" y2="100"/>
+  <polygon points="105,100 112,96 112,104" fill="#4ecca3"/>
+  
+  <!-- Query/Response Example -->
+  <rect x="20" y="170" width="460" height="80" rx="5" stroke="#888" stroke-width="1" fill="none"/>
+  <text class="subtitle" x="250" y="190" text-anchor="middle">Ejemplo: Resolver google.com</text>
+  
+  <text class="text-ip" x="30" y="210">1. Cliente pregunta: "¿Cuál es la IP de google.com?"</text>
+  <text class="text-ip" x="30" y="225">2. Root DNS: "No sé, pero .com está en estos servidores..."</text>
+  <text class="text-ip" x="30" y="240">3. TLD .com: "google.com está en ns1.google.com"</text>
+  <text class="text-ip" x="30" y="255">4. Auth DNS: "google.com = 142.250.185.78"</text>
+  
+  <!-- DNS Record Types -->
+  <text class="subtitle" x="250" y="285" text-anchor="middle">Tipos de Registros DNS</text>
+  
+  <text class="text-main" x="50" y="305">A</text>
+  <text class="text-small" x="70" y="305">IPv4</text>
+  
+  <text class="text-main" x="120" y="305">AAAA</text>
+  <text class="text-small" x="155" y="305">IPv6</text>
+  
+  <text class="text-main" x="200" y="305">MX</text>
+  <text class="text-small" x="220" y="305">Mail</text>
+  
+  <text class="text-main" x="260" y="305">NS</text>
+  <text class="text-small" x="280" y="305">Nameserver</text>
+  
+  <text class="text-main" x="350" y="305">CNAME</text>
+  <text class="text-small" x="395" y="305">Alias</text>
+  
+  <text class="text-main" x="440" y="305">TXT</text>
+  <text class="text-small" x="462" y="305">Text</text>
+  
+  <!-- Port info -->
+  <text class="text-small" x="250" y="340" text-anchor="middle">Puerto: 53 (UDP/TCP)</text>
+</svg>

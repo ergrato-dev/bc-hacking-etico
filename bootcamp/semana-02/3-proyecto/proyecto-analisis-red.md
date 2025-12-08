@@ -135,13 +135,13 @@ sudo nmap -sU --top-ports 20 192.168.56.20 -oN servicios-udp.txt
 Completar la siguiente tabla:
 
 | Puerto | Protocolo | Servicio | Versión | Notas |
-|--------|-----------|----------|---------|-------|
-| 21 | TCP | FTP | | |
-| 22 | TCP | SSH | | |
-| 23 | TCP | Telnet | | |
-| 25 | TCP | SMTP | | |
-| 80 | TCP | HTTP | | |
-| ... | ... | ... | ... | ... |
+| ------ | --------- | -------- | ------- | ----- |
+| 21     | TCP       | FTP      |         |       |
+| 22     | TCP       | SSH      |         |       |
+| 23     | TCP       | Telnet   |         |       |
+| 25     | TCP       | SMTP     |         |       |
+| 80     | TCP       | HTTP     |         |       |
+| ...    | ...       | ...      | ...     | ...   |
 
 ---
 
@@ -167,6 +167,7 @@ ftp 192.168.56.20
 ```
 
 **Análisis requerido:**
+
 - Identificar credenciales en la captura
 - Exportar TCP Stream como evidencia
 - Captura de pantalla de las credenciales visibles
@@ -190,6 +191,7 @@ curl http://192.168.56.20/dvwa/
 ```
 
 **Análisis requerido:**
+
 - Versión del servidor web
 - Aplicaciones instaladas
 - Headers de respuesta interesantes
@@ -197,6 +199,7 @@ curl http://192.168.56.20/dvwa/
 ### Tarea 3.3: Analizar Three-Way Handshake
 
 En la captura de port-scan.pcapng:
+
 1. Filtrar: `tcp.flags.syn == 1`
 2. Identificar un handshake completo
 3. Documentar los números de secuencia
@@ -401,40 +404,44 @@ echo -e "${GREEN}Reconocimiento completado.${NC}"
 
 ## ✅ Criterios de Evaluación
 
-| Criterio | Puntos | Descripción |
-|----------|--------|-------------|
-| Topología | 15 | Diagrama claro y preciso |
-| Hosts | 15 | Identificación correcta de IPs y MACs |
-| Servicios | 20 | Lista completa con versiones |
-| Capturas | 20 | Al menos 3 capturas .pcapng |
-| Análisis | 15 | Credenciales FTP, headers HTTP |
-| Script | 10 | Script funcional |
-| Documentación | 5 | README profesional |
-| **Total** | **100** | |
+| Criterio      | Puntos  | Descripción                           |
+| ------------- | ------- | ------------------------------------- |
+| Topología     | 15      | Diagrama claro y preciso              |
+| Hosts         | 15      | Identificación correcta de IPs y MACs |
+| Servicios     | 20      | Lista completa con versiones          |
+| Capturas      | 20      | Al menos 3 capturas .pcapng           |
+| Análisis      | 15      | Credenciales FTP, headers HTTP        |
+| Script        | 10      | Script funcional                      |
+| Documentación | 5       | README profesional                    |
+| **Total**     | **100** |                                       |
 
 ---
 
 ## 🎓 Rúbrica de Evaluación
 
 ### Excelente (90-100%)
+
 - Documentación profesional y completa
 - Todas las capturas con análisis detallado
 - Script funcional con manejo de errores
 - Hallazgos bien explicados
 
 ### Bueno (70-89%)
+
 - Documentación completa
 - Mayoría de capturas analizadas
 - Script básico funcional
 - Hallazgos identificados
 
 ### Suficiente (50-69%)
+
 - Documentación básica
 - Algunas capturas
 - Script con errores menores
 - Hallazgos principales
 
 ### Insuficiente (<50%)
+
 - Documentación incompleta
 - Pocas o ninguna captura
 - Sin script
@@ -444,14 +451,14 @@ echo -e "${GREEN}Reconocimiento completado.${NC}"
 
 ## ⏰ Tiempo Estimado
 
-| Fase | Tiempo |
-|------|--------|
-| Descubrimiento | 30 min |
-| Enumeración | 45 min |
-| Análisis Tráfico | 60 min |
-| DNS | 20 min |
-| Documentación | 45 min |
-| **Total** | **~3.5 horas** |
+| Fase             | Tiempo         |
+| ---------------- | -------------- |
+| Descubrimiento   | 30 min         |
+| Enumeración      | 45 min         |
+| Análisis Tráfico | 60 min         |
+| DNS              | 20 min         |
+| Documentación    | 45 min         |
+| **Total**        | **~3.5 horas** |
 
 ---
 

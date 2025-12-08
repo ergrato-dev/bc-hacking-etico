@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 350">
+  <defs>
+    <style>
+      .bg { fill: #1a1a2e; }
+      .box { stroke: #4ecca3; stroke-width: 2; fill: #4ecca3; fill-opacity: 0.1; rx: 5; }
+      .box-red { stroke: #ff6b6b; stroke-width: 2; fill: #ff6b6b; fill-opacity: 0.1; rx: 5; }
+      .box-orange { stroke: #f9a825; stroke-width: 2; fill: #f9a825; fill-opacity: 0.1; rx: 5; }
+      .text-main { fill: #e0e0e0; font-family: Arial, sans-serif; font-size: 12px; font-weight: bold; }
+      .text-port { fill: #4ecca3; font-family: Arial, sans-serif; font-size: 10px; }
+      .text-port-red { fill: #ff6b6b; font-family: Arial, sans-serif; font-size: 10px; }
+      .text-port-orange { fill: #f9a825; font-family: Arial, sans-serif; font-size: 10px; }
+      .title { fill: #4ecca3; font-family: Arial, sans-serif; font-size: 16px; font-weight: bold; }
+      .subtitle { fill: #e0e0e0; font-family: Arial, sans-serif; font-size: 13px; font-weight: bold; }
+      .layer-label { fill: #888; font-family: Arial, sans-serif; font-size: 11px; }
+      .line { stroke: #888; stroke-width: 1; stroke-dasharray: 5,5; }
+    </style>
+  </defs>
+  
+  <!-- Background -->
+  <rect class="bg" width="500" height="350"/>
+  
+  <!-- Title -->
+  <text class="title" x="250" y="25" text-anchor="middle">PROTOCOLOS POR CAPA</text>
+  
+  <!-- Application Layer -->
+  <text class="subtitle" x="250" y="55" text-anchor="middle">Capa de Aplicación</text>
+  <line class="line" x1="20" y1="60" x2="480" y2="60"/>
+  
+  <rect class="box" x="25" y="70" width="65" height="40"/>
+  <text class="text-main" x="57" y="88" text-anchor="middle">HTTP</text>
+  <text class="text-port" x="57" y="102" text-anchor="middle">:80</text>
+  
+  <rect class="box" x="100" y="70" width="65" height="40"/>
+  <text class="text-main" x="132" y="88" text-anchor="middle">HTTPS</text>
+  <text class="text-port" x="132" y="102" text-anchor="middle">:443</text>
+  
+  <rect class="box-red" x="175" y="70" width="65" height="40"/>
+  <text class="text-main" x="207" y="88" text-anchor="middle">FTP</text>
+  <text class="text-port-red" x="207" y="102" text-anchor="middle">:21</text>
+  
+  <rect class="box" x="250" y="70" width="65" height="40"/>
+  <text class="text-main" x="282" y="88" text-anchor="middle">SSH</text>
+  <text class="text-port" x="282" y="102" text-anchor="middle">:22</text>
+  
+  <rect class="box-red" x="325" y="70" width="65" height="40"/>
+  <text class="text-main" x="357" y="88" text-anchor="middle">Telnet</text>
+  <text class="text-port-red" x="357" y="102" text-anchor="middle">:23</text>
+  
+  <rect class="box-orange" x="400" y="70" width="65" height="40"/>
+  <text class="text-main" x="432" y="88" text-anchor="middle">DNS</text>
+  <text class="text-port-orange" x="432" y="102" text-anchor="middle">:53</text>
+  
+  <!-- More app layer -->
+  <rect class="box" x="25" y="120" width="65" height="40"/>
+  <text class="text-main" x="57" y="138" text-anchor="middle">SMTP</text>
+  <text class="text-port" x="57" y="152" text-anchor="middle">:25</text>
+  
+  <rect class="box" x="100" y="120" width="65" height="40"/>
+  <text class="text-main" x="132" y="138" text-anchor="middle">POP3</text>
+  <text class="text-port" x="132" y="152" text-anchor="middle">:110</text>
+  
+  <rect class="box" x="175" y="120" width="65" height="40"/>
+  <text class="text-main" x="207" y="138" text-anchor="middle">IMAP</text>
+  <text class="text-port" x="207" y="152" text-anchor="middle">:143</text>
+  
+  <rect class="box-orange" x="250" y="120" width="65" height="40"/>
+  <text class="text-main" x="282" y="138" text-anchor="middle">DHCP</text>
+  <text class="text-port-orange" x="282" y="152" text-anchor="middle">:67-68</text>
+  
+  <rect class="box" x="325" y="120" width="65" height="40"/>
+  <text class="text-main" x="357" y="138" text-anchor="middle">SMB</text>
+  <text class="text-port" x="357" y="152" text-anchor="middle">:445</text>
+  
+  <rect class="box" x="400" y="120" width="65" height="40"/>
+  <text class="text-main" x="432" y="138" text-anchor="middle">RDP</text>
+  <text class="text-port" x="432" y="152" text-anchor="middle">:3389</text>
+  
+  <!-- Transport Layer -->
+  <text class="subtitle" x="250" y="185" text-anchor="middle">Capa de Transporte</text>
+  <line class="line" x1="20" y1="190" x2="480" y2="190"/>
+  
+  <rect class="box" x="120" y="200" width="120" height="45"/>
+  <text class="text-main" x="180" y="220" text-anchor="middle">TCP</text>
+  <text class="text-port" x="180" y="237" text-anchor="middle">Confiable, Ordenado</text>
+  
+  <rect class="box-orange" x="260" y="200" width="120" height="45"/>
+  <text class="text-main" x="320" y="220" text-anchor="middle">UDP</text>
+  <text class="text-port-orange" x="320" y="237" text-anchor="middle">Rápido, Sin conexión</text>
+  
+  <!-- Network Layer -->
+  <text class="subtitle" x="250" y="270" text-anchor="middle">Capa de Red</text>
+  <line class="line" x1="20" y1="275" x2="480" y2="275"/>
+  
+  <rect class="box" x="80" y="285" width="80" height="40"/>
+  <text class="text-main" x="120" y="305" text-anchor="middle">IP</text>
+  <text class="text-port" x="120" y="318" text-anchor="middle">Direccionamiento</text>
+  
+  <rect class="box" x="170" y="285" width="80" height="40"/>
+  <text class="text-main" x="210" y="305" text-anchor="middle">ICMP</text>
+  <text class="text-port" x="210" y="318" text-anchor="middle">Ping, Error</text>
+  
+  <rect class="box" x="260" y="285" width="80" height="40"/>
+  <text class="text-main" x="300" y="305" text-anchor="middle">ARP</text>
+  <text class="text-port" x="300" y="318" text-anchor="middle">IP → MAC</text>
+  
+  <rect class="box" x="350" y="285" width="80" height="40"/>
+  <text class="text-main" x="390" y="305" text-anchor="middle">RARP</text>
+  <text class="text-port" x="390" y="318" text-anchor="middle">MAC → IP</text>
+  
+  <!-- Legend -->
+  <rect x="30" y="335" width="12" height="12" fill="#4ecca3" fill-opacity="0.3" stroke="#4ecca3"/>
+  <text class="text-port" x="47" y="345">Seguro/TCP</text>
+  
+  <rect x="130" y="335" width="12" height="12" fill="#ff6b6b" fill-opacity="0.3" stroke="#ff6b6b"/>
+  <text class="text-port-red" x="147" y="345">Inseguro</text>
+  
+  <rect x="220" y="335" width="12" height="12" fill="#f9a825" fill-opacity="0.3" stroke="#f9a825"/>
+  <text class="text-port-orange" x="237" y="345">UDP</text>
+</svg>
