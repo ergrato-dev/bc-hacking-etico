@@ -579,6 +579,7 @@ chmod +x find_creds.sh
 ## 🎓 Desafío Final
 
 Crea un script que:
+
 1. Reciba una IP como argumento
 2. Verifique conectividad con ping
 3. Escanee los puertos 22, 80, 443
