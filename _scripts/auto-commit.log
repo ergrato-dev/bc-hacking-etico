@@ -87,3 +87,10 @@
 [main fec67cc] chore(auto): work in progress snapshot
  5 files changed, 116 insertions(+), 1 deletion(-)
 ✅ Auto-commit realizado: 2025-12-08 17:40:01
+[main 73cad46] chore(auto): work in progress snapshot
+ 6 files changed, 1586 insertions(+), 19 deletions(-)
+ create mode 100644 bootcamp/semana-03/1-teoria/01-sistema-archivos.md
+ create mode 100644 bootcamp/semana-03/1-teoria/02-permisos-linux.md
+ create mode 100644 bootcamp/semana-03/1-teoria/03-comandos-esenciales.md
+ create mode 100644 bootcamp/semana-03/1-teoria/04-administracion-sistema.md
+✅ Auto-commit realizado: 2025-12-08 17:45:01
