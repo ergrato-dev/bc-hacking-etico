@@ -26,53 +26,53 @@ Al finalizar esta semana, serás capaz de:
 
 ### 1. Teoría (1.5 horas)
 
-| Archivo | Tema |
-|---------|------|
-| [01-modelo-osi.md](1-teoria/01-modelo-osi.md) | Las 7 capas del modelo OSI |
-| [02-modelo-tcpip.md](1-teoria/02-modelo-tcpip.md) | Modelo TCP/IP y comparación con OSI |
-| [03-protocolos-esenciales.md](1-teoria/03-protocolos-esenciales.md) | TCP, UDP, HTTP, DNS, DHCP, ARP |
-| [04-direccionamiento-ip.md](1-teoria/04-direccionamiento-ip.md) | IPv4, subnetting, NAT |
+| Archivo                                                             | Tema                                |
+| ------------------------------------------------------------------- | ----------------------------------- |
+| [01-modelo-osi.md](1-teoria/01-modelo-osi.md)                       | Las 7 capas del modelo OSI          |
+| [02-modelo-tcpip.md](1-teoria/02-modelo-tcpip.md)                   | Modelo TCP/IP y comparación con OSI |
+| [03-protocolos-esenciales.md](1-teoria/03-protocolos-esenciales.md) | TCP, UDP, HTTP, DNS, DHCP, ARP      |
+| [04-direccionamiento-ip.md](1-teoria/04-direccionamiento-ip.md)     | IPv4, subnetting, NAT               |
 
 ### 2. Ejercicios Prácticos (1.5 horas)
 
-| Archivo | Ejercicio |
-|---------|-----------|
-| [01-comandos-red.md](2-ejercicios/01-comandos-red.md) | Comandos de red en Linux |
-| [02-wireshark-basico.md](2-ejercicios/02-wireshark-basico.md) | Captura y análisis de tráfico |
+| Archivo                                                       | Ejercicio                          |
+| ------------------------------------------------------------- | ---------------------------------- |
+| [01-comandos-red.md](2-ejercicios/01-comandos-red.md)         | Comandos de red en Linux           |
+| [02-wireshark-basico.md](2-ejercicios/02-wireshark-basico.md) | Captura y análisis de tráfico      |
 | [03-analisis-trafico.md](2-ejercicios/03-analisis-trafico.md) | Identificar protocolos en capturas |
-| [04-dns-en-accion.md](2-ejercicios/04-dns-en-accion.md) | Resolución DNS práctica |
+| [04-dns-en-accion.md](2-ejercicios/04-dns-en-accion.md)       | Resolución DNS práctica            |
 
 ### 3. Proyecto de la Semana (1 hora)
 
-| Archivo | Proyecto |
-|---------|----------|
+| Archivo                                                         | Proyecto                            |
+| --------------------------------------------------------------- | ----------------------------------- |
 | [proyecto-analisis-red.md](3-proyecto/proyecto-analisis-red.md) | Análisis completo de tráfico de red |
 
 ### 4. Recursos Adicionales
 
-| Archivo | Contenido |
-|---------|-----------|
+| Archivo                                                         | Contenido                      |
+| --------------------------------------------------------------- | ------------------------------ |
 | [lecturas-recomendadas.md](4-recursos/lecturas-recomendadas.md) | Libros y artículos sobre redes |
-| [videos-tutoriales.md](4-recursos/videos-tutoriales.md) | Videos de networking |
-| [herramientas.md](4-recursos/herramientas.md) | Software de análisis de red |
+| [videos-tutoriales.md](4-recursos/videos-tutoriales.md)         | Videos de networking           |
+| [herramientas.md](4-recursos/herramientas.md)                   | Software de análisis de red    |
 
 ### 5. Glosario
 
-| Archivo | Contenido |
-|---------|-----------|
+| Archivo                                                   | Contenido         |
+| --------------------------------------------------------- | ----------------- |
 | [glosario-semana-02.md](5-glosario/glosario-semana-02.md) | Términos de redes |
 
 ---
 
 ## 🛠️ Herramientas de la Semana
 
-| Herramienta | Descripción | Uso |
-|-------------|-------------|-----|
-| Wireshark | Analizador de protocolos | Captura de tráfico |
-| tcpdump | Captura en terminal | Análisis rápido |
-| netstat/ss | Estado de conexiones | Ver puertos abiertos |
-| nslookup/dig | Consultas DNS | Resolución de nombres |
-| ping/traceroute | Diagnóstico | Conectividad |
+| Herramienta     | Descripción              | Uso                   |
+| --------------- | ------------------------ | --------------------- |
+| Wireshark       | Analizador de protocolos | Captura de tráfico    |
+| tcpdump         | Captura en terminal      | Análisis rápido       |
+| netstat/ss      | Estado de conexiones     | Ver puertos abiertos  |
+| nslookup/dig    | Consultas DNS            | Resolución de nombres |
+| ping/traceroute | Diagnóstico              | Conectividad          |
 
 ---
 

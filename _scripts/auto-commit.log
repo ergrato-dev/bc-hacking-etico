@@ -24,3 +24,26 @@
  create mode 100644 bootcamp/semana-15/README.md
  create mode 100644 bootcamp/semana-16/README.md
 ✅ Auto-commit realizado: 2025-12-08 15:25:01
+[main 1bb4fcc] chore(auto): work in progress snapshot
+ 28 files changed, 5241 insertions(+), 4 deletions(-)
+ create mode 100644 _assets/banner-bootcamp.svg
+ create mode 100644 bootcamp/semana-01/0-assets/arquitectura-laboratorio.svg
+ create mode 100644 bootcamp/semana-01/0-assets/ciclo-pentesting.svg
+ create mode 100644 bootcamp/semana-01/0-assets/documento-autorizacion.svg
+ create mode 100644 bootcamp/semana-01/0-assets/metodologias-pentest.svg
+ create mode 100644 bootcamp/semana-01/0-assets/pilares-hacking-etico.svg
+ create mode 100644 bootcamp/semana-01/0-assets/tipos-hackers.svg
+ create mode 100644 bootcamp/semana-01/1-teoria/01-que-es-hacking-etico.md
+ create mode 100644 bootcamp/semana-01/1-teoria/02-tipos-de-hackers.md
+ create mode 100644 bootcamp/semana-01/1-teoria/03-marco-legal.md
+ create mode 100644 bootcamp/semana-01/1-teoria/04-metodologias-pentest.md
+ create mode 100644 bootcamp/semana-01/2-ejercicios/01-instalar-virtualbox.md
+ create mode 100644 bootcamp/semana-01/2-ejercicios/02-instalar-kali-linux.md
+ create mode 100644 bootcamp/semana-01/2-ejercicios/03-configurar-red.md
+ create mode 100644 bootcamp/semana-01/2-ejercicios/04-primeros-comandos.md
+ create mode 100644 bootcamp/semana-01/3-proyecto/proyecto-laboratorio.md
+ create mode 100644 bootcamp/semana-01/4-recursos/herramientas.md
+ create mode 100644 bootcamp/semana-01/4-recursos/lecturas-recomendadas.md
+ create mode 100644 bootcamp/semana-01/4-recursos/videos-tutoriales.md
+ create mode 100644 bootcamp/semana-01/5-glosario/glosario-semana-01.md
+✅ Auto-commit realizado: 2025-12-08 17:05:01
