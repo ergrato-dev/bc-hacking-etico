@@ -1,0 +1,163 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 550">
+  <defs>
+    <style>
+      .bg { fill: #1a1a2e; }
+      .title { fill: #4ecca3; font-family: Arial, sans-serif; font-size: 20px; font-weight: bold; }
+      .subtitle { fill: #4ecca3; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; }
+      .box { fill: #16213e; stroke: #4ecca3; stroke-width: 2; rx: 5; }
+      .box-cmd { fill: #0d1117; stroke: #4ecca3; stroke-width: 1; rx: 3; }
+      .text { fill: #e0e0e0; font-family: monospace; font-size: 11px; }
+      .text-cmd { fill: #4ecca3; font-family: monospace; font-size: 12px; font-weight: bold; }
+      .text-desc { fill: #888; font-family: Arial, sans-serif; font-size: 10px; }
+      .arrow { fill: #f9a825; }
+      .pipe { fill: #f9a825; font-family: monospace; font-size: 18px; font-weight: bold; }
+    </style>
+  </defs>
+  
+  <!-- Background -->
+  <rect class="bg" width="800" height="550"/>
+  
+  <!-- Title -->
+  <text class="title" x="400" y="30" text-anchor="middle">Comandos Esenciales de Linux</text>
+  
+  <!-- Navigation Commands -->
+  <rect class="box" x="20" y="50" width="180" height="140"/>
+  <text class="subtitle" x="40" y="75">Navegación</text>
+  
+  <rect class="box-cmd" x="35" y="85" width="150" height="20"/>
+  <text class="text-cmd" x="45" y="100">cd /ruta</text>
+  
+  <rect class="box-cmd" x="35" y="110" width="150" height="20"/>
+  <text class="text-cmd" x="45" y="125">ls -la</text>
+  
+  <rect class="box-cmd" x="35" y="135" width="150" height="20"/>
+  <text class="text-cmd" x="45" y="150">pwd</text>
+  
+  <rect class="box-cmd" x="35" y="160" width="150" height="20"/>
+  <text class="text-cmd" x="45" y="175">tree -L 2</text>
+  
+  <!-- File Operations -->
+  <rect class="box" x="210" y="50" width="180" height="140"/>
+  <text class="subtitle" x="230" y="75">Archivos</text>
+  
+  <rect class="box-cmd" x="225" y="85" width="150" height="20"/>
+  <text class="text-cmd" x="235" y="100">cat archivo</text>
+  
+  <rect class="box-cmd" x="225" y="110" width="150" height="20"/>
+  <text class="text-cmd" x="235" y="125">cp origen dest</text>
+  
+  <rect class="box-cmd" x="225" y="135" width="150" height="20"/>
+  <text class="text-cmd" x="235" y="150">mv origen dest</text>
+  
+  <rect class="box-cmd" x="225" y="160" width="150" height="20"/>
+  <text class="text-cmd" x="235" y="175">rm -rf dir/</text>
+  
+  <!-- Search Commands -->
+  <rect class="box" x="400" y="50" width="180" height="140"/>
+  <text class="subtitle" x="420" y="75">Búsqueda</text>
+  
+  <rect class="box-cmd" x="415" y="85" width="150" height="20"/>
+  <text class="text-cmd" x="425" y="100">find / -name "*"</text>
+  
+  <rect class="box-cmd" x="415" y="110" width="150" height="20"/>
+  <text class="text-cmd" x="425" y="125">locate archivo</text>
+  
+  <rect class="box-cmd" x="415" y="135" width="150" height="20"/>
+  <text class="text-cmd" x="425" y="150">which comando</text>
+  
+  <rect class="box-cmd" x="415" y="160" width="150" height="20"/>
+  <text class="text-cmd" x="425" y="175">whereis bin</text>
+  
+  <!-- Text Processing -->
+  <rect class="box" x="590" y="50" width="190" height="140"/>
+  <text class="subtitle" x="610" y="75">Procesamiento</text>
+  
+  <rect class="box-cmd" x="605" y="85" width="160" height="20"/>
+  <text class="text-cmd" x="615" y="100">grep "patron" file</text>
+  
+  <rect class="box-cmd" x="605" y="110" width="160" height="20"/>
+  <text class="text-cmd" x="615" y="125">awk '{print $1}'</text>
+  
+  <rect class="box-cmd" x="605" y="135" width="160" height="20"/>
+  <text class="text-cmd" x="615" y="150">sed 's/old/new/g'</text>
+  
+  <rect class="box-cmd" x="605" y="160" width="160" height="20"/>
+  <text class="text-cmd" x="615" y="175">cut -d: -f1</text>
+  
+  <!-- Pipes and Redirection Section -->
+  <rect class="box" x="20" y="210" width="760" height="130"/>
+  <text class="subtitle" x="40" y="235">Pipes y Redirección - Flujo de Datos</text>
+  
+  <!-- Pipeline example -->
+  <rect class="box-cmd" x="40" y="250" width="100" height="30"/>
+  <text class="text-cmd" x="50" y="270">cat file</text>
+  
+  <text class="pipe" x="155" y="272">|</text>
+  
+  <rect class="box-cmd" x="175" y="250" width="130" height="30"/>
+  <text class="text-cmd" x="185" y="270">grep "error"</text>
+  
+  <text class="pipe" x="320" y="272">|</text>
+  
+  <rect class="box-cmd" x="340" y="250" width="100" height="30"/>
+  <text class="text-cmd" x="350" y="270">sort -u</text>
+  
+  <text class="pipe" x="455" y="272">|</text>
+  
+  <rect class="box-cmd" x="475" y="250" width="80" height="30"/>
+  <text class="text-cmd" x="485" y="270">wc -l</text>
+  
+  <text class="pipe" x="570" y="272">></text>
+  
+  <rect class="box-cmd" x="590" y="250" width="100" height="30"/>
+  <text class="text-cmd" x="600" y="270">output.txt</text>
+  
+  <!-- Redirection symbols -->
+  <text class="text" x="60" y="310" fill="#f9a825">></text>
+  <text class="text" x="90" y="310">Escribir (sobreescribir)</text>
+  
+  <text class="text" x="260" y="310" fill="#f9a825">>></text>
+  <text class="text" x="290" y="310">Agregar al final</text>
+  
+  <text class="text" x="450" y="310" fill="#f9a825">&lt;</text>
+  <text class="text" x="480" y="310">Leer desde archivo</text>
+  
+  <text class="text" x="630" y="310" fill="#f9a825">2></text>
+  <text class="text" x="670" y="310">Redirigir errores</text>
+  
+  <!-- Permissions Commands -->
+  <rect class="box" x="20" y="360" width="250" height="100"/>
+  <text class="subtitle" x="40" y="385">Permisos</text>
+  
+  <rect class="box-cmd" x="35" y="395" width="220" height="20"/>
+  <text class="text-cmd" x="45" y="410">chmod 755 script.sh</text>
+  
+  <rect class="box-cmd" x="35" y="420" width="220" height="20"/>
+  <text class="text-cmd" x="45" y="435">chown user:group file</text>
+  
+  <!-- System Commands -->
+  <rect class="box" x="280" y="360" width="250" height="100"/>
+  <text class="subtitle" x="300" y="385">Sistema</text>
+  
+  <rect class="box-cmd" x="295" y="395" width="220" height="20"/>
+  <text class="text-cmd" x="305" y="410">ps aux | grep proc</text>
+  
+  <rect class="box-cmd" x="295" y="420" width="220" height="20"/>
+  <text class="text-cmd" x="305" y="435">systemctl status ssh</text>
+  
+  <!-- Network Commands -->
+  <rect class="box" x="540" y="360" width="240" height="100"/>
+  <text class="subtitle" x="560" y="385">Red</text>
+  
+  <rect class="box-cmd" x="555" y="395" width="210" height="20"/>
+  <text class="text-cmd" x="565" y="410">ss -tulpn</text>
+  
+  <rect class="box-cmd" x="555" y="420" width="210" height="20"/>
+  <text class="text-cmd" x="565" y="435">ip addr show</text>
+  
+  <!-- Pro tip -->
+  <rect x="20" y="480" width="760" height="55" fill="#2d1b36" stroke="#f9a825" stroke-width="1" rx="5"/>
+  <text class="text" x="40" y="500" fill="#f9a825">💡 Pro Tip:</text>
+  <text class="text" x="120" y="500">Combina comandos para automatizar tareas:</text>
+  <text class="text-cmd" x="40" y="520">find / -perm -4000 2>/dev/null | xargs ls -la > suid_files.txt</text>
+</svg>

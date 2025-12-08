@@ -1,0 +1,188 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 550">
+  <defs>
+    <style>
+      .bg { fill: #1a1a2e; }
+      .title { fill: #4ecca3; font-family: Arial, sans-serif; font-size: 20px; font-weight: bold; }
+      .subtitle { fill: #4ecca3; font-family: Arial, sans-serif; font-size: 13px; font-weight: bold; }
+      .box { fill: #16213e; stroke: #4ecca3; stroke-width: 2; rx: 5; }
+      .box-warning { fill: #2d1b36; stroke: #f9a825; stroke-width: 2; rx: 5; }
+      .box-cmd { fill: #0d1117; stroke: #4ecca3; stroke-width: 1; rx: 3; }
+      .text { fill: #e0e0e0; font-family: monospace; font-size: 10px; }
+      .text-cmd { fill: #4ecca3; font-family: monospace; font-size: 10px; }
+      .text-desc { fill: #888; font-family: Arial, sans-serif; font-size: 9px; }
+      .icon { fill: #4ecca3; font-size: 20px; }
+      .arrow { stroke: #f9a825; stroke-width: 2; fill: none; marker-end: url(#arrowhead); }
+    </style>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#f9a825"/>
+    </marker>
+  </defs>
+  
+  <!-- Background -->
+  <rect class="bg" width="800" height="550"/>
+  
+  <!-- Title -->
+  <text class="title" x="400" y="30" text-anchor="middle">Administración del Sistema Linux</text>
+  
+  <!-- Users Section -->
+  <rect class="box" x="20" y="50" width="240" height="150"/>
+  <text class="subtitle" x="40" y="75">👤 Gestión de Usuarios</text>
+  
+  <rect class="box-cmd" x="35" y="85" width="210" height="18"/>
+  <text class="text-cmd" x="45" y="98">cat /etc/passwd</text>
+  <text class="text-desc" x="165" y="98">Lista usuarios</text>
+  
+  <rect class="box-cmd" x="35" y="108" width="210" height="18"/>
+  <text class="text-cmd" x="45" y="121">cat /etc/shadow</text>
+  <text class="text-desc" x="165" y="121">Hashes</text>
+  
+  <rect class="box-cmd" x="35" y="131" width="210" height="18"/>
+  <text class="text-cmd" x="45" y="144">id usuario</text>
+  <text class="text-desc" x="120" y="144">UID, GID, grupos</text>
+  
+  <rect class="box-cmd" x="35" y="154" width="210" height="18"/>
+  <text class="text-cmd" x="45" y="167">sudo -l</text>
+  <text class="text-desc" x="100" y="167">Permisos sudo</text>
+  
+  <rect class="box-cmd" x="35" y="177" width="210" height="18"/>
+  <text class="text-cmd" x="45" y="190">w / who / last</text>
+  <text class="text-desc" x="130" y="190">Sesiones</text>
+  
+  <!-- Processes Section -->
+  <rect class="box" x="280" y="50" width="240" height="150"/>
+  <text class="subtitle" x="300" y="75">⚙️ Gestión de Procesos</text>
+  
+  <rect class="box-cmd" x="295" y="85" width="210" height="18"/>
+  <text class="text-cmd" x="305" y="98">ps aux</text>
+  <text class="text-desc" x="360" y="98">Todos los procesos</text>
+  
+  <rect class="box-cmd" x="295" y="108" width="210" height="18"/>
+  <text class="text-cmd" x="305" y="121">top / htop</text>
+  <text class="text-desc" x="380" y="121">Monitor</text>
+  
+  <rect class="box-cmd" x="295" y="131" width="210" height="18"/>
+  <text class="text-cmd" x="305" y="144">pstree</text>
+  <text class="text-desc" x="360" y="144">Árbol de procesos</text>
+  
+  <rect class="box-cmd" x="295" y="154" width="210" height="18"/>
+  <text class="text-cmd" x="305" y="167">kill -9 PID</text>
+  <text class="text-desc" x="390" y="167">Matar</text>
+  
+  <rect class="box-cmd" x="295" y="177" width="210" height="18"/>
+  <text class="text-cmd" x="305" y="190">lsof -i :80</text>
+  <text class="text-desc" x="385" y="190">Puerto 80</text>
+  
+  <!-- Services Section -->
+  <rect class="box" x="540" y="50" width="240" height="150"/>
+  <text class="subtitle" x="560" y="75">🔧 Servicios (systemd)</text>
+  
+  <rect class="box-cmd" x="555" y="85" width="210" height="18"/>
+  <text class="text-cmd" x="565" y="98">systemctl status ssh</text>
+  
+  <rect class="box-cmd" x="555" y="108" width="210" height="18"/>
+  <text class="text-cmd" x="565" y="121">systemctl start ssh</text>
+  
+  <rect class="box-cmd" x="555" y="131" width="210" height="18"/>
+  <text class="text-cmd" x="565" y="144">systemctl enable ssh</text>
+  
+  <rect class="box-cmd" x="555" y="154" width="210" height="18"/>
+  <text class="text-cmd" x="565" y="167">systemctl list-units</text>
+  
+  <rect class="box-cmd" x="555" y="177" width="210" height="18"/>
+  <text class="text-cmd" x="565" y="190">journalctl -u ssh</text>
+  
+  <!-- Cron Section -->
+  <rect class="box-warning" x="20" y="220" width="370" height="140"/>
+  <text class="subtitle" x="40" y="245" fill="#f9a825">⏰ Tareas Programadas (Cron) - Crítico para Persistencia</text>
+  
+  <rect class="box-cmd" x="35" y="260" width="340" height="18"/>
+  <text class="text-cmd" x="45" y="273">crontab -l</text>
+  <text class="text-desc" x="140" y="273">Ver crontab del usuario actual</text>
+  
+  <rect class="box-cmd" x="35" y="283" width="340" height="18"/>
+  <text class="text-cmd" x="45" y="296">cat /etc/crontab</text>
+  <text class="text-desc" x="170" y="296">Crontab del sistema</text>
+  
+  <rect class="box-cmd" x="35" y="306" width="340" height="18"/>
+  <text class="text-cmd" x="45" y="319">ls -la /etc/cron.*</text>
+  <text class="text-desc" x="175" y="319">Directorios de cron</text>
+  
+  <rect class="box-cmd" x="35" y="329" width="340" height="18"/>
+  <text class="text-cmd" x="45" y="342">ls /var/spool/cron/crontabs/</text>
+  <text class="text-desc" x="255" y="342">Crontabs usuarios</text>
+  
+  <!-- Logs Section -->
+  <rect class="box-warning" x="410" y="220" width="370" height="140"/>
+  <text class="subtitle" x="430" y="245" fill="#f9a825">📋 Logs del Sistema - Evidencia Forense</text>
+  
+  <rect class="box-cmd" x="425" y="260" width="340" height="18"/>
+  <text class="text-cmd" x="435" y="273">/var/log/auth.log</text>
+  <text class="text-desc" x="570" y="273">Autenticación (SSH, sudo)</text>
+  
+  <rect class="box-cmd" x="425" y="283" width="340" height="18"/>
+  <text class="text-cmd" x="435" y="296">/var/log/syslog</text>
+  <text class="text-desc" x="565" y="296">Logs generales</text>
+  
+  <rect class="box-cmd" x="425" y="306" width="340" height="18"/>
+  <text class="text-cmd" x="435" y="319">/var/log/apache2/</text>
+  <text class="text-desc" x="575" y="319">Logs web Apache</text>
+  
+  <rect class="box-cmd" x="425" y="329" width="340" height="18"/>
+  <text class="text-cmd" x="435" y="342">journalctl -xe</text>
+  <text class="text-desc" x="555" y="342">Logs de systemd</text>
+  
+  <!-- Network Section -->
+  <rect class="box" x="20" y="380" width="370" height="85"/>
+  <text class="subtitle" x="40" y="405">🌐 Red y Conexiones</text>
+  
+  <rect class="box-cmd" x="35" y="415" width="165" height="18"/>
+  <text class="text-cmd" x="45" y="428">ss -tulpn</text>
+  <text class="text-desc" x="110" y="428">Puertos</text>
+  
+  <rect class="box-cmd" x="205" y="415" width="170" height="18"/>
+  <text class="text-cmd" x="215" y="428">netstat -an</text>
+  <text class="text-desc" x="295" y="428">Conexiones</text>
+  
+  <rect class="box-cmd" x="35" y="438" width="165" height="18"/>
+  <text class="text-cmd" x="45" y="451">ip route</text>
+  <text class="text-desc" x="110" y="451">Rutas</text>
+  
+  <rect class="box-cmd" x="205" y="438" width="170" height="18"/>
+  <text class="text-cmd" x="215" y="451">iptables -L -n</text>
+  <text class="text-desc" x="310" y="451">Firewall</text>
+  
+  <!-- Disk Section -->
+  <rect class="box" x="410" y="380" width="370" height="85"/>
+  <text class="subtitle" x="430" y="405">💾 Almacenamiento</text>
+  
+  <rect class="box-cmd" x="425" y="415" width="165" height="18"/>
+  <text class="text-cmd" x="435" y="428">df -h</text>
+  <text class="text-desc" x="480" y="428">Espacio disco</text>
+  
+  <rect class="box-cmd" x="595" y="415" width="170" height="18"/>
+  <text class="text-cmd" x="605" y="428">du -sh /*</text>
+  <text class="text-desc" x="680" y="428">Uso por dir</text>
+  
+  <rect class="box-cmd" x="425" y="438" width="165" height="18"/>
+  <text class="text-cmd" x="435" y="451">mount</text>
+  <text class="text-desc" x="485" y="451">Montajes</text>
+  
+  <rect class="box-cmd" x="595" y="438" width="170" height="18"/>
+  <text class="text-cmd" x="605" y="451">lsblk</text>
+  <text class="text-desc" x="650" y="451">Dispositivos</text>
+  
+  <!-- Pentesting Tips -->
+  <rect x="20" y="480" width="760" height="55" fill="#16213e" stroke="#f9a825" stroke-width="1" rx="5"/>
+  <text class="text" x="40" y="500" fill="#f9a825">🔍 Enumeración Rápida para PrivEsc:</text>
+  <text class="text-cmd" x="40" y="518">sudo -l</text>
+  <text class="text" x="100" y="518">→</text>
+  <text class="text-cmd" x="115" y="518">crontab -l</text>
+  <text class="text" x="195" y="518">→</text>
+  <text class="text-cmd" x="210" y="518">find / -perm -4000</text>
+  <text class="text" x="350" y="518">→</text>
+  <text class="text-cmd" x="365" y="518">cat /etc/passwd</text>
+  <text class="text" x="485" y="518">→</text>
+  <text class="text-cmd" x="500" y="518">ss -tulpn</text>
+  <text class="text" x="575" y="518">→</text>
+  <text class="text-cmd" x="590" y="518">env</text>
+</svg>

@@ -304,25 +304,25 @@ rsync -avP origen/ destino/
 
 ## 📋 Resumen de Herramientas
 
-| Categoría | Herramienta | Función |
-|-----------|-------------|---------|
-| Archivos | tree, ncdu | Visualización, análisis espacio |
-| Búsqueda | ripgrep, fd, bat | Buscar y ver archivos |
-| Terminal | tmux, screen | Sesiones múltiples |
-| Editores | vim, nano | Edición de archivos |
-| Seguridad | LinPEAS, pspy | Enumeración, monitoreo |
-| Monitor | htop, nethogs | Procesos, red |
-| Transfer | scp, rsync | Copiar archivos |
+| Categoría | Herramienta      | Función                         |
+| --------- | ---------------- | ------------------------------- |
+| Archivos  | tree, ncdu       | Visualización, análisis espacio |
+| Búsqueda  | ripgrep, fd, bat | Buscar y ver archivos           |
+| Terminal  | tmux, screen     | Sesiones múltiples              |
+| Editores  | vim, nano        | Edición de archivos             |
+| Seguridad | LinPEAS, pspy    | Enumeración, monitoreo          |
+| Monitor   | htop, nethogs    | Procesos, red                   |
+| Transfer  | scp, rsync       | Copiar archivos                 |
 
 ---
 
 ## 🔗 Enlaces de Descarga
 
-| Herramienta | Link |
-|-------------|------|
-| LinPEAS | [github.com/carlospolop/PEASS-ng](https://github.com/carlospolop/PEASS-ng) |
-| pspy | [github.com/DominicBreuker/pspy](https://github.com/DominicBreuker/pspy) |
-| GTFOBins | [gtfobins.github.io](https://gtfobins.github.io/) |
+| Herramienta             | Link                                                                                         |
+| ----------------------- | -------------------------------------------------------------------------------------------- |
+| LinPEAS                 | [github.com/carlospolop/PEASS-ng](https://github.com/carlospolop/PEASS-ng)                   |
+| pspy                    | [github.com/DominicBreuker/pspy](https://github.com/DominicBreuker/pspy)                     |
+| GTFOBins                | [gtfobins.github.io](https://gtfobins.github.io/)                                            |
 | Linux Exploit Suggester | [github.com/mzet-/linux-exploit-suggester](https://github.com/mzet-/linux-exploit-suggester) |
 
 ---

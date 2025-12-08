@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520">
+  <defs>
+    <style>
+      .bg { fill: #1a1a2e; }
+      .title { fill: #4ecca3; font-family: Arial, sans-serif; font-size: 20px; font-weight: bold; }
+      .subtitle { fill: #4ecca3; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; }
+      .box { fill: #16213e; stroke: #4ecca3; stroke-width: 2; rx: 5; }
+      .box-special { fill: #2d1b36; stroke: #f9a825; stroke-width: 2; rx: 5; }
+      .text { fill: #e0e0e0; font-family: monospace; font-size: 12px; }
+      .text-lg { fill: #e0e0e0; font-family: monospace; font-size: 14px; }
+      .text-perm { fill: #4ecca3; font-family: monospace; font-size: 16px; font-weight: bold; }
+      .text-num { fill: #f9a825; font-family: monospace; font-size: 14px; font-weight: bold; }
+      .text-desc { fill: #888; font-family: Arial, sans-serif; font-size: 11px; }
+      .perm-r { fill: #4ecca3; }
+      .perm-w { fill: #f9a825; }
+      .perm-x { fill: #e74c3c; }
+      .perm-s { fill: #9b59b6; }
+    </style>
+  </defs>
+  
+  <!-- Background -->
+  <rect class="bg" width="800" height="520"/>
+  
+  <!-- Title -->
+  <text class="title" x="400" y="30" text-anchor="middle">Permisos en Linux</text>
+  
+  <!-- Permission string breakdown -->
+  <rect class="box" x="50" y="50" width="700" height="100"/>
+  <text class="subtitle" x="70" y="75">Desglose de permisos: -rwxr-xr--</text>
+  
+  <!-- Permission characters -->
+  <text class="text-perm" x="100" y="110">-</text>
+  <text class="text-perm perm-r" x="130" y="110">r</text>
+  <text class="text-perm perm-w" x="160" y="110">w</text>
+  <text class="text-perm perm-x" x="190" y="110">x</text>
+  <text class="text-perm perm-r" x="230" y="110">r</text>
+  <text class="text-perm" x="260" y="110">-</text>
+  <text class="text-perm perm-x" x="290" y="110">x</text>
+  <text class="text-perm perm-r" x="330" y="110">r</text>
+  <text class="text-perm" x="360" y="110">-</text>
+  <text class="text-perm" x="390" y="110">-</text>
+  
+  <!-- Labels under permissions -->
+  <text class="text-desc" x="100" y="130">Tipo</text>
+  <text class="text-desc" x="160" y="130">Usuario</text>
+  <text class="text-desc" x="260" y="130">Grupo</text>
+  <text class="text-desc" x="360" y="130">Otros</text>
+  
+  <!-- Octal representation -->
+  <text class="text-lg" x="480" y="95">Octal:</text>
+  <text class="text-num" x="540" y="95">7</text>
+  <text class="text-num" x="580" y="95">5</text>
+  <text class="text-num" x="620" y="95">4</text>
+  <text class="text-desc" x="540" y="115">rwx</text>
+  <text class="text-desc" x="580" y="115">r-x</text>
+  <text class="text-desc" x="620" y="115">r--</text>
+  
+  <!-- chmod 754 -->
+  <text class="text" x="680" y="105">= chmod 754</text>
+  
+  <!-- Permission values table -->
+  <rect class="box" x="50" y="170" width="340" height="150"/>
+  <text class="subtitle" x="70" y="195">Valores de Permisos</text>
+  
+  <!-- Table headers -->
+  <text class="text" x="80" y="220" fill="#4ecca3">Permiso</text>
+  <text class="text" x="160" y="220" fill="#4ecca3">Símbolo</text>
+  <text class="text" x="240" y="220" fill="#4ecca3">Valor</text>
+  <text class="text" x="300" y="220" fill="#4ecca3">Binario</text>
+  
+  <!-- Read -->
+  <text class="text" x="80" y="245">Read</text>
+  <text class="text perm-r" x="160" y="245">r</text>
+  <text class="text-num" x="240" y="245">4</text>
+  <text class="text" x="300" y="245">100</text>
+  
+  <!-- Write -->
+  <text class="text" x="80" y="270">Write</text>
+  <text class="text perm-w" x="160" y="270">w</text>
+  <text class="text-num" x="240" y="270">2</text>
+  <text class="text" x="300" y="270">010</text>
+  
+  <!-- Execute -->
+  <text class="text" x="80" y="295">Execute</text>
+  <text class="text perm-x" x="160" y="295">x</text>
+  <text class="text-num" x="240" y="295">1</text>
+  <text class="text" x="300" y="295">001</text>
+  
+  <!-- Common combinations -->
+  <rect class="box" x="410" y="170" width="340" height="150"/>
+  <text class="subtitle" x="430" y="195">Combinaciones Comunes</text>
+  
+  <text class="text-num" x="440" y="225">7</text>
+  <text class="text" x="470" y="225">= rwx (4+2+1)</text>
+  <text class="text-desc" x="600" y="225">Todos los permisos</text>
+  
+  <text class="text-num" x="440" y="250">6</text>
+  <text class="text" x="470" y="250">= rw- (4+2)</text>
+  <text class="text-desc" x="600" y="250">Leer y escribir</text>
+  
+  <text class="text-num" x="440" y="275">5</text>
+  <text class="text" x="470" y="275">= r-x (4+1)</text>
+  <text class="text-desc" x="600" y="275">Leer y ejecutar</text>
+  
+  <text class="text-num" x="440" y="300">4</text>
+  <text class="text" x="470" y="300">= r-- (4)</text>
+  <text class="text-desc" x="600" y="300">Solo lectura</text>
+  
+  <!-- Special permissions -->
+  <rect class="box-special" x="50" y="340" width="700" height="160"/>
+  <text class="subtitle" x="70" y="365" fill="#f9a825">Permisos Especiales (Críticos para Pentesting)</text>
+  
+  <!-- SUID -->
+  <rect x="70" y="380" width="200" height="50" fill="#1a1a2e" stroke="#9b59b6" stroke-width="1" rx="3"/>
+  <text class="text perm-s" x="90" y="400">SUID (4000)</text>
+  <text class="text" x="90" y="420">-rwsr-xr-x</text>
+  
+  <!-- SGID -->
+  <rect x="290" y="380" width="200" height="50" fill="#1a1a2e" stroke="#9b59b6" stroke-width="1" rx="3"/>
+  <text class="text perm-s" x="310" y="400">SGID (2000)</text>
+  <text class="text" x="310" y="420">-rwxr-sr-x</text>
+  
+  <!-- Sticky -->
+  <rect x="510" y="380" width="200" height="50" fill="#1a1a2e" stroke="#9b59b6" stroke-width="1" rx="3"/>
+  <text class="text perm-s" x="530" y="400">Sticky (1000)</text>
+  <text class="text" x="530" y="420">drwxrwxrwt</text>
+  
+  <!-- Descriptions -->
+  <text class="text-desc" x="90" y="450">Ejecuta como propietario</text>
+  <text class="text-desc" x="90" y="465">Ej: /usr/bin/passwd</text>
+  
+  <text class="text-desc" x="310" y="450">Ejecuta como grupo</text>
+  <text class="text-desc" x="310" y="465">Heredar grupo en dirs</text>
+  
+  <text class="text-desc" x="530" y="450">Solo owner puede borrar</text>
+  <text class="text-desc" x="530" y="465">Ej: /tmp (1777)</text>
+  
+  <!-- Find SUID command -->
+  <text class="text" x="70" y="495" fill="#f9a825">Buscar SUID:</text>
+  <text class="text" x="180" y="495">find / -perm -4000 -type f 2>/dev/null</text>
+</svg>

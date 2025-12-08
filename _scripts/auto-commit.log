@@ -105,3 +105,10 @@
  3 files changed, 608 insertions(+)
  create mode 100644 bootcamp/semana-03/3-proyecto/proyecto-entorno-pentesting.md
 ✅ Auto-commit realizado: 2025-12-08 17:55:04
+[main 9a74edd] chore(auto): work in progress snapshot
+ 5 files changed, 953 insertions(+)
+ create mode 100644 bootcamp/semana-03/4-recursos/01-lecturas.md
+ create mode 100644 bootcamp/semana-03/4-recursos/02-videos.md
+ create mode 100644 bootcamp/semana-03/4-recursos/03-herramientas.md
+ create mode 100644 bootcamp/semana-03/5-glosario/glosario-linux.md
+✅ Auto-commit realizado: 2025-12-08 18:00:00
