@@ -1,7 +1,7 @@
 # ⚖️ Marco Legal del Hacking Ético
 
 <p align="center">
-  <img src="../0-assets/documento-autorizacion.svg" alt="Documento de Autorización" width="100%">
+  <img src="../0-assets/05-documento-autorizacion.svg" alt="Documento de Autorización" width="100%">
 </p>
 
 ## Introducción

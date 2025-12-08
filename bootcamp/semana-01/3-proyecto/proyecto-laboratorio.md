@@ -1,7 +1,7 @@
 # 🔬 Proyecto Semana 01: Configurar Laboratorio Completo
 
 <p align="center">
-  <img src="../0-assets/arquitectura-laboratorio.svg" alt="Arquitectura del Laboratorio" width="100%">
+  <img src="../0-assets/06-arquitectura-laboratorio.svg" alt="Arquitectura del Laboratorio" width="100%">
 </p>
 
 ## Objetivo del Proyecto

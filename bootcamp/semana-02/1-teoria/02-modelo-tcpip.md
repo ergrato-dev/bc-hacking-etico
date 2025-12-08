@@ -1,7 +1,7 @@
 # 🌍 Modelo TCP/IP
 
 <p align="center">
-  <img src="../0-assets/osi-vs-tcpip.svg" alt="Comparación OSI vs TCP/IP" width="100%">
+  <img src="../0-assets/02-osi-vs-tcpip.svg" alt="Comparación OSI vs TCP/IP" width="100%">
 </p>
 
 ## Introducción
@@ -117,7 +117,7 @@ El **modelo TCP/IP** es el modelo de red usado en Internet. A diferencia del OSI
 #### Three-Way Handshake (TCP)
 
 <p align="center">
-  <img src="../0-assets/tcp-handshake.svg" alt="TCP Three-Way Handshake" width="100%">
+  <img src="../0-assets/04-tcp-handshake.svg" alt="TCP Three-Way Handshake" width="100%">
 </p>
 
 ```

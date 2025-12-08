@@ -1,7 +1,7 @@
 # ⚙️ Administración del Sistema
 
 <p align="center">
-  <img src="../0-assets/admin-sistema.svg" alt="Administración del Sistema" width="100%">
+  <img src="../0-assets/04-admin-sistema.svg" alt="Administración del Sistema" width="100%">
 </p>
 
 ## Introducción

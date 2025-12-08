@@ -1,7 +1,7 @@
 # 🔐 ¿Qué es el Hacking Ético?
 
 <p align="center">
-  <img src="../0-assets/pilares-hacking-etico.svg" alt="Los tres pilares del Hacking Ético" width="100%">
+  <img src="../0-assets/02-pilares-hacking-etico.svg" alt="Los tres pilares del Hacking Ético" width="100%">
 </p>
 
 ## Introducción

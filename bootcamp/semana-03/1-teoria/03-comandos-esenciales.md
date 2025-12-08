@@ -1,7 +1,7 @@
 # 💻 Comandos Esenciales de Linux
 
 <p align="center">
-  <img src="../0-assets/comandos-linux.svg" alt="Comandos Linux" width="100%">
+  <img src="../0-assets/03-comandos-linux.svg" alt="Comandos Linux" width="100%">
 </p>
 
 ## Introducción

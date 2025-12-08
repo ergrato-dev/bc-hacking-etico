@@ -1,7 +1,7 @@
 # 🌐 Modelo OSI: Las 7 Capas
 
 <p align="center">
-  <img src="../0-assets/modelo-osi-capas.svg" alt="Las 7 capas del modelo OSI" width="100%">
+  <img src="../0-assets/01-modelo-osi-capas.svg" alt="Las 7 capas del modelo OSI" width="100%">
 </p>
 
 ## Introducción

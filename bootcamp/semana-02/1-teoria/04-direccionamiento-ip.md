@@ -1,7 +1,7 @@
 # 🔢 Direccionamiento IP y Subnetting
 
 <p align="center">
-  <img src="../0-assets/direccionamiento-ip.svg" alt="Direccionamiento IP" width="100%">
+  <img src="../0-assets/05-direccionamiento-ip.svg" alt="Direccionamiento IP" width="100%">
 </p>
 
 ## Introducción

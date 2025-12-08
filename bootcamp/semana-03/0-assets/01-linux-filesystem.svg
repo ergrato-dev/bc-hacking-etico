@@ -1,0 +1,225 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 580">
+  <defs>
+    <style>
+      .bg { fill: #1a1a2e; }
+      .title { fill: #4ecca3; font-family: Arial, sans-serif; font-size: 20px; font-weight: bold; }
+      .subtitle { fill: #4ecca3; font-family: Arial, sans-serif; font-size: 12px; font-weight: bold; }
+      .node { fill: #16213e; stroke: #4ecca3; stroke-width: 2; rx: 5; }
+      .node-critical { fill: #2d1b36; stroke: #f9a825; stroke-width: 2; rx: 5; }
+      .text { fill: #e0e0e0; font-family: monospace; font-size: 11px; }
+      .text-dir { fill: #4ecca3; font-family: monospace; font-size: 11px; font-weight: bold; }
+      .text-desc { fill: #888; font-family: Arial, sans-serif; font-size: 9px; }
+      .text-small { fill: #4ecca3; font-family: monospace; font-size: 9px; }
+      .line { stroke: #4ecca3; stroke-width: 1.5; fill: none; }
+      .line-critical { stroke: #f9a825; stroke-width: 1.5; fill: none; }
+    </style>
+  </defs>
+  
+  <!-- Background -->
+  <rect class="bg" width="800" height="580"/>
+  
+  <!-- Title -->
+  <text class="title" x="400" y="25" text-anchor="middle">Linux Filesystem Hierarchy (FHS)</text>
+  
+  <!-- Root node -->
+  <rect class="node-critical" x="370" y="40" width="60" height="25"/>
+  <text class="text-dir" x="400" y="57" text-anchor="middle">/</text>
+  
+  <!-- Horizontal line from root -->
+  <line class="line" x1="400" y1="65" x2="400" y2="80"/>
+  <line class="line" x1="45" y1="80" x2="755" y2="80"/>
+  
+  <!-- Vertical lines to first row -->
+  <line class="line" x1="45" y1="80" x2="45" y2="95"/>
+  <line class="line" x1="135" y1="80" x2="135" y2="95"/>
+  <line class="line" x1="225" y1="80" x2="225" y2="95"/>
+  <line class="line-critical" x1="315" y1="80" x2="315" y2="95"/>
+  <line class="line" x1="405" y1="80" x2="405" y2="95"/>
+  <line class="line-critical" x1="495" y1="80" x2="495" y2="95"/>
+  <line class="line" x1="585" y1="80" x2="585" y2="95"/>
+  <line class="line" x1="675" y1="80" x2="675" y2="95"/>
+  
+  <!-- First row of directories -->
+  <rect class="node" x="10" y="95" width="70" height="35"/>
+  <text class="text-dir" x="45" y="112" text-anchor="middle">/bin</text>
+  <text class="text-desc" x="45" y="124" text-anchor="middle">Binarios</text>
+  
+  <rect class="node" x="100" y="95" width="70" height="35"/>
+  <text class="text-dir" x="135" y="112" text-anchor="middle">/boot</text>
+  <text class="text-desc" x="135" y="124" text-anchor="middle">Arranque</text>
+  
+  <rect class="node" x="190" y="95" width="70" height="35"/>
+  <text class="text-dir" x="225" y="112" text-anchor="middle">/dev</text>
+  <text class="text-desc" x="225" y="124" text-anchor="middle">Dispositivos</text>
+  
+  <rect class="node-critical" x="280" y="95" width="70" height="35"/>
+  <text class="text-dir" x="315" y="112" text-anchor="middle">/etc</text>
+  <text class="text-desc" x="315" y="124" text-anchor="middle">Config</text>
+  
+  <rect class="node" x="370" y="95" width="70" height="35"/>
+  <text class="text-dir" x="405" y="112" text-anchor="middle">/home</text>
+  <text class="text-desc" x="405" y="124" text-anchor="middle">Usuarios</text>
+  
+  <rect class="node-critical" x="460" y="95" width="70" height="35"/>
+  <text class="text-dir" x="495" y="112" text-anchor="middle">/var</text>
+  <text class="text-desc" x="495" y="124" text-anchor="middle">Variables</text>
+  
+  <rect class="node" x="550" y="95" width="70" height="35"/>
+  <text class="text-dir" x="585" y="112" text-anchor="middle">/tmp</text>
+  <text class="text-desc" x="585" y="124" text-anchor="middle">Temporal</text>
+  
+  <rect class="node" x="640" y="95" width="70" height="35"/>
+  <text class="text-dir" x="675" y="112" text-anchor="middle">/root</text>
+  <text class="text-desc" x="675" y="124" text-anchor="middle">Admin</text>
+  
+  <!-- Second row label -->
+  <text class="text-desc" x="755" y="152" text-anchor="end">Otros:</text>
+  
+  <!-- Second row of directories (separate, no overlapping lines) -->
+  <rect class="node" x="10" y="145" width="70" height="35"/>
+  <text class="text-dir" x="45" y="162" text-anchor="middle">/lib</text>
+  <text class="text-desc" x="45" y="174" text-anchor="middle">Libs</text>
+  
+  <rect class="node" x="100" y="145" width="70" height="35"/>
+  <text class="text-dir" x="135" y="162" text-anchor="middle">/mnt</text>
+  <text class="text-desc" x="135" y="174" text-anchor="middle">Montaje</text>
+  
+  <rect class="node" x="190" y="145" width="70" height="35"/>
+  <text class="text-dir" x="225" y="162" text-anchor="middle">/opt</text>
+  <text class="text-desc" x="225" y="174" text-anchor="middle">Opcional</text>
+  
+  <rect class="node" x="280" y="145" width="70" height="35"/>
+  <text class="text-dir" x="315" y="162" text-anchor="middle">/proc</text>
+  <text class="text-desc" x="315" y="174" text-anchor="middle">Procesos</text>
+  
+  <rect class="node" x="370" y="145" width="70" height="35"/>
+  <text class="text-dir" x="405" y="162" text-anchor="middle">/sbin</text>
+  <text class="text-desc" x="405" y="174" text-anchor="middle">Bin admin</text>
+  
+  <rect class="node" x="460" y="145" width="70" height="35"/>
+  <text class="text-dir" x="495" y="162" text-anchor="middle">/usr</text>
+  <text class="text-desc" x="495" y="174" text-anchor="middle">Apps</text>
+  
+  <rect class="node" x="550" y="145" width="70" height="35"/>
+  <text class="text-dir" x="585" y="162" text-anchor="middle">/sys</text>
+  <text class="text-desc" x="585" y="174" text-anchor="middle">Kernel</text>
+  
+  <rect class="node" x="640" y="145" width="70" height="35"/>
+  <text class="text-dir" x="675" y="162" text-anchor="middle">/srv</text>
+  <text class="text-desc" x="675" y="174" text-anchor="middle">Servicios</text>
+  
+  <!-- Critical subdirectories section -->
+  <rect x="15" y="200" width="770" height="155" fill="none" stroke="#f9a825" stroke-width="1" stroke-dasharray="5,5" rx="5"/>
+  <text class="subtitle" x="30" y="218" fill="#f9a825">📁 Subdirectorios Críticos para Pentesting</text>
+  
+  <!-- /etc children box -->
+  <rect class="node-critical" x="25" y="230" width="180" height="115"/>
+  <text class="text-dir" x="115" y="248" text-anchor="middle">/etc/</text>
+  
+  <text class="text-small" x="35" y="268">├── passwd</text>
+  <text class="text-desc" x="110" y="268">Usuarios</text>
+  
+  <text class="text-small" x="35" y="285">├── shadow</text>
+  <text class="text-desc" x="110" y="285">Hashes</text>
+  
+  <text class="text-small" x="35" y="302">├── sudoers</text>
+  <text class="text-desc" x="110" y="302">Permisos sudo</text>
+  
+  <text class="text-small" x="35" y="319">├── crontab</text>
+  <text class="text-desc" x="110" y="319">Cron sistema</text>
+  
+  <text class="text-small" x="35" y="336">└── hosts</text>
+  <text class="text-desc" x="110" y="336">DNS local</text>
+  
+  <!-- /var children box -->
+  <rect class="node-critical" x="215" y="230" width="180" height="115"/>
+  <text class="text-dir" x="305" y="248" text-anchor="middle">/var/</text>
+  
+  <text class="text-small" x="225" y="268">├── log/</text>
+  <text class="text-desc" x="280" y="268">Logs del sistema</text>
+  
+  <text class="text-small" x="225" y="285">│   ├── auth.log</text>
+  <text class="text-desc" x="320" y="285">SSH, sudo</text>
+  
+  <text class="text-small" x="225" y="302">│   ├── syslog</text>
+  <text class="text-desc" x="320" y="302">Sistema</text>
+  
+  <text class="text-small" x="225" y="319">│   └── apache2/</text>
+  <text class="text-desc" x="330" y="319">Web</text>
+  
+  <text class="text-small" x="225" y="336">└── www/html/</text>
+  <text class="text-desc" x="320" y="336">Webroot</text>
+  
+  <!-- /home and other critical -->
+  <rect class="node" x="405" y="230" width="180" height="115"/>
+  <text class="text-dir" x="495" y="248" text-anchor="middle">/home/ y /root/</text>
+  
+  <text class="text-small" x="415" y="268">/home/user/</text>
+  <text class="text-desc" x="495" y="268">Dir usuario</text>
+  
+  <text class="text-small" x="415" y="285">├── .bashrc</text>
+  <text class="text-desc" x="490" y="285">Persistencia</text>
+  
+  <text class="text-small" x="415" y="302">├── .ssh/</text>
+  <text class="text-desc" x="475" y="302">Claves SSH</text>
+  
+  <text class="text-small" x="415" y="319">└── .bash_history</text>
+  <text class="text-desc" x="525" y="319">Historial</text>
+  
+  <text class="text-small" x="415" y="336">/root/</text>
+  <text class="text-desc" x="460" y="336">Lo mismo para root</text>
+  
+  <!-- /tmp and writable dirs -->
+  <rect class="node" x="595" y="230" width="180" height="115"/>
+  <text class="text-dir" x="685" y="248" text-anchor="middle">Escribibles</text>
+  
+  <text class="text-small" x="605" y="268">/tmp/</text>
+  <text class="text-desc" x="645" y="268">World-writable</text>
+  
+  <text class="text-small" x="605" y="285">/dev/shm/</text>
+  <text class="text-desc" x="675" y="285">RAM tmpfs</text>
+  
+  <text class="text-small" x="605" y="302">/var/tmp/</text>
+  <text class="text-desc" x="675" y="302">Persiste reboot</text>
+  
+  <text class="text-small" x="605" y="319">/run/</text>
+  <text class="text-desc" x="645" y="319">Runtime data</text>
+  
+  <text class="text-desc" x="605" y="340" fill="#f9a825">⚠ Sticky bit (1777)</text>
+  
+  <!-- Commands section -->
+  <rect x="15" y="370" width="770" height="195" fill="#16213e" stroke="#4ecca3" stroke-width="1" rx="5"/>
+  <text class="subtitle" x="30" y="390">🔍 Comandos de Enumeración</text>
+  
+  <!-- Column 1 -->
+  <text class="text" x="30" y="415" fill="#f9a825">Credenciales:</text>
+  <text class="text" x="30" y="435">cat /etc/passwd</text>
+  <text class="text" x="30" y="450">cat /etc/shadow</text>
+  <text class="text" x="30" y="465">cat /etc/sudoers</text>
+  <text class="text" x="30" y="480">sudo -l</text>
+  
+  <!-- Column 2 -->
+  <text class="text" x="200" y="415" fill="#f9a825">Tareas programadas:</text>
+  <text class="text" x="200" y="435">crontab -l</text>
+  <text class="text" x="200" y="450">cat /etc/crontab</text>
+  <text class="text" x="200" y="465">ls -la /etc/cron.*</text>
+  <text class="text" x="200" y="480">systemctl list-timers</text>
+  
+  <!-- Column 3 -->
+  <text class="text" x="400" y="415" fill="#f9a825">Logs y archivos:</text>
+  <text class="text" x="400" y="435">cat /var/log/auth.log</text>
+  <text class="text" x="400" y="450">cat ~/.bash_history</text>
+  <text class="text" x="400" y="465">ls -la /home/</text>
+  <text class="text" x="400" y="480">find / -writable 2>/dev/null</text>
+  
+  <!-- Column 4 -->
+  <text class="text" x="600" y="415" fill="#f9a825">SUID/SGID:</text>
+  <text class="text" x="600" y="435">find / -perm -4000 2>/dev/null</text>
+  <text class="text" x="600" y="450">find / -perm -2000 2>/dev/null</text>
+  <text class="text" x="600" y="465">getcap -r / 2>/dev/null</text>
+  
+  <!-- Bottom tip -->
+  <rect x="30" y="505" width="740" height="50" fill="#2d1b36" stroke="#f9a825" stroke-width="1" rx="3"/>
+  <text class="text" x="45" y="525" fill="#f9a825">💡 LinPEAS automatiza esta enumeración:</text>
+  <text class="text" x="45" y="543">curl -L https://github.com/carlospolop/PEASS-ng/releases/latest/download/linpeas.sh | sh</text>
+</svg>

@@ -1,7 +1,7 @@
 # 🔌 Protocolos Esenciales
 
 <p align="center">
-  <img src="../0-assets/protocolos-red.svg" alt="Protocolos de Red" width="100%">
+  <img src="../0-assets/03-protocolos-red.svg" alt="Protocolos de Red" width="100%">
 </p>
 
 ## Introducción
@@ -120,7 +120,7 @@ Los **protocolos** son reglas que definen cómo se comunican los dispositivos en
 ### DNS (Puerto 53)
 
 <p align="center">
-  <img src="../0-assets/dns-resolucion.svg" alt="Resolución DNS" width="100%">
+  <img src="../0-assets/06-dns-resolucion.svg" alt="Resolución DNS" width="100%">
 </p>
 
 ```
