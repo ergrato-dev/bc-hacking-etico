@@ -116,6 +116,10 @@ El **modelo TCP/IP** es el modelo de red usado en Internet. A diferencia del OSI
 
 #### Three-Way Handshake (TCP)
 
+<p align="center">
+  <img src="../0-assets/tcp-handshake.svg" alt="TCP Three-Way Handshake" width="100%">
+</p>
+
 ```
     Cliente                         Servidor
        │                               │

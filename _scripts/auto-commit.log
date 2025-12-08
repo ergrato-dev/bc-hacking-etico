@@ -75,3 +75,12 @@
  create mode 100644 bootcamp/semana-02/4-recursos/03-herramientas.md
  create mode 100644 bootcamp/semana-02/5-glosario/glosario-redes.md
 ✅ Auto-commit realizado: 2025-12-08 17:30:00
+[main db84a0a] chore(auto): work in progress snapshot
+ 13 files changed, 828 insertions(+), 138 deletions(-)
+ create mode 100644 bootcamp/semana-02/0-assets/direccionamiento-ip.svg
+ create mode 100644 bootcamp/semana-02/0-assets/dns-resolucion.svg
+ create mode 100644 bootcamp/semana-02/0-assets/modelo-osi-capas.svg
+ create mode 100644 bootcamp/semana-02/0-assets/osi-vs-tcpip.svg
+ create mode 100644 bootcamp/semana-02/0-assets/protocolos-red.svg
+ create mode 100644 bootcamp/semana-02/0-assets/tcp-handshake.svg
+✅ Auto-commit realizado: 2025-12-08 17:35:02

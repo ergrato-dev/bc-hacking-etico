@@ -119,6 +119,10 @@ Los **protocolos** son reglas que definen cómo se comunican los dispositivos en
 
 ### DNS (Puerto 53)
 
+<p align="center">
+  <img src="../0-assets/dns-resolucion.svg" alt="Resolución DNS" width="100%">
+</p>
+
 ```
 ┌─────────────────────────────────────────────────────────────────┐
 │  DNS - Domain Name System                                       │

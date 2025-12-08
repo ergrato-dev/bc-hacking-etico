@@ -85,7 +85,7 @@
   <polygon points="105,100 112,96 112,104" fill="#4ecca3"/>
   
   <!-- Query/Response Example -->
-  <rect x="20" y="170" width="460" height="80" rx="5" stroke="#888" stroke-width="1" fill="none"/>
+  <rect x="20" y="170" width="460" height="95" rx="5" stroke="#888" stroke-width="1" fill="none"/>
   <text class="subtitle" x="250" y="190" text-anchor="middle">Ejemplo: Resolver google.com</text>
   
   <text class="text-ip" x="30" y="210">1. Cliente pregunta: "¿Cuál es la IP de google.com?"</text>
