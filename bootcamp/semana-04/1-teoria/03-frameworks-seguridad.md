@@ -40,22 +40,22 @@ MITRE ATT&CK
 
 ### Las 14 Tácticas (Enterprise)
 
-| # | Táctica | Objetivo | Ejemplo de Técnica |
-|---|---------|----------|-------------------|
-| 1 | **Reconnaissance** | Recopilar información | Active Scanning |
-| 2 | **Resource Development** | Preparar infraestructura | Acquire Infrastructure |
-| 3 | **Initial Access** | Entrar al sistema | Phishing, Exploit Public App |
-| 4 | **Execution** | Ejecutar código malicioso | PowerShell, Python |
-| 5 | **Persistence** | Mantener acceso | Scheduled Tasks, Registry |
-| 6 | **Privilege Escalation** | Obtener más permisos | SUID, Token Manipulation |
-| 7 | **Defense Evasion** | Evitar detección | Obfuscation, Clear Logs |
-| 8 | **Credential Access** | Robar credenciales | Keylogging, Dumping |
-| 9 | **Discovery** | Explorar el entorno | Network Scanning |
-| 10 | **Lateral Movement** | Moverse en la red | SSH, RDP, SMB |
-| 11 | **Collection** | Recopilar datos | Screen Capture, Clipboard |
-| 12 | **Command & Control** | Comunicación con atacante | HTTP, DNS tunneling |
-| 13 | **Exfiltration** | Extraer datos | Cloud Storage, USB |
-| 14 | **Impact** | Causar daño | Ransomware, Wiper |
+| #   | Táctica                  | Objetivo                  | Ejemplo de Técnica           |
+| --- | ------------------------ | ------------------------- | ---------------------------- |
+| 1   | **Reconnaissance**       | Recopilar información     | Active Scanning              |
+| 2   | **Resource Development** | Preparar infraestructura  | Acquire Infrastructure       |
+| 3   | **Initial Access**       | Entrar al sistema         | Phishing, Exploit Public App |
+| 4   | **Execution**            | Ejecutar código malicioso | PowerShell, Python           |
+| 5   | **Persistence**          | Mantener acceso           | Scheduled Tasks, Registry    |
+| 6   | **Privilege Escalation** | Obtener más permisos      | SUID, Token Manipulation     |
+| 7   | **Defense Evasion**      | Evitar detección          | Obfuscation, Clear Logs      |
+| 8   | **Credential Access**    | Robar credenciales        | Keylogging, Dumping          |
+| 9   | **Discovery**            | Explorar el entorno       | Network Scanning             |
+| 10  | **Lateral Movement**     | Moverse en la red         | SSH, RDP, SMB                |
+| 11  | **Collection**           | Recopilar datos           | Screen Capture, Clipboard    |
+| 12  | **Command & Control**    | Comunicación con atacante | HTTP, DNS tunneling          |
+| 13  | **Exfiltration**         | Extraer datos             | Cloud Storage, USB           |
+| 14  | **Impact**               | Causar daño               | Ransomware, Wiper            |
 
 ### Ejemplo: Técnica T1059 (Command and Scripting Interpreter)
 
@@ -93,6 +93,7 @@ Técnica: T1136.001 - Create Account: Local Account
 ### ATT&CK Navigator
 
 Herramienta visual para mapear técnicas:
+
 - URL: https://mitre-attack.github.io/attack-navigator/
 - Permite crear "layers" personalizados
 - Útil para documentar en reportes
@@ -118,13 +119,13 @@ Donde:
 
 ### Ejemplos Famosos
 
-| CVE | Nombre | Descripción | CVSS |
-|-----|--------|-------------|------|
-| CVE-2021-44228 | Log4Shell | RCE en Log4j | 10.0 |
-| CVE-2017-0144 | EternalBlue | SMBv1 RCE (WannaCry) | 8.1 |
-| CVE-2014-0160 | Heartbleed | OpenSSL memory leak | 7.5 |
-| CVE-2014-6271 | Shellshock | Bash RCE | 9.8 |
-| CVE-2021-34527 | PrintNightmare | Windows Print Spooler | 8.8 |
+| CVE            | Nombre         | Descripción           | CVSS |
+| -------------- | -------------- | --------------------- | ---- |
+| CVE-2021-44228 | Log4Shell      | RCE en Log4j          | 10.0 |
+| CVE-2017-0144  | EternalBlue    | SMBv1 RCE (WannaCry)  | 8.1  |
+| CVE-2014-0160  | Heartbleed     | OpenSSL memory leak   | 7.5  |
+| CVE-2014-6271  | Shellshock     | Bash RCE              | 9.8  |
+| CVE-2021-34527 | PrintNightmare | Windows Print Spooler | 8.8  |
 
 ### Ciclo de Vida de un CVE
 
@@ -165,12 +166,12 @@ Sistema estandarizado para calificar la severidad de vulnerabilidades en una esc
 
 ### Versiones
 
-| Versión | Estado | Uso |
-|---------|--------|-----|
-| CVSS 2.0 | Legacy | Aún en algunos sistemas |
-| CVSS 3.0 | Común | Ampliamente adoptado |
-| CVSS 3.1 | Actual | Estándar actual |
-| CVSS 4.0 | Nuevo | Adoptándose gradualmente |
+| Versión  | Estado | Uso                      |
+| -------- | ------ | ------------------------ |
+| CVSS 2.0 | Legacy | Aún en algunos sistemas  |
+| CVSS 3.0 | Común  | Ampliamente adoptado     |
+| CVSS 3.1 | Actual | Estándar actual          |
+| CVSS 4.0 | Nuevo  | Adoptándose gradualmente |
 
 ### Grupos de Métricas (CVSS 3.1)
 
@@ -202,22 +203,22 @@ CVSS Score
 
 ### Valores de Attack Vector
 
-| Valor | Abreviación | Descripción | Impacto |
-|-------|-------------|-------------|---------|
-| Network | AV:N | Explotable remotamente | Mayor |
-| Adjacent | AV:A | Requiere red local | |
-| Local | AV:L | Requiere acceso local | |
-| Physical | AV:P | Requiere acceso físico | Menor |
+| Valor    | Abreviación | Descripción            | Impacto |
+| -------- | ----------- | ---------------------- | ------- |
+| Network  | AV:N        | Explotable remotamente | Mayor   |
+| Adjacent | AV:A        | Requiere red local     |         |
+| Local    | AV:L        | Requiere acceso local  |         |
+| Physical | AV:P        | Requiere acceso físico | Menor   |
 
 ### Escala de Severidad
 
-| Score | Severidad | Color |
-|-------|-----------|-------|
-| 0.0 | None | Gris |
-| 0.1 - 3.9 | Low | Verde |
-| 4.0 - 6.9 | Medium | Amarillo |
-| 7.0 - 8.9 | High | Naranja |
-| 9.0 - 10.0 | Critical | Rojo |
+| Score      | Severidad | Color    |
+| ---------- | --------- | -------- |
+| 0.0        | None      | Gris     |
+| 0.1 - 3.9  | Low       | Verde    |
+| 4.0 - 6.9  | Medium    | Amarillo |
+| 7.0 - 8.9  | High      | Naranja  |
+| 9.0 - 10.0 | Critical  | Rojo     |
 
 ### Ejemplo: CVE-2021-44228 (Log4Shell)
 
@@ -265,26 +266,26 @@ CWE (Tipo de debilidad)
 
 ### CWE Top 25 (2023)
 
-| # | CWE ID | Nombre | Tipo |
-|---|--------|--------|------|
-| 1 | CWE-787 | Out-of-bounds Write | Memory |
-| 2 | CWE-79 | Cross-site Scripting (XSS) | Web |
-| 3 | CWE-89 | SQL Injection | Web |
-| 4 | CWE-416 | Use After Free | Memory |
-| 5 | CWE-78 | OS Command Injection | Injection |
-| 6 | CWE-20 | Improper Input Validation | Input |
-| 7 | CWE-125 | Out-of-bounds Read | Memory |
-| 8 | CWE-22 | Path Traversal | Files |
-| 9 | CWE-352 | CSRF | Web |
-| 10 | CWE-434 | Unrestricted Upload | Files |
+| #   | CWE ID  | Nombre                     | Tipo      |
+| --- | ------- | -------------------------- | --------- |
+| 1   | CWE-787 | Out-of-bounds Write        | Memory    |
+| 2   | CWE-79  | Cross-site Scripting (XSS) | Web       |
+| 3   | CWE-89  | SQL Injection              | Web       |
+| 4   | CWE-416 | Use After Free             | Memory    |
+| 5   | CWE-78  | OS Command Injection       | Injection |
+| 6   | CWE-20  | Improper Input Validation  | Input     |
+| 7   | CWE-125 | Out-of-bounds Read         | Memory    |
+| 8   | CWE-22  | Path Traversal             | Files     |
+| 9   | CWE-352 | CSRF                       | Web       |
+| 10  | CWE-434 | Unrestricted Upload        | Files     |
 
 ### Uso en Reportes
 
 ```markdown
 ## Vulnerabilidad: SQL Injection en Login
 
-**CWE:** CWE-89 - Improper Neutralization of Special Elements 
-         used in an SQL Command ('SQL Injection')
+**CWE:** CWE-89 - Improper Neutralization of Special Elements
+used in an SQL Command ('SQL Injection')
 
 **Descripción:** El parámetro 'username' es vulnerable a inyección SQL.
 
@@ -297,12 +298,12 @@ CWE (Tipo de debilidad)
 
 ## 🎓 Resumen
 
-| Framework | Propósito | Ejemplo |
-|-----------|-----------|---------|
+| Framework        | Propósito                    | Ejemplo                |
+| ---------------- | ---------------------------- | ---------------------- |
 | **MITRE ATT&CK** | Documentar TTPs de atacantes | T1059.001 - PowerShell |
-| **CVE** | Identificar vulnerabilidades | CVE-2021-44228 |
-| **CVSS** | Calificar severidad | 10.0 Critical |
-| **CWE** | Clasificar debilidades | CWE-89 SQL Injection |
+| **CVE**          | Identificar vulnerabilidades | CVE-2021-44228         |
+| **CVSS**         | Calificar severidad          | 10.0 Critical          |
+| **CWE**          | Clasificar debilidades       | CWE-89 SQL Injection   |
 
 ---
 

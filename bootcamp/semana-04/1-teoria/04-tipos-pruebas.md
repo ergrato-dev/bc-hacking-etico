@@ -29,21 +29,25 @@ Conocimiento del pentester: NINGUNO
 ```
 
 **Ventajas:**
+
 - Simula un atacante externo real
 - Descubre lo que un atacante vería
 - Sin sesgos por conocimiento previo
 
 **Desventajas:**
+
 - Consume más tiempo
 - Puede no encontrar vulnerabilidades internas
 - Cobertura limitada
 
 **Ideal para:**
+
 - Evaluar defensa perimetral
 - Simular ataques externos
 - Validar controles de acceso
 
 **Ejemplo:**
+
 ```
 Cliente: "Aquí está nuestra URL: https://empresa.com"
 Pentester: Comienza desde cero, como un atacante real.
@@ -66,23 +70,27 @@ Conocimiento del pentester: TOTAL
 ```
 
 **Ventajas:**
+
 - Cobertura máxima
 - Encuentra vulnerabilidades profundas
 - Más eficiente en tiempo
 - Revisión de código incluida
 
 **Desventajas:**
+
 - No simula atacante externo real
 - Puede generar falsos positivos
 - Requiere más recursos del cliente
 
 **Ideal para:**
+
 - Auditorías de código
 - Evaluaciones de compliance
 - Sistemas críticos
 - Pre-producción
 
 **Ejemplo:**
+
 ```
 Cliente proporciona:
 ├── Acceso VPN
@@ -107,21 +115,25 @@ Conocimiento del pentester: PARCIAL
 ```
 
 **Ventajas:**
+
 - Balance entre realismo y eficiencia
 - Simula atacante interno o credenciales robadas
 - Cobertura razonable
 
 **Desventajas:**
+
 - No completamente realista
 - Puede perder algunas vulnerabilidades
 
 **Ideal para:**
+
 - Evaluaciones regulares
 - Pruebas de aplicaciones web
 - Simular insider threat
 - Verificar seguridad post-autenticación
 
 **Ejemplo:**
+
 ```
 Cliente proporciona:
 ├── Cuenta de usuario estándar
@@ -145,14 +157,14 @@ Cliente proporciona:
  Externo            Interno              Auditor
 ```
 
-| Aspecto | Black Box | Gray Box | White Box |
-|---------|-----------|----------|-----------|
-| Conocimiento | Ninguno | Parcial | Total |
-| Tiempo | Más | Medio | Menos |
-| Cobertura | Menor | Media | Mayor |
-| Realismo | Mayor | Medio | Menor |
-| Costo | Más horas | Medio | Menos horas |
-| Simula | Atacante externo | Insider/Credenciales robadas | Auditor |
+| Aspecto      | Black Box        | Gray Box                     | White Box   |
+| ------------ | ---------------- | ---------------------------- | ----------- |
+| Conocimiento | Ninguno          | Parcial                      | Total       |
+| Tiempo       | Más              | Medio                        | Menos       |
+| Cobertura    | Menor            | Media                        | Mayor       |
+| Realismo     | Mayor            | Medio                        | Menor       |
+| Costo        | Más horas        | Medio                        | Menos horas |
+| Simula       | Atacante externo | Insider/Credenciales robadas | Auditor     |
 
 ---
 
@@ -175,6 +187,7 @@ Características:
 ```
 
 **Actividades típicas:**
+
 - Phishing dirigido (spear phishing)
 - Evasión de controles de seguridad
 - Movimiento lateral prolongado
@@ -183,13 +196,13 @@ Características:
 
 **Diferencia con Pentest:**
 
-| Pentest | Red Team |
-|---------|----------|
+| Pentest                    | Red Team                   |
+| -------------------------- | -------------------------- |
 | Encontrar vulnerabilidades | Lograr objetivo específico |
-| Scope definido | Scope amplio |
-| Tiempo limitado | Operación prolongada |
-| Blue Team sabe | Blue Team no sabe |
-| Técnico | Técnico + Social + Físico |
+| Scope definido             | Scope amplio               |
+| Tiempo limitado            | Operación prolongada       |
+| Blue Team sabe             | Blue Team no sabe          |
+| Técnico                    | Técnico + Social + Físico  |
 
 ---
 
@@ -210,6 +223,7 @@ Responsabilidades:
 ```
 
 **Herramientas comunes:**
+
 - SIEM (Splunk, ELK)
 - EDR (CrowdStrike, Carbon Black)
 - Firewalls, IDS/IPS
@@ -238,6 +252,7 @@ Modelo:
 ```
 
 **Beneficios:**
+
 - Red Team muestra técnicas a Blue Team
 - Blue Team aprende a detectar mejor
 - Mejora continua de defensas
@@ -250,14 +265,14 @@ Modelo:
 
 ### Vulnerability Assessment vs Penetration Testing
 
-| Aspecto | Vulnerability Assessment | Penetration Testing |
-|---------|-------------------------|---------------------|
-| Objetivo | Identificar vulnerabilidades | Explotar vulnerabilidades |
-| Profundidad | Superficial | Profundo |
-| Automatización | Alta (escáneres) | Baja (manual) |
-| Explotación | No | Sí |
-| Impacto demostrado | No | Sí |
-| Frecuencia | Continua/mensual | Anual/semestral |
+| Aspecto            | Vulnerability Assessment     | Penetration Testing       |
+| ------------------ | ---------------------------- | ------------------------- |
+| Objetivo           | Identificar vulnerabilidades | Explotar vulnerabilidades |
+| Profundidad        | Superficial                  | Profundo                  |
+| Automatización     | Alta (escáneres)             | Baja (manual)             |
+| Explotación        | No                           | Sí                        |
+| Impacto demostrado | No                           | Sí                        |
+| Frecuencia         | Continua/mensual             | Anual/semestral           |
 
 ### Security Audit
 
@@ -287,17 +302,17 @@ Modelo:
 
 ### Por Objetivo
 
-| Tipo | Objetivo | Ejemplo |
-|------|----------|---------|
-| **Network Pentest** | Infraestructura de red | Servidores, routers, firewalls |
-| **Web App Pentest** | Aplicaciones web | OWASP Top 10 |
-| **Mobile Pentest** | Apps móviles | Android, iOS |
-| **API Pentest** | APIs REST/GraphQL | Autenticación, autorización |
-| **Cloud Pentest** | Infraestructura cloud | AWS, Azure, GCP |
-| **IoT Pentest** | Dispositivos IoT | Firmware, protocolos |
-| **Social Engineering** | Factor humano | Phishing, vishing |
-| **Physical Pentest** | Seguridad física | Acceso a instalaciones |
-| **Wireless Pentest** | Redes inalámbricas | WiFi, Bluetooth |
+| Tipo                   | Objetivo               | Ejemplo                        |
+| ---------------------- | ---------------------- | ------------------------------ |
+| **Network Pentest**    | Infraestructura de red | Servidores, routers, firewalls |
+| **Web App Pentest**    | Aplicaciones web       | OWASP Top 10                   |
+| **Mobile Pentest**     | Apps móviles           | Android, iOS                   |
+| **API Pentest**        | APIs REST/GraphQL      | Autenticación, autorización    |
+| **Cloud Pentest**      | Infraestructura cloud  | AWS, Azure, GCP                |
+| **IoT Pentest**        | Dispositivos IoT       | Firmware, protocolos           |
+| **Social Engineering** | Factor humano          | Phishing, vishing              |
+| **Physical Pentest**   | Seguridad física       | Acceso a instalaciones         |
+| **Wireless Pentest**   | Redes inalámbricas     | WiFi, Bluetooth                |
 
 ---
 
@@ -329,14 +344,14 @@ Modelo:
 
 ## 🎓 Resumen
 
-| Tipo | Conocimiento | Simula | Mejor para |
-|------|--------------|--------|------------|
-| **Black Box** | Ninguno | Atacante externo | Perimetral |
-| **Gray Box** | Parcial | Insider | Apps web |
-| **White Box** | Total | Auditor | Código, críticos |
-| **Red Team** | Variable | APT | Programa completo |
-| **Blue Team** | Total (defensa) | SOC | Detección |
-| **Purple Team** | Colaborativo | Mejora continua | Madurez |
+| Tipo            | Conocimiento    | Simula           | Mejor para        |
+| --------------- | --------------- | ---------------- | ----------------- |
+| **Black Box**   | Ninguno         | Atacante externo | Perimetral        |
+| **Gray Box**    | Parcial         | Insider          | Apps web          |
+| **White Box**   | Total           | Auditor          | Código, críticos  |
+| **Red Team**    | Variable        | APT              | Programa completo |
+| **Blue Team**   | Total (defensa) | SOC              | Detección         |
+| **Purple Team** | Colaborativo    | Mejora continua  | Madurez           |
 
 ---
 

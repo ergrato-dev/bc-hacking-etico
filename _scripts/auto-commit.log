@@ -160,3 +160,10 @@
 [main e14b4af] chore(auto): work in progress snapshot
  1 file changed, 20 insertions(+)
 ✅ Auto-commit realizado: 2025-12-08 18:45:04
+[main ddc82d9] chore(auto): work in progress snapshot
+ 6 files changed, 1360 insertions(+)
+ create mode 100644 bootcamp/semana-04/1-teoria/01-terminologia-seguridad.md
+ create mode 100644 bootcamp/semana-04/1-teoria/02-metodologias-pentest.md
+ create mode 100644 bootcamp/semana-04/1-teoria/03-frameworks-seguridad.md
+ create mode 100644 bootcamp/semana-04/1-teoria/04-tipos-pruebas.md
+✅ Auto-commit realizado: 2025-12-08 18:50:00
