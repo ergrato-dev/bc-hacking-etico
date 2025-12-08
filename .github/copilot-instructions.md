@@ -93,7 +93,7 @@ El proyecto usa auto-commits automáticos cada 5 minutos para no perder progreso
 
 ```bash
 # Crontab entry (solo para desarrollo local)
-*/5 * * * * cd /path/to/bc-hackingetico && git add -A && git commit -m "chore(auto): work in progress snapshot" --allow-empty-message 2>/dev/null || true
+*/5 * * * * cd /path/to/bc-hacking-etico && git add -A && git commit -m "chore(auto): work in progress snapshot" --allow-empty-message 2>/dev/null || true
 ```
 
 ### Formato de Contenido

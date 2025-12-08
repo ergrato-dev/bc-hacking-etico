@@ -1,0 +1,238 @@
+# ====================================
+# Bootcamp Hacking Ético - .gitignore
+# ====================================
+
+# WHY: Ignorar archivos del sistema operativo
+# WHAT FOR: Evitar conflictos entre diferentes OS
+# IMPACT: Repositorio limpio y portable
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Linux
+*~
+.fuse_hidden*
+.Trash-*
+.nfs*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# ====================================
+# IDEs y Editores
+# ====================================
+
+# WHY: Cada desarrollador usa su propio IDE
+# WHAT FOR: Evitar conflictos de configuración personal
+# IMPACT: Colaboración sin fricciones
+
+# VSCode (mantener .vscode para configuración compartida)
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# JetBrains (PyCharm, IntelliJ, etc.)
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Vim
+*.swp
+*.swo
+*.swn
+*~
+
+# Emacs
+*~
+\#*\#
+.#*
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# ====================================
+# Python
+# ====================================
+
+# WHY: Archivos generados por Python/pip
+# WHAT FOR: No versionar código compilado ni dependencias
+# IMPACT: Repositorio más ligero y reproducible
+
+# Bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+ENV/
+env/
+.env
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+*.whl
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Pytest
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ====================================
+# Logs y temporales
+# ====================================
+
+# WHY: Logs son específicos de cada ejecución
+# WHAT FOR: No llenar el repo con archivos de debug
+# IMPACT: Historial de git más limpio
+
+*.log
+logs/
+*.tmp
+*.temp
+*.bak
+*.backup
+
+# Auto-commit logs (generado por _scripts/)
+_scripts/*.log
+
+# ====================================
+# Seguridad - CRÍTICO
+# ====================================
+
+# WHY: NUNCA subir credenciales o datos sensibles
+# WHAT FOR: Proteger información confidencial
+# IMPACT: Evitar brechas de seguridad graves
+
+# Credenciales y secretos
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+.env
+.env.*
+!.env.example
+secrets/
+credentials/
+*.secret
+
+# SSH keys
+id_rsa
+id_rsa.pub
+id_ed25519
+id_ed25519.pub
+
+# API keys y tokens
+*token*
+*api_key*
+*.apikey
+
+# ====================================
+# Herramientas de Hacking
+# ====================================
+
+# WHY: Resultados de escaneos contienen info sensible
+# WHAT FOR: No exponer datos de objetivos (incluso labs)
+# IMPACT: Buenas prácticas de OPSEC
+
+# Resultados de Nmap
+*.nmap
+*.gnmap
+*.xml
+
+# Metasploit
+*.rc
+loot/
+*.msf*
+
+# Burp Suite
+*.burp
+burp_state/
+
+# Wordlists personalizadas con datos sensibles
+custom_wordlists/
+
+# Screenshots de pruebas
+screenshots/
+
+# Datos extraídos
+exfil/
+extracted/
+dumps/
+
+# ====================================
+# Laboratorios y VMs
+# ====================================
+
+# WHY: VMs son muy pesadas para git
+# WHAT FOR: Evitar repos de varios GB
+# IMPACT: Clone rápido del repositorio
+
+# VirtualBox
+*.vbox
+*.vbox-prev
+*.vdi
+*.vmdk
+*.vhd
+
+# VMware
+*.vmx
+*.vmxf
+*.vmsd
+*.vmsn
+*.vmss
+
+# Vagrant
+.vagrant/
+Vagrantfile.local
+
+# Docker (solo ignorar datos locales)
+docker-compose.override.yml
+
+# ====================================
+# Misceláneos
+# ====================================
+
+# Archivos de notas personales
+NOTES.md
+TODO.md
+personal/
+scratch/
+
+# Archivos comprimidos de prueba
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
+
+# Pero permitir recursos del bootcamp
+!4-recursos/*.pdf
+!4-recursos/*.zip

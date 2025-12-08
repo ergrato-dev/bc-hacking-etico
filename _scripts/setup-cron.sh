@@ -19,10 +19,10 @@
 # WHY: Definimos las rutas como variables
 # WHAT FOR: Centralizar configuración y evitar errores de typo
 # IMPACT: Mantenimiento más sencillo del script
-SCRIPT_DIR="/home/epti/Documents/epti-dev/bc-channel/bc-hackingetico/_scripts"
+SCRIPT_DIR="/home/epti/Documents/epti-dev/bc-channel/bc-hacking-etico/_scripts"
 SCRIPT_PATH="$SCRIPT_DIR/auto-commit.sh"
 CRON_JOB="*/5 * * * * $SCRIPT_PATH >> $SCRIPT_DIR/auto-commit.log 2>&1"
-CRON_MARKER="bc-hackingetico-autocommit"
+CRON_MARKER="bc-hacking-etico-autocommit"
 
 # WHY: Función para instalar el cron job
 # WHAT FOR: Agregar la tarea programada al crontab del usuario

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 200">
+  <!-- Background -->
+  <rect width="800" height="200" fill="#0d1117"/>
+  
+  <!-- Grid pattern (hacker aesthetic) -->
+  <defs>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#1a2332" stroke-width="0.5"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="200" fill="url(#grid)"/>
+  
+  <!-- Terminal window frame -->
+  <rect x="50" y="30" width="700" height="140" rx="8" fill="#161b22" stroke="#30363d" stroke-width="2"/>
+  
+  <!-- Terminal header -->
+  <rect x="50" y="30" width="700" height="30" rx="8" fill="#21262d"/>
+  <rect x="50" y="52" width="700" height="8" fill="#161b22"/>
+  
+  <!-- Terminal buttons -->
+  <circle cx="75" cy="45" r="6" fill="#ff5f56"/>
+  <circle cx="95" cy="45" r="6" fill="#ffbd2e"/>
+  <circle cx="115" cy="45" r="6" fill="#27c93f"/>
+  
+  <!-- Terminal title -->
+  <text x="400" y="50" font-family="SF Mono, Monaco, Consolas, monospace" font-size="12" fill="#8b949e" text-anchor="middle">root@kali:~/bootcamp</text>
+  
+  <!-- Main title with hacker green -->
+  <text x="400" y="95" font-family="SF Mono, Monaco, Consolas, monospace" font-size="28" font-weight="bold" fill="#00ff41" text-anchor="middle">
+    <tspan fill="#8b949e">$</tspan> BOOTCAMP HACKING ÉTICO
+  </text>
+  
+  <!-- Subtitle -->
+  <text x="400" y="125" font-family="SF Mono, Monaco, Consolas, monospace" font-size="14" fill="#58a6ff" text-anchor="middle">Zero to Hero en 16 semanas | 4h/semana</text>
+  
+  <!-- Command line prompt -->
+  <text x="80" y="155" font-family="SF Mono, Monaco, Consolas, monospace" font-size="12" fill="#8b949e">
+    <tspan fill="#27c93f">→</tspan> De principiante a pentester profesional
+    <tspan fill="#00ff41" class="cursor">█</tspan>
+  </text>
+  
+  <!-- Decorative elements - Lock icon (left) -->
+  <g transform="translate(60, 85)">
+    <rect x="5" y="12" width="16" height="12" rx="2" fill="none" stroke="#00ff41" stroke-width="1.5"/>
+    <path d="M8 12V8a5 5 0 0 1 10 0v4" fill="none" stroke="#00ff41" stroke-width="1.5" stroke-linecap="round"/>
+  </g>
+  
+  <!-- Decorative elements - Shield icon (right) -->
+  <g transform="translate(710, 85)">
+    <path d="M13 2L3 7v6c0 5.5 3.8 10.7 10 12 6.2-1.3 10-6.5 10-12V7l-10-5z" fill="none" stroke="#00ff41" stroke-width="1.5" stroke-linejoin="round"/>
+    <path d="M9 12l2 2 4-4" fill="none" stroke="#00ff41" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

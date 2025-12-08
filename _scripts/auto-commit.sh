@@ -15,7 +15,7 @@
 # WHY: Definimos la ruta del proyecto como variable
 # WHAT FOR: Facilitar la reutilización y modificación del script
 # IMPACT: Un solo lugar para cambiar la ruta si es necesario
-PROJECT_DIR="/home/epti/Documents/epti-dev/bc-channel/bc-hackingetico"
+PROJECT_DIR="/home/epti/Documents/epti-dev/bc-channel/bc-hacking-etico"
 
 # WHY: Cambiamos al directorio del proyecto
 # WHAT FOR: Asegurar que git opere en el repositorio correcto

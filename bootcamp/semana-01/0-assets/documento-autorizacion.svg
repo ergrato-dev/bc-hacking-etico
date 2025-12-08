@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400">
+  <!-- Background -->
+  <rect width="800" height="400" fill="#1a1a2e"/>
+  
+  <!-- Title -->
+  <text x="400" y="35" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#00d4ff" text-anchor="middle">DOCUMENTO DE AUTORIZACIÓN</text>
+  
+  <!-- Main document -->
+  <rect x="150" y="60" width="500" height="300" rx="5" fill="#f8fafc" stroke="#00d4ff" stroke-width="2"/>
+  
+  <!-- Document header -->
+  <rect x="150" y="60" width="500" height="40" rx="5" fill="#16213e"/>
+  <text x="400" y="85" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#00d4ff" text-anchor="middle">📋 CONTRATO DE PENETRATION TESTING</text>
+  
+  <!-- Content sections -->
+  <!-- Scope -->
+  <rect x="170" y="115" width="220" height="70" rx="5" fill="#e0f2fe" stroke="#0284c7" stroke-width="1"/>
+  <text x="280" y="135" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#0284c7" text-anchor="middle">ALCANCE (SCOPE)</text>
+  <text x="180" y="155" font-family="Arial, sans-serif" font-size="10" fill="#1e3a5f">• IPs autorizadas</text>
+  <text x="180" y="170" font-family="Arial, sans-serif" font-size="10" fill="#1e3a5f">• Dominios/aplicaciones</text>
+  
+  <!-- Exclusions -->
+  <rect x="410" y="115" width="220" height="70" rx="5" fill="#fee2e2" stroke="#dc2626" stroke-width="1"/>
+  <text x="520" y="135" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#dc2626" text-anchor="middle">EXCLUSIONES</text>
+  <text x="420" y="155" font-family="Arial, sans-serif" font-size="10" fill="#7f1d1d">• Sistemas prohibidos</text>
+  <text x="420" y="170" font-family="Arial, sans-serif" font-size="10" fill="#7f1d1d">• Técnicas no permitidas</text>
+  
+  <!-- Timeline -->
+  <rect x="170" y="195" width="220" height="70" rx="5" fill="#dcfce7" stroke="#16a34a" stroke-width="1"/>
+  <text x="280" y="215" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#16a34a" text-anchor="middle">VENTANA DE TIEMPO</text>
+  <text x="180" y="235" font-family="Arial, sans-serif" font-size="10" fill="#14532d">• Fecha inicio/fin</text>
+  <text x="180" y="250" font-family="Arial, sans-serif" font-size="10" fill="#14532d">• Horarios permitidos</text>
+  
+  <!-- Contacts -->
+  <rect x="410" y="195" width="220" height="70" rx="5" fill="#fef3c7" stroke="#d97706" stroke-width="1"/>
+  <text x="520" y="215" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#d97706" text-anchor="middle">CONTACTOS</text>
+  <text x="420" y="235" font-family="Arial, sans-serif" font-size="10" fill="#78350f">• Emergencia 24/7</text>
+  <text x="420" y="250" font-family="Arial, sans-serif" font-size="10" fill="#78350f">• Responsables técnicos</text>
+  
+  <!-- Signatures -->
+  <rect x="170" y="280" width="460" height="60" rx="5" fill="#f3e8ff" stroke="#9333ea" stroke-width="1"/>
+  <text x="400" y="300" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#9333ea" text-anchor="middle">FIRMAS AUTORIZADAS</text>
+  <line x1="200" y1="325" x2="350" y2="325" stroke="#9333ea" stroke-width="1"/>
+  <text x="275" y="340" font-family="Arial, sans-serif" font-size="9" fill="#581c87" text-anchor="middle">Cliente (con autoridad)</text>
+  <line x1="450" y1="325" x2="600" y2="325" stroke="#9333ea" stroke-width="1"/>
+  <text x="525" y="340" font-family="Arial, sans-serif" font-size="9" fill="#581c87" text-anchor="middle">Pentester/Empresa</text>
+  
+  <!-- Warning box -->
+  <rect x="50" y="200" width="80" height="80" rx="5" fill="#16213e" stroke="#ef4444" stroke-width="2"/>
+  <text x="90" y="230" font-family="Arial, sans-serif" font-size="24" fill="#ef4444" text-anchor="middle">⚠️</text>
+  <text x="90" y="255" font-family="Arial, sans-serif" font-size="9" fill="#ef4444" text-anchor="middle">SIN ESTO</text>
+  <text x="90" y="268" font-family="Arial, sans-serif" font-size="9" fill="#ef4444" text-anchor="middle">= ILEGAL</text>
+  
+  <!-- Checkmark box -->
+  <rect x="670" y="200" width="80" height="80" rx="5" fill="#16213e" stroke="#22c55e" stroke-width="2"/>
+  <text x="710" y="230" font-family="Arial, sans-serif" font-size="24" fill="#22c55e" text-anchor="middle">✅</text>
+  <text x="710" y="255" font-family="Arial, sans-serif" font-size="9" fill="#22c55e" text-anchor="middle">CON ESTO</text>
+  <text x="710" y="268" font-family="Arial, sans-serif" font-size="9" fill="#22c55e" text-anchor="middle">= LEGAL</text>
+  
+  <!-- Footer -->
+  <text x="400" y="385" font-family="Arial, sans-serif" font-size="12" fill="#666" text-anchor="middle">Elementos esenciales del documento de autorización para pentesting</text>
+</svg>
