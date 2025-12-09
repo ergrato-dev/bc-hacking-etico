@@ -181,3 +181,7 @@
  create mode 100644 bootcamp/semana-04/4-recursos/02-videos.md
  create mode 100644 bootcamp/semana-04/4-recursos/03-herramientas.md
 ✅ Auto-commit realizado: 2025-12-08 19:00:02
+[main 75a8fb4] chore(auto): work in progress snapshot
+ 6 files changed, 1296 insertions(+), 80 deletions(-)
+ create mode 100644 bootcamp/semana-04/5-glosario/glosario-metodologias.md
+✅ Auto-commit realizado: 2025-12-08 19:05:02

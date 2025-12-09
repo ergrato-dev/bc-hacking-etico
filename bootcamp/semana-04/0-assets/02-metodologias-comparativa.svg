@@ -1,0 +1,163 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 550">
+  <defs>
+    <style>
+      .bg { fill: #1a1a2e; }
+      .title { fill: #4ecca3; font-family: Arial, sans-serif; font-size: 18px; font-weight: bold; }
+      .subtitle { fill: #4ecca3; font-family: Arial, sans-serif; font-size: 12px; font-weight: bold; }
+      .box { fill: #16213e; stroke: #4ecca3; stroke-width: 2; rx: 5; }
+      .box-ptes { fill: #1a3d3d; stroke: #4ecca3; stroke-width: 2; rx: 5; }
+      .box-owasp { fill: #3d1a1a; stroke: #ff6b6b; stroke-width: 2; rx: 5; }
+      .box-osstmm { fill: #3d3d1a; stroke: #ffd93d; stroke-width: 2; rx: 5; }
+      .box-nist { fill: #1a1a3d; stroke: #6b8cff; stroke-width: 2; rx: 5; }
+      .text { fill: #e0e0e0; font-family: Arial, sans-serif; font-size: 10px; }
+      .text-bold { fill: #4ecca3; font-family: Arial, sans-serif; font-size: 11px; font-weight: bold; }
+      .text-small { fill: #888; font-family: Arial, sans-serif; font-size: 9px; }
+      .line { stroke: #4ecca3; stroke-width: 1.5; fill: none; }
+      .arrow { fill: #4ecca3; }
+    </style>
+  </defs>
+  
+  <rect class="bg" width="800" height="550"/>
+  <text class="title" x="400" y="25" text-anchor="middle">Comparativa de Metodologías de Pentesting</text>
+  
+  <!-- PTES -->
+  <rect class="box-ptes" x="20" y="45" width="370" height="230"/>
+  <text class="text-bold" x="205" y="65" text-anchor="middle" style="fill:#4ecca3;font-size:14px">PTES - Penetration Testing Execution Standard</text>
+  <text class="text-small" x="205" y="80" text-anchor="middle">Metodología general más completa - 7 fases</text>
+  
+  <!-- PTES Phases -->
+  <rect class="box" x="30" y="90" width="100" height="35"/>
+  <text class="text-bold" x="80" y="105" text-anchor="middle">1. Pre-engage</text>
+  <text class="text-small" x="80" y="118" text-anchor="middle">Scope, RoE</text>
+  
+  <rect class="box" x="140" y="90" width="100" height="35"/>
+  <text class="text-bold" x="190" y="105" text-anchor="middle">2. Intelligence</text>
+  <text class="text-small" x="190" y="118" text-anchor="middle">OSINT, Recon</text>
+  
+  <rect class="box" x="250" y="90" width="100" height="35"/>
+  <text class="text-bold" x="300" y="105" text-anchor="middle">3. Threat Model</text>
+  <text class="text-small" x="300" y="118" text-anchor="middle">Activos, amenazas</text>
+  
+  <rect class="box" x="30" y="135" width="100" height="35"/>
+  <text class="text-bold" x="80" y="150" text-anchor="middle">4. Vuln Analysis</text>
+  <text class="text-small" x="80" y="163" text-anchor="middle">Escaneo, análisis</text>
+  
+  <rect class="box" x="140" y="135" width="100" height="35"/>
+  <text class="text-bold" x="190" y="150" text-anchor="middle">5. Exploitation</text>
+  <text class="text-small" x="190" y="163" text-anchor="middle">Explotar vulns</text>
+  
+  <rect class="box" x="250" y="135" width="100" height="35"/>
+  <text class="text-bold" x="300" y="150" text-anchor="middle">6. Post-Exploit</text>
+  <text class="text-small" x="300" y="163" text-anchor="middle">Pivoting, PrivEsc</text>
+  
+  <rect class="box" x="140" y="180" width="100" height="35"/>
+  <text class="text-bold" x="190" y="195" text-anchor="middle">7. Reporting</text>
+  <text class="text-small" x="190" y="208" text-anchor="middle">Documentación</text>
+  
+  <text class="text" x="30" y="235">✓ Enfoque: General (infraestructura + web)</text>
+  <text class="text" x="30" y="250">✓ Detalle: Alto</text>
+  <text class="text" x="30" y="265">✓ Uso: Empresas, pentests completos</text>
+  
+  <!-- OWASP -->
+  <rect class="box-owasp" x="410" y="45" width="370" height="230"/>
+  <text class="text-bold" x="595" y="65" text-anchor="middle" style="fill:#ff6b6b;font-size:14px">OWASP Testing Guide v4.2</text>
+  <text class="text-small" x="595" y="80" text-anchor="middle">Específico para aplicaciones web - 11 categorías, 91 controles</text>
+  
+  <!-- OWASP Categories -->
+  <rect class="box" x="420" y="90" width="170" height="25"/>
+  <text class="text" x="505" y="107" text-anchor="middle">01. Information Gathering (10)</text>
+  
+  <rect class="box" x="420" y="118" width="170" height="25"/>
+  <text class="text" x="505" y="135" text-anchor="middle">02. Config Management (11)</text>
+  
+  <rect class="box" x="420" y="146" width="170" height="25"/>
+  <text class="text" x="505" y="163" text-anchor="middle">03-04. Identity/Auth (18)</text>
+  
+  <rect class="box" x="420" y="174" width="170" height="25"/>
+  <text class="text" x="505" y="191" text-anchor="middle">05-06. Authz/Session (13)</text>
+  
+  <rect class="box" x="600" y="90" width="170" height="25"/>
+  <text class="text" x="685" y="107" text-anchor="middle">07. Input Validation (18)</text>
+  
+  <rect class="box" x="600" y="118" width="170" height="25"/>
+  <text class="text" x="685" y="135" text-anchor="middle">08-09. Error/Crypto (6)</text>
+  
+  <rect class="box" x="600" y="146" width="170" height="25"/>
+  <text class="text" x="685" y="163" text-anchor="middle">10. Business Logic (9)</text>
+  
+  <rect class="box" x="600" y="174" width="170" height="25"/>
+  <text class="text" x="685" y="191" text-anchor="middle">11. Client-side (13)</text>
+  
+  <text class="text" x="420" y="225">✓ Enfoque: Aplicaciones web exclusivamente</text>
+  <text class="text" x="420" y="240">✓ Detalle: Muy alto (checklists detallados)</text>
+  <text class="text" x="420" y="255">✓ Uso: Desarrollo seguro, auditorías web</text>
+  
+  <!-- OSSTMM -->
+  <rect class="box-osstmm" x="20" y="290" width="370" height="130"/>
+  <text class="text-bold" x="205" y="310" text-anchor="middle" style="fill:#ffd93d;font-size:14px">OSSTMM - Open Source Security Testing</text>
+  <text class="text-small" x="205" y="325" text-anchor="middle">Metodología científica con métricas cuantitativas</text>
+  
+  <!-- OSSTMM Channels -->
+  <rect class="box" x="30" y="335" width="65" height="35"/>
+  <text class="text-bold" x="62" y="350" text-anchor="middle">Human</text>
+  <text class="text-small" x="62" y="363" text-anchor="middle">Social Eng</text>
+  
+  <rect class="box" x="100" y="335" width="65" height="35"/>
+  <text class="text-bold" x="132" y="350" text-anchor="middle">Physical</text>
+  <text class="text-small" x="132" y="363" text-anchor="middle">Acceso</text>
+  
+  <rect class="box" x="170" y="335" width="65" height="35"/>
+  <text class="text-bold" x="202" y="350" text-anchor="middle">Wireless</text>
+  <text class="text-small" x="202" y="363" text-anchor="middle">WiFi, BT</text>
+  
+  <rect class="box" x="240" y="335" width="65" height="35"/>
+  <text class="text-bold" x="272" y="350" text-anchor="middle">Telecom</text>
+  <text class="text-small" x="272" y="363" text-anchor="middle">VoIP</text>
+  
+  <rect class="box" x="310" y="335" width="70" height="35"/>
+  <text class="text-bold" x="345" y="350" text-anchor="middle">Networks</text>
+  <text class="text-small" x="345" y="363" text-anchor="middle">TCP/IP</text>
+  
+  <text class="text" x="30" y="390">✓ Enfoque: Métricas RAV cuantitativas</text>
+  <text class="text" x="30" y="405">✓ Uso: Auditorías formales, compliance</text>
+  
+  <!-- NIST -->
+  <rect class="box-nist" x="410" y="290" width="370" height="130"/>
+  <text class="text-bold" x="595" y="310" text-anchor="middle" style="fill:#6b8cff;font-size:14px">NIST SP 800-115</text>
+  <text class="text-small" x="595" y="325" text-anchor="middle">Guía técnica para pruebas de seguridad - Gobierno</text>
+  
+  <!-- NIST Phases -->
+  <rect class="box" x="430" y="335" width="80" height="35"/>
+  <text class="text-bold" x="470" y="350" text-anchor="middle">1. Planning</text>
+  <text class="text-small" x="470" y="363" text-anchor="middle">Objetivos</text>
+  
+  <rect class="box" x="520" y="335" width="80" height="35"/>
+  <text class="text-bold" x="560" y="350" text-anchor="middle">2. Discovery</text>
+  <text class="text-small" x="560" y="363" text-anchor="middle">Análisis</text>
+  
+  <rect class="box" x="610" y="335" width="80" height="35"/>
+  <text class="text-bold" x="650" y="350" text-anchor="middle">3. Attack</text>
+  <text class="text-small" x="650" y="363" text-anchor="middle">Explotación</text>
+  
+  <rect class="box" x="700" y="335" width="70" height="35"/>
+  <text class="text-bold" x="735" y="350" text-anchor="middle">4. Report</text>
+  <text class="text-small" x="735" y="363" text-anchor="middle">Informe</text>
+  
+  <text class="text" x="420" y="390">✓ Enfoque: Estándar gubernamental</text>
+  <text class="text" x="420" y="405">✓ Uso: Sector público, compliance federal</text>
+  
+  <!-- Comparison Table -->
+  <rect class="box" x="20" y="435" width="760" height="100"/>
+  <text class="subtitle" x="400" y="455" text-anchor="middle">¿Cuál Elegir?</text>
+  
+  <text class="text" x="40" y="475">Pentest infraestructura general → PTES</text>
+  <text class="text" x="40" y="492">Aplicaciones web → OWASP Testing Guide</text>
+  
+  <text class="text" x="300" y="475">Métricas cuantitativas → OSSTMM</text>
+  <text class="text" x="300" y="492">Sector gobierno → NIST SP 800-115</text>
+  
+  <text class="text" x="550" y="475">Múltiples tipos → Combinar metodologías</text>
+  <text class="text" x="550" y="492">Web + Infra → PTES + OWASP</text>
+  
+  <text class="text-small" x="400" y="525" text-anchor="middle">💡 Tip: La mayoría de pentesters combinan PTES (proceso) + OWASP (web) + herramientas específicas</text>
+</svg>
