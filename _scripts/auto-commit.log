@@ -167,3 +167,10 @@
  create mode 100644 bootcamp/semana-04/1-teoria/03-frameworks-seguridad.md
  create mode 100644 bootcamp/semana-04/1-teoria/04-tipos-pruebas.md
 ✅ Auto-commit realizado: 2025-12-08 18:50:00
+[main d732686] chore(auto): work in progress snapshot
+ 10 files changed, 1698 insertions(+), 265 deletions(-)
+ create mode 100644 bootcamp/semana-04/2-ejercicios/01-identificar-vulnerabilidades.md
+ create mode 100644 bootcamp/semana-04/2-ejercicios/02-mapeo-mitre.md
+ create mode 100644 bootcamp/semana-04/2-ejercicios/03-metodologia-practica.md
+ create mode 100644 bootcamp/semana-04/2-ejercicios/04-documentacion-pentest.md
+✅ Auto-commit realizado: 2025-12-08 18:55:00
