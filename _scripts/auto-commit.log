@@ -174,3 +174,10 @@
  create mode 100644 bootcamp/semana-04/2-ejercicios/03-metodologia-practica.md
  create mode 100644 bootcamp/semana-04/2-ejercicios/04-documentacion-pentest.md
 ✅ Auto-commit realizado: 2025-12-08 18:55:00
+[main 4d876ed] chore(auto): work in progress snapshot
+ 5 files changed, 472 insertions(+)
+ create mode 100644 bootcamp/semana-04/3-proyecto/proyecto-plan-pentest.md
+ create mode 100644 bootcamp/semana-04/4-recursos/01-lecturas.md
+ create mode 100644 bootcamp/semana-04/4-recursos/02-videos.md
+ create mode 100644 bootcamp/semana-04/4-recursos/03-herramientas.md
+✅ Auto-commit realizado: 2025-12-08 19:00:02
