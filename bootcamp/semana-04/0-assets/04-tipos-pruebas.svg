@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <defs>
+    <style>
+      .bg { fill: #1a1a2e; }
+      .title { fill: #4ecca3; font-family: Arial, sans-serif; font-size: 18px; font-weight: bold; }
+      .subtitle { fill: #4ecca3; font-family: Arial, sans-serif; font-size: 12px; font-weight: bold; }
+      .box { fill: #16213e; stroke: #4ecca3; stroke-width: 2; rx: 5; }
+      .box-black { fill: #0d0d0d; stroke: #333; stroke-width: 2; rx: 5; }
+      .box-white { fill: #f5f5f5; stroke: #333; stroke-width: 2; rx: 5; }
+      .box-gray { fill: #4a4a4a; stroke: #888; stroke-width: 2; rx: 5; }
+      .box-red { fill: #3d1a1a; stroke: #ff6b6b; stroke-width: 2; rx: 5; }
+      .box-blue { fill: #1a1a3d; stroke: #6b8cff; stroke-width: 2; rx: 5; }
+      .box-purple { fill: #2d1a3d; stroke: #b36bff; stroke-width: 2; rx: 5; }
+      .text { fill: #e0e0e0; font-family: Arial, sans-serif; font-size: 10px; }
+      .text-black { fill: #333; font-family: Arial, sans-serif; font-size: 10px; }
+      .text-bold { fill: #4ecca3; font-family: Arial, sans-serif; font-size: 11px; font-weight: bold; }
+      .text-small { fill: #888; font-family: Arial, sans-serif; font-size: 9px; }
+    </style>
+  </defs>
+  
+  <rect class="bg" width="800" height="500"/>
+  <text class="title" x="400" y="25" text-anchor="middle">Tipos de Pruebas de Seguridad</text>
+  
+  <!-- Box Testing Section -->
+  <text class="subtitle" x="20" y="55">Por Nivel de Conocimiento</text>
+  
+  <!-- Black Box -->
+  <rect class="box-black" x="20" y="65" width="240" height="150"/>
+  <text class="text-bold" x="140" y="90" text-anchor="middle" style="fill:#e0e0e0;font-size:14px">⬛ Black Box</text>
+  <text class="text" x="30" y="115">Conocimiento: NINGUNO</text>
+  <text class="text" x="30" y="132">• Sin credenciales</text>
+  <text class="text" x="30" y="147">• Sin documentación</text>
+  <text class="text" x="30" y="162">• Sin código fuente</text>
+  <text class="text" x="30" y="177">• Solo URL o nombre de empresa</text>
+  <text class="text-small" x="30" y="200">Simula: Atacante externo real</text>
+  
+  <!-- Gray Box -->
+  <rect class="box-gray" x="280" y="65" width="240" height="150"/>
+  <text class="text-bold" x="400" y="90" text-anchor="middle" style="fill:#e0e0e0;font-size:14px">🔲 Gray Box</text>
+  <text class="text" x="290" y="115">Conocimiento: PARCIAL</text>
+  <text class="text" x="290" y="132">• Credenciales de usuario</text>
+  <text class="text" x="290" y="147">• Documentación básica</text>
+  <text class="text" x="290" y="162">• Algunas configuraciones</text>
+  <text class="text" x="290" y="177">• Tecnologías conocidas</text>
+  <text class="text-small" x="290" y="200">Simula: Insider / Credenciales robadas</text>
+  
+  <!-- White Box -->
+  <rect class="box-white" x="540" y="65" width="240" height="150"/>
+  <text class="text-bold" x="660" y="90" text-anchor="middle" style="fill:#333;font-size:14px">⬜ White Box</text>
+  <text class="text-black" x="550" y="115">Conocimiento: TOTAL</text>
+  <text class="text-black" x="550" y="132">• Credenciales admin</text>
+  <text class="text-black" x="550" y="147">• Código fuente completo</text>
+  <text class="text-black" x="550" y="162">• Documentación técnica</text>
+  <text class="text-black" x="550" y="177">• Acceso a desarrolladores</text>
+  <text class="text-small" x="550" y="200" style="fill:#666">Simula: Auditor / Code review</text>
+  
+  <!-- Teams Section -->
+  <text class="subtitle" x="20" y="240">Por Rol del Equipo</text>
+  
+  <!-- Red Team -->
+  <rect class="box-red" x="20" y="250" width="240" height="130"/>
+  <text class="text-bold" x="140" y="275" text-anchor="middle" style="fill:#ff6b6b;font-size:14px">🔴 Red Team</text>
+  <text class="text" x="30" y="295">Objetivo: Simular adversario real</text>
+  <text class="text" x="30" y="312">• Operaciones encubiertas</text>
+  <text class="text" x="30" y="327">• Ingeniería social permitida</text>
+  <text class="text" x="30" y="342">• Sin límites de tiempo estrictos</text>
+  <text class="text" x="30" y="357">• Blue Team NO sabe de la prueba</text>
+  <text class="text-small" x="30" y="372" style="fill:#ff6b6b">Enfoque: OFENSIVO</text>
+  
+  <!-- Blue Team -->
+  <rect class="box-blue" x="280" y="250" width="240" height="130"/>
+  <text class="text-bold" x="400" y="275" text-anchor="middle" style="fill:#6b8cff;font-size:14px">🔵 Blue Team</text>
+  <text class="text" x="290" y="295">Objetivo: Defender la organización</text>
+  <text class="text" x="290" y="312">• Monitoreo continuo (SOC)</text>
+  <text class="text" x="290" y="327">• Gestión de vulnerabilidades</text>
+  <text class="text" x="290" y="342">• Respuesta a incidentes</text>
+  <text class="text" x="290" y="357">• Threat hunting</text>
+  <text class="text-small" x="290" y="372" style="fill:#6b8cff">Enfoque: DEFENSIVO</text>
+  
+  <!-- Purple Team -->
+  <rect class="box-purple" x="540" y="250" width="240" height="130"/>
+  <text class="text-bold" x="660" y="275" text-anchor="middle" style="fill:#b36bff;font-size:14px">🟣 Purple Team</text>
+  <text class="text" x="550" y="295">Objetivo: Mejorar detección</text>
+  <text class="text" x="550" y="312">• Colaboración Red + Blue</text>
+  <text class="text" x="550" y="327">• Red muestra técnicas</text>
+  <text class="text" x="550" y="342">• Blue aprende a detectar</text>
+  <text class="text" x="550" y="357">• Retroalimentación continua</text>
+  <text class="text-small" x="550" y="372" style="fill:#b36bff">Enfoque: COLABORATIVO</text>
+  
+  <!-- Comparison Table -->
+  <rect class="box" x="20" y="395" width="760" height="95"/>
+  <text class="subtitle" x="400" y="415" text-anchor="middle">Comparativa Rápida</text>
+  
+  <!-- Headers -->
+  <text class="text-bold" x="30" y="435">Aspecto</text>
+  <text class="text-bold" x="150" y="435">Black Box</text>
+  <text class="text-bold" x="280" y="435">Gray Box</text>
+  <text class="text-bold" x="410" y="435">White Box</text>
+  <text class="text-bold" x="540" y="435">Red Team</text>
+  <text class="text-bold" x="670" y="435">Pentest</text>
+  
+  <!-- Row 1 -->
+  <text class="text" x="30" y="455">Conocimiento</text>
+  <text class="text" x="150" y="455">Ninguno</text>
+  <text class="text" x="280" y="455">Parcial</text>
+  <text class="text" x="410" y="455">Total</text>
+  <text class="text" x="540" y="455">Variable</text>
+  <text class="text" x="670" y="455">Variable</text>
+  
+  <!-- Row 2 -->
+  <text class="text" x="30" y="472">Tiempo</text>
+  <text class="text" x="150" y="472">Más</text>
+  <text class="text" x="280" y="472">Medio</text>
+  <text class="text" x="410" y="472">Menos</text>
+  <text class="text" x="540" y="472">Prolongado</text>
+  <text class="text" x="670" y="472">Limitado</text>
+  
+  <!-- Row 3 -->
+  <text class="text" x="30" y="489">Objetivo</text>
+  <text class="text" x="150" y="489">Perímetro</text>
+  <text class="text" x="280" y="489">Apps</text>
+  <text class="text" x="410" y="489">Código</text>
+  <text class="text" x="540" y="489">Simular APT</text>
+  <text class="text" x="670" y="489">Encontrar vulns</text>
+</svg>

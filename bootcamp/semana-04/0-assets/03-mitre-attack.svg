@@ -1,0 +1,168 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <style>
+      .bg { fill: #1a1a2e; }
+      .title { fill: #4ecca3; font-family: Arial, sans-serif; font-size: 18px; font-weight: bold; }
+      .subtitle { fill: #4ecca3; font-family: Arial, sans-serif; font-size: 12px; font-weight: bold; }
+      .box { fill: #16213e; stroke: #4ecca3; stroke-width: 2; rx: 5; }
+      .box-tactic { fill: #2d1b36; stroke: #f9a825; stroke-width: 1; rx: 3; }
+      .text { fill: #e0e0e0; font-family: Arial, sans-serif; font-size: 9px; }
+      .text-bold { fill: #4ecca3; font-family: Arial, sans-serif; font-size: 10px; font-weight: bold; }
+      .text-small { fill: #888; font-family: Arial, sans-serif; font-size: 8px; }
+      .text-id { fill: #f9a825; font-family: monospace; font-size: 8px; }
+    </style>
+  </defs>
+  
+  <rect class="bg" width="800" height="600"/>
+  <text class="title" x="400" y="25" text-anchor="middle">MITRE ATT&CK Framework - Enterprise</text>
+  <text class="text-small" x="400" y="42" text-anchor="middle">Adversarial Tactics, Techniques, and Common Knowledge</text>
+  
+  <!-- 14 Tactics -->
+  <!-- Row 1: Tactics 1-7 -->
+  <rect class="box-tactic" x="10" y="55" width="108" height="250"/>
+  <text class="text-bold" x="64" y="72" text-anchor="middle">Reconnaissance</text>
+  <text class="text-id" x="64" y="85" text-anchor="middle">TA0043</text>
+  <text class="text-small" x="15" y="100">T1595 Active Scanning</text>
+  <text class="text-small" x="15" y="112">T1592 Gather Victim Info</text>
+  <text class="text-small" x="15" y="124">T1589 Gather Identity</text>
+  <text class="text-small" x="15" y="136">T1590 Gather Network</text>
+  <text class="text-small" x="15" y="148">T1591 Gather Org Info</text>
+  
+  <rect class="box-tactic" x="122" y="55" width="108" height="250"/>
+  <text class="text-bold" x="176" y="72" text-anchor="middle">Resource Dev</text>
+  <text class="text-id" x="176" y="85" text-anchor="middle">TA0042</text>
+  <text class="text-small" x="127" y="100">T1583 Acquire Infra</text>
+  <text class="text-small" x="127" y="112">T1586 Compromise Acct</text>
+  <text class="text-small" x="127" y="124">T1584 Compromise Infra</text>
+  <text class="text-small" x="127" y="136">T1587 Develop Capability</text>
+  <text class="text-small" x="127" y="148">T1585 Establish Accounts</text>
+  
+  <rect class="box-tactic" x="234" y="55" width="108" height="250"/>
+  <text class="text-bold" x="288" y="72" text-anchor="middle">Initial Access</text>
+  <text class="text-id" x="288" y="85" text-anchor="middle">TA0001</text>
+  <text class="text-small" x="239" y="100">T1566 Phishing</text>
+  <text class="text-small" x="239" y="112">T1190 Exploit Public App</text>
+  <text class="text-small" x="239" y="124">T1133 External Services</text>
+  <text class="text-small" x="239" y="136">T1078 Valid Accounts</text>
+  <text class="text-small" x="239" y="148">T1189 Drive-by</text>
+  
+  <rect class="box-tactic" x="346" y="55" width="108" height="250"/>
+  <text class="text-bold" x="400" y="72" text-anchor="middle">Execution</text>
+  <text class="text-id" x="400" y="85" text-anchor="middle">TA0002</text>
+  <text class="text-small" x="351" y="100">T1059 Command/Script</text>
+  <text class="text-small" x="351" y="112">T1204 User Execution</text>
+  <text class="text-small" x="351" y="124">T1053 Scheduled Task</text>
+  <text class="text-small" x="351" y="136">T1569 System Services</text>
+  <text class="text-small" x="351" y="148">T1047 WMI</text>
+  
+  <rect class="box-tactic" x="458" y="55" width="108" height="250"/>
+  <text class="text-bold" x="512" y="72" text-anchor="middle">Persistence</text>
+  <text class="text-id" x="512" y="85" text-anchor="middle">TA0003</text>
+  <text class="text-small" x="463" y="100">T1053 Scheduled Task</text>
+  <text class="text-small" x="463" y="112">T1547 Boot/Logon</text>
+  <text class="text-small" x="463" y="124">T1136 Create Account</text>
+  <text class="text-small" x="463" y="136">T1546 Event Triggered</text>
+  <text class="text-small" x="463" y="148">T1505 Server Software</text>
+  
+  <rect class="box-tactic" x="570" y="55" width="108" height="250"/>
+  <text class="text-bold" x="624" y="72" text-anchor="middle">Privilege Esc</text>
+  <text class="text-id" x="624" y="85" text-anchor="middle">TA0004</text>
+  <text class="text-small" x="575" y="100">T1548 Abuse Elevation</text>
+  <text class="text-small" x="575" y="112">T1134 Token Manipulation</text>
+  <text class="text-small" x="575" y="124">T1068 Exploit for PrivEsc</text>
+  <text class="text-small" x="575" y="136">T1055 Process Injection</text>
+  <text class="text-small" x="575" y="148">T1078 Valid Accounts</text>
+  
+  <rect class="box-tactic" x="682" y="55" width="108" height="250"/>
+  <text class="text-bold" x="736" y="72" text-anchor="middle">Defense Evasion</text>
+  <text class="text-id" x="736" y="85" text-anchor="middle">TA0005</text>
+  <text class="text-small" x="687" y="100">T1070 Indicator Removal</text>
+  <text class="text-small" x="687" y="112">T1027 Obfuscation</text>
+  <text class="text-small" x="687" y="124">T1036 Masquerading</text>
+  <text class="text-small" x="687" y="136">T1562 Impair Defenses</text>
+  <text class="text-small" x="687" y="148">T1055 Process Injection</text>
+  
+  <!-- Row 2: Tactics 8-14 -->
+  <rect class="box-tactic" x="10" y="315" width="108" height="140"/>
+  <text class="text-bold" x="64" y="332" text-anchor="middle">Credential Access</text>
+  <text class="text-id" x="64" y="345" text-anchor="middle">TA0006</text>
+  <text class="text-small" x="15" y="360">T1003 OS Credential Dump</text>
+  <text class="text-small" x="15" y="372">T1110 Brute Force</text>
+  <text class="text-small" x="15" y="384">T1056 Input Capture</text>
+  <text class="text-small" x="15" y="396">T1555 Credentials Storage</text>
+  
+  <rect class="box-tactic" x="122" y="315" width="108" height="140"/>
+  <text class="text-bold" x="176" y="332" text-anchor="middle">Discovery</text>
+  <text class="text-id" x="176" y="345" text-anchor="middle">TA0007</text>
+  <text class="text-small" x="127" y="360">T1046 Network Scan</text>
+  <text class="text-small" x="127" y="372">T1083 File Discovery</text>
+  <text class="text-small" x="127" y="384">T1057 Process Discovery</text>
+  <text class="text-small" x="127" y="396">T1082 System Info</text>
+  
+  <rect class="box-tactic" x="234" y="315" width="108" height="140"/>
+  <text class="text-bold" x="288" y="332" text-anchor="middle">Lateral Movement</text>
+  <text class="text-id" x="288" y="345" text-anchor="middle">TA0008</text>
+  <text class="text-small" x="239" y="360">T1021 Remote Services</text>
+  <text class="text-small" x="239" y="372">T1210 Exploit Remote</text>
+  <text class="text-small" x="239" y="384">T1570 Lateral Tool Xfer</text>
+  <text class="text-small" x="239" y="396">T1080 Taint Shared</text>
+  
+  <rect class="box-tactic" x="346" y="315" width="108" height="140"/>
+  <text class="text-bold" x="400" y="332" text-anchor="middle">Collection</text>
+  <text class="text-id" x="400" y="345" text-anchor="middle">TA0009</text>
+  <text class="text-small" x="351" y="360">T1005 Data from Local</text>
+  <text class="text-small" x="351" y="372">T1039 Data from Network</text>
+  <text class="text-small" x="351" y="384">T1113 Screen Capture</text>
+  <text class="text-small" x="351" y="396">T1119 Automated Collect</text>
+  
+  <rect class="box-tactic" x="458" y="315" width="108" height="140"/>
+  <text class="text-bold" x="512" y="332" text-anchor="middle">C2</text>
+  <text class="text-id" x="512" y="345" text-anchor="middle">TA0011</text>
+  <text class="text-small" x="463" y="360">T1071 App Layer Proto</text>
+  <text class="text-small" x="463" y="372">T1105 Ingress Tool Xfer</text>
+  <text class="text-small" x="463" y="384">T1572 Protocol Tunnel</text>
+  <text class="text-small" x="463" y="396">T1090 Proxy</text>
+  
+  <rect class="box-tactic" x="570" y="315" width="108" height="140"/>
+  <text class="text-bold" x="624" y="332" text-anchor="middle">Exfiltration</text>
+  <text class="text-id" x="624" y="345" text-anchor="middle">TA0010</text>
+  <text class="text-small" x="575" y="360">T1041 Exfil Over C2</text>
+  <text class="text-small" x="575" y="372">T1048 Exfil Alt Protocol</text>
+  <text class="text-small" x="575" y="384">T1567 Exfil to Cloud</text>
+  <text class="text-small" x="575" y="396">T1029 Scheduled Xfer</text>
+  
+  <rect class="box-tactic" x="682" y="315" width="108" height="140"/>
+  <text class="text-bold" x="736" y="332" text-anchor="middle">Impact</text>
+  <text class="text-id" x="736" y="345" text-anchor="middle">TA0040</text>
+  <text class="text-small" x="687" y="360">T1486 Data Encrypted</text>
+  <text class="text-small" x="687" y="372">T1489 Service Stop</text>
+  <text class="text-small" x="687" y="384">T1485 Data Destruction</text>
+  <text class="text-small" x="687" y="396">T1491 Defacement</text>
+  
+  <!-- CVE/CVSS Section -->
+  <rect class="box" x="10" y="470" width="380" height="120"/>
+  <text class="subtitle" x="200" y="490" text-anchor="middle">CVE y CVSS</text>
+  
+  <text class="text-bold" x="20" y="510">CVE (Common Vulnerabilities and Exposures)</text>
+  <text class="text" x="20" y="525">Formato: CVE-YYYY-NNNNN (ej: CVE-2021-44228 Log4Shell)</text>
+  
+  <text class="text-bold" x="20" y="545">CVSS 3.1 Scoring</text>
+  <text class="text" x="20" y="560">0.0 None | 0.1-3.9 Low | 4.0-6.9 Medium | 7.0-8.9 High | 9.0-10.0 Critical</text>
+  <text class="text" x="20" y="575">Vector: AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H = 10.0</text>
+  
+  <!-- CWE Section -->
+  <rect class="box" x="410" y="470" width="380" height="120"/>
+  <text class="subtitle" x="600" y="490" text-anchor="middle">CWE Top Weaknesses</text>
+  
+  <text class="text" x="420" y="510">CWE-787 Out-of-bounds Write</text>
+  <text class="text" x="420" y="525">CWE-79  Cross-site Scripting (XSS)</text>
+  <text class="text" x="420" y="540">CWE-89  SQL Injection</text>
+  <text class="text" x="420" y="555">CWE-78  OS Command Injection</text>
+  <text class="text" x="420" y="570">CWE-22  Path Traversal</text>
+  
+  <text class="text" x="600" y="510">CWE-416 Use After Free</text>
+  <text class="text" x="600" y="525">CWE-352 CSRF</text>
+  <text class="text" x="600" y="540">CWE-434 Unrestricted Upload</text>
+  <text class="text" x="600" y="555">CWE-502 Insecure Deserialization</text>
+  <text class="text" x="600" y="570">CWE-918 SSRF</text>
+</svg>

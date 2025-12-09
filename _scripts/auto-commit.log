@@ -185,3 +185,8 @@
  6 files changed, 1296 insertions(+), 80 deletions(-)
  create mode 100644 bootcamp/semana-04/5-glosario/glosario-metodologias.md
 ✅ Auto-commit realizado: 2025-12-08 19:05:02
+[main e48f498] chore(auto): work in progress snapshot
+ 3 files changed, 311 insertions(+)
+ create mode 100644 bootcamp/semana-04/0-assets/01-terminologia-seguridad.svg
+ create mode 100644 bootcamp/semana-04/0-assets/02-metodologias-comparativa.svg
+✅ Auto-commit realizado: 2025-12-08 19:10:01
