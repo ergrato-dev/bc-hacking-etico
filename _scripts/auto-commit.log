@@ -190,3 +190,8 @@
  create mode 100644 bootcamp/semana-04/0-assets/01-terminologia-seguridad.svg
  create mode 100644 bootcamp/semana-04/0-assets/02-metodologias-comparativa.svg
 ✅ Auto-commit realizado: 2025-12-08 19:10:01
+[main 9f9bae7] chore(auto): work in progress snapshot
+ 3 files changed, 298 insertions(+)
+ create mode 100644 bootcamp/semana-04/0-assets/03-mitre-attack.svg
+ create mode 100644 bootcamp/semana-04/0-assets/04-tipos-pruebas.svg
+✅ Auto-commit realizado: 2025-12-08 19:15:01

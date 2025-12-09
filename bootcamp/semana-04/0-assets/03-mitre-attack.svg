@@ -14,7 +14,7 @@
   </defs>
   
   <rect class="bg" width="800" height="600"/>
-  <text class="title" x="400" y="25" text-anchor="middle">MITRE ATT&CK Framework - Enterprise</text>
+  <text class="title" x="400" y="25" text-anchor="middle">MITRE ATT&amp;CK Framework - Enterprise</text>
   <text class="text-small" x="400" y="42" text-anchor="middle">Adversarial Tactics, Techniques, and Common Knowledge</text>
   
   <!-- 14 Tactics -->
