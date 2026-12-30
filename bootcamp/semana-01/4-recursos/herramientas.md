@@ -45,7 +45,7 @@ VBoxManage --version
 | Característica     | Detalle                           |
 | ------------------ | --------------------------------- |
 | **Sitio oficial**  | [kali.org](https://www.kali.org/) |
-| **Versión actual** | 2023.4 (o más reciente)           |
+| **Versión actual** | 2026.3 (publicada el 2026-10-26)  |
 | **Tipo**           | Rolling release                   |
 | **Base**           | Debian                            |
 
@@ -71,10 +71,10 @@ VBoxManage --version
 
 | VM                | Propósito        | Semana |
 | ----------------- | ---------------- | ------ |
-| **DVWA**          | Web hacking      | 12-14  |
-| **OWASP WebGoat** | Web hacking      | 12-14  |
+| **DVWA**          | Web hacking      | 8-10   |
+| **OWASP WebGoat** | Web hacking      | 8-10   |
 | **Vulnhub VMs**   | Práctica variada | Varias |
-| **Windows 10/11** | Víctima Windows  | 9-11   |
+| **Windows 10/11** | Víctima Windows  | 17-19  |
 
 ---
 
@@ -221,7 +221,7 @@ sudo apt install -y \
 ```bash
 # Crear estructura organizada en Kali
 mkdir -p ~/bootcamp/{
-    semana-{01..16},
+    semana-{01..24},
     herramientas,
     wordlists,
     exploits,
@@ -235,7 +235,7 @@ mkdir -p ~/bootcamp/{
 ├── semana-01/
 ├── semana-02/
 ├── ...
-├── semana-16/
+├── semana-24/
 ├── herramientas/
 ├── wordlists/
 ├── exploits/
@@ -298,6 +298,6 @@ ls /usr/share/seclists/
 ---
 
 <p align="center">
-  <a href="videos-tutoriales.md">← Videos</a> |
+  <a href="videos-tutoriales.md">← Documentación</a> |
   <a href="../5-glosario/glosario-semana-01.md">Siguiente: Glosario →</a>
 </p>

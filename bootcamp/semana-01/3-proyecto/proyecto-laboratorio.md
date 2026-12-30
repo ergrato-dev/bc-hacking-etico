@@ -266,7 +266,7 @@ nano ~/bootcamp-lab/mi-laboratorio.md
 
 ### Kali Linux (Atacante)
 
-- **Versión:** [Ej: 2023.4]
+- **Versión:** [Ej: 2026.3]
 - **RAM:** [Ej: 4 GB]
 - **CPUs:** [Ej: 2]
 - **IP NAT:** [Ej: 10.0.2.15]
@@ -430,10 +430,11 @@ chmod +x ~/bootcamp-lab/verificar-lab.sh
 Has completado la configuración de tu laboratorio de hacking ético. Este entorno te servirá para:
 
 - ✅ Semana 05-06: Reconocimiento y OSINT
-- ✅ Semana 07-08: Escaneo de vulnerabilidades
-- ✅ Semana 09-11: Explotación con Metasploit
-- ✅ Semana 12-14: Web Hacking
-- ✅ Semana 15: Post-explotación
+- ✅ Semana 07: Escaneo con Nmap
+- ✅ Semana 08-11: Web Hacking y APIs
+- ✅ Semana 12-15: Vulnerabilidades y explotación
+- ✅ Semana 16-19: Escalada de privilegios y Active Directory
+- ✅ Semana 20: Post-explotación
 
 ---
 

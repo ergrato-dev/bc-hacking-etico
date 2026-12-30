@@ -1,7 +1,7 @@
 # 🐧 Semana 03: Fundamentos de Linux
 
 <p align="center">
-  <img src="../semana-03/0-assets/linux-terminal.svg" alt="Terminal Linux" width="100%">
+  <img src="0-assets/01-linux-filesystem.svg" alt="Sistema de archivos de Linux" width="100%">
 </p>
 
 ## 📋 Índice
@@ -11,7 +11,7 @@
 | [Teoría](./1-teoria/)         | Sistema de archivos, permisos, comandos esenciales |
 | [Ejercicios](./2-ejercicios/) | Prácticas de terminal y scripting básico           |
 | [Proyecto](./3-proyecto/)     | Configuración de entorno de pentesting             |
-| [Recursos](./4-recursos/)     | Lecturas, videos, cheat sheets                     |
+| [Recursos](./4-recursos/)     | Lecturas, documentación, cheat sheets                     |
 | [Glosario](./5-glosario/)     | Términos de Linux y shell                          |
 
 ---
@@ -64,10 +64,10 @@ Al finalizar esta semana, serás capaz de:
 
 | #   | Ejercicio                          | Duración | Dificultad |
 | --- | ---------------------------------- | -------- | ---------- |
-| 1   | Navegación del sistema de archivos | 30 min   | ⭐         |
-| 2   | Permisos y propietarios            | 45 min   | ⭐⭐       |
-| 3   | Búsqueda y filtrado de datos       | 45 min   | ⭐⭐       |
-| 4   | Scripting básico en Bash           | 60 min   | ⭐⭐⭐     |
+| 1   | Navegación del sistema de archivos | 45 min   | ⭐         |
+| 2   | Permisos y propietarios            | 60 min   | ⭐⭐       |
+| 3   | Búsqueda y filtrado de datos       | 60 min   | ⭐⭐       |
+| 4   | Scripting básico en Bash           | 75 min   | ⭐⭐⭐     |
 
 ---
 
@@ -88,10 +88,10 @@ Configurar tu Kali Linux con:
 
 | Actividad  | Tiempo      |
 | ---------- | ----------- |
-| Teoría     | 1.5 horas   |
-| Ejercicios | 2 horas     |
-| Proyecto   | 30 min      |
-| **Total**  | **4 horas** |
+| Teoría     | 3 horas     |
+| Ejercicios | 4 horas     |
+| Proyecto   | 3 horas     |
+| **Total**  | **10 horas** |
 
 ---
 

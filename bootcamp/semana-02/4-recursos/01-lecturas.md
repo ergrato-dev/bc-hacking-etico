@@ -34,7 +34,7 @@
 
 #### 3. Direccionamiento IP
 
-- [IP Subnetting Made Easy](https://www.youtube.com/watch?v=ZxAwQB8TZsM) - Video tutorial
+- [RFC 4632 - CIDR](https://www.rfc-editor.org/rfc/rfc4632) - Especificación oficial
 - [Subnetting Practice](https://subnettingpractice.com/) - Ejercicios interactivos
 - [CIDR Cheat Sheet](https://www.aelius.com/njh/subnet_sheet.html) - Referencia rápida
 
@@ -92,5 +92,5 @@
 
 <p align="center">
   <a href="../3-proyecto/proyecto-analisis-red.md">← Proyecto</a> |
-  <a href="02-videos.md">Videos →</a>
+  <a href="02-videos.md">Documentación →</a>
 </p>

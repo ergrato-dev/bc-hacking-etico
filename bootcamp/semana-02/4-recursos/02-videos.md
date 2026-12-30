@@ -1,108 +1,25 @@
-# 🎬 Videos Recomendados - Semana 02
+# 📖 Documentación oficial - Semana 02
 
 ## Fundamentos de Redes
 
-### 🎥 Modelo OSI y TCP/IP
+> No hay videos enlazados: los anteriores se enlazaron en 2025, sin fecha de publicación, y ya superan el año permitido. En su lugar, usa esta documentación oficial, consultada el 2026-12-30.
 
-| Video                                                                 | Canal           | Duración | Idioma |
-| --------------------------------------------------------------------- | --------------- | -------- | ------ |
-| [OSI Model Explained](https://www.youtube.com/watch?v=vv4y_uOneC0)    | TechTerms       | 5 min    | EN     |
-| [OSI and TCP/IP Models](https://www.youtube.com/watch?v=3b_TAYtzuho)  | Sunny Classroom | 16 min   | EN     |
-| [Modelo OSI Explicado](https://www.youtube.com/watch?v=6PvGXLY0NhU)   | Código Facilito | 15 min   | ES     |
-| [TCP/IP Model Explained](https://www.youtube.com/watch?v=OTwp3xtd4dg) | PowerCert       | 11 min   | EN     |
+### Modelos y protocolos
 
-### 🎥 Protocolos de Red
+- [RFC 1122](https://www.rfc-editor.org/rfc/rfc1122): capas de TCP/IP y requisitos de los hosts
+- [RFC 9293 (TCP)](https://www.rfc-editor.org/rfc/rfc9293): incluye el three-way handshake
+- [RFC 1034 (DNS)](https://www.rfc-editor.org/rfc/rfc1034): conceptos de DNS
+- [RFC 826 (ARP)](https://www.rfc-editor.org/rfc/rfc826): resolución de direcciones
+- [RFC 9110 (HTTP)](https://www.rfc-editor.org/rfc/rfc9110): semántica de HTTP
+- [RFC 4632 (CIDR)](https://www.rfc-editor.org/rfc/rfc4632): direccionamiento y subredes
 
-| Video                                                                        | Canal                | Duración | Idioma |
-| ---------------------------------------------------------------------------- | -------------------- | -------- | ------ |
-| [How TCP Works - The Handshake](https://www.youtube.com/watch?v=xMtP5ZB3wSk) | Sunny Classroom      | 6 min    | EN     |
-| [DNS Explained](https://www.youtube.com/watch?v=72snZctFFtA)                 | DNSimple             | 6 min    | EN     |
-| [ARP Explained](https://www.youtube.com/watch?v=cn8Zxh9bPio)                 | Practical Networking | 17 min   | EN     |
-| [HTTP and HTTPS](https://www.youtube.com/watch?v=hExRDVZHhig)                | ByteByteGo           | 5 min    | EN     |
+### Herramientas
 
-### 🎥 Direccionamiento IP
-
-| Video                                                                      | Canal                | Duración | Idioma |
-| -------------------------------------------------------------------------- | -------------------- | -------- | ------ |
-| [IP Addresses and Subnetting](https://www.youtube.com/watch?v=tcae4TSSMo8) | PowerCert            | 15 min   | EN     |
-| [Subnetting Made Easy](https://www.youtube.com/watch?v=ZxAwQB8TZsM)        | Practical Networking | 31 min   | EN     |
-| [CIDR Notation Explained](https://www.youtube.com/watch?v=Q1U9wVXRuHA)     | Keith Barker         | 9 min    | EN     |
-
----
-
-## 🔧 Tutoriales de Herramientas
-
-### Wireshark
-
-| Video                                                                             | Canal           | Duración | Descripción             |
-| --------------------------------------------------------------------------------- | --------------- | -------- | ----------------------- |
-| [Wireshark Tutorial for Beginners](https://www.youtube.com/watch?v=TkCSr30UojM)   | Anson Alexander | 13 min   | Introducción básica     |
-| [Wireshark Crash Course](https://www.youtube.com/watch?v=lb1Dw0elw0Q)             | HackerSploit    | 30 min   | Curso completo          |
-| [Capturing Passwords with Wireshark](https://www.youtube.com/watch?v=V_0VhUn1Flk) | David Bombal    | 15 min   | Captura de credenciales |
-| [Wireshark Filters](https://www.youtube.com/watch?v=5qecyZHL-GU)                  | Chris Greer     | 15 min   | Filtros avanzados       |
-
-### Nmap
-
-| Video                                                                      | Canal        | Duración | Descripción           |
-| -------------------------------------------------------------------------- | ------------ | -------- | --------------------- |
-| [Nmap Tutorial for Beginners](https://www.youtube.com/watch?v=4t4kBkMsDbQ) | NetworkChuck | 20 min   | Introducción práctica |
-| [Nmap Full Course](https://www.youtube.com/watch?v=5MTZdN9TEO4)            | HackerSploit | 1 hora   | Curso completo        |
-
-### Comandos de Red Linux
-
-| Video                                                                    | Canal             | Duración | Descripción         |
-| ------------------------------------------------------------------------ | ----------------- | -------- | ------------------- |
-| [Linux Networking Commands](https://www.youtube.com/watch?v=Cg3-dbWQSgE) | The Linux Channel | 45 min   | Comandos esenciales |
-| [Netcat Tutorial](https://www.youtube.com/watch?v=TXlCpAFxYZM)           | HackerSploit      | 15 min   | Swiss army knife    |
-
----
-
-## 🎓 Cursos en Video (Series Completas)
-
-### Redes desde Cero
-
-| Serie                                                                                                 | Canal                | Videos       | Descripción               |
-| ----------------------------------------------------------------------------------------------------- | -------------------- | ------------ | ------------------------- |
-| [Computer Networking Full Course](https://www.youtube.com/watch?v=IPvYjXCsTg8)                        | freeCodeCamp         | 1 video (9h) | Curso completo            |
-| [CompTIA Network+ Training](https://www.youtube.com/playlist?list=PLG49S3nxzAnmpdmX7RoTOyuNJQAb-r-gd) | Professor Messer     | 110+ videos  | Preparación certificación |
-| [Networking Fundamentals](https://www.youtube.com/playlist?list=PLDQaRcbiSnqF5U8ffMgZzS7fq1rHUI3Q8)   | Practical Networking | 12 videos    | Fundamentos               |
-
-### Hacking y Seguridad de Redes
-
-| Serie                                                                                              | Canal       | Videos     | Descripción           |
-| -------------------------------------------------------------------------------------------------- | ----------- | ---------- | --------------------- |
-| [Network Hacking](https://www.youtube.com/playlist?list=PLBf0hzazHTGPgyxeEj_9LBHiqjtNEjsgt)        | zSecurity   | 25+ videos | Ataques de red        |
-| [Wireshark for Security](https://www.youtube.com/playlist?list=PLW8bTPfXNGdC5Co0VnBK1yVzAwSSphzpJ) | Chris Greer | 40+ videos | Análisis de seguridad |
-
----
-
-## 📺 Canales Recomendados
-
-| Canal                | Enfoque              | Link                                                    |
-| -------------------- | -------------------- | ------------------------------------------------------- |
-| NetworkChuck         | Redes y Hacking      | [YouTube](https://www.youtube.com/@NetworkChuck)        |
-| David Bombal         | Cisco, Redes, Python | [YouTube](https://www.youtube.com/@DavidBombal)         |
-| Practical Networking | Fundamentos de redes | [YouTube](https://www.youtube.com/@PracticalNetworking) |
-| HackerSploit         | Hacking ético        | [YouTube](https://www.youtube.com/@HackerSploit)        |
-| Professor Messer     | Certificaciones IT   | [YouTube](https://www.youtube.com/@professormesser)     |
-| Chris Greer          | Wireshark experto    | [YouTube](https://www.youtube.com/@ChrisGreer)          |
-
----
-
-## 🎬 Videos Específicos para esta Semana
-
-### Imprescindibles (Ver antes de los ejercicios)
-
-1. **OSI Model** - Entender las capas (15 min)
-2. **TCP Three-Way Handshake** - Cómo se establece conexión (6 min)
-3. **Wireshark Basics** - Captura y filtros (13 min)
-4. **IP Subnetting** - Calcular subredes (15 min)
-
-### Recomendados (Profundizar conocimientos)
-
-1. **DNS Deep Dive** - Cómo funciona DNS (15 min)
-2. **ARP and ARP Spoofing** - Protocolo y ataque (17 min)
-3. **Nmap Scanning Techniques** - Tipos de escaneo (20 min)
+- [Guía de usuario de Wireshark](https://www.wireshark.org/docs/wsug_html_chunked/): captura y análisis de tráfico
+- [Filtros de Wireshark](https://www.wireshark.org/docs/man-pages/wireshark-filter.html): sintaxis de los filtros de visualización
+- [Manual de Nmap](https://nmap.org/book/man.html): tipos de escaneo y opciones
+- [Guía de Ncat](https://nmap.org/ncat/guide/): conexiones y transferencia de datos
+- [ip(8)](https://man7.org/linux/man-pages/man8/ip.8.html): comandos de red en Linux
 
 ---
 

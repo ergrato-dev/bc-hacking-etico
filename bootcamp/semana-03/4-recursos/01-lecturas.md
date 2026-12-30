@@ -107,5 +107,5 @@ info coreutils
 
 <p align="center">
   <a href="../3-proyecto/proyecto-entorno-pentesting.md">← Proyecto</a> |
-  <a href="02-videos.md">Videos →</a>
+  <a href="02-videos.md">Documentación →</a>
 </p>

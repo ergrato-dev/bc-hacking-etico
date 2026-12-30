@@ -1,11 +1,11 @@
 # 📅 Semana 02: Fundamentos de Redes
 
 <p align="center">
-  <img src="0-assets/modelo-osi-tcpip.svg" alt="Modelo OSI y TCP/IP" width="100%">
+  <img src="0-assets/02-osi-vs-tcpip.svg" alt="Modelo OSI y TCP/IP" width="100%">
 </p>
 
 > **Tema:** Modelo OSI, TCP/IP y protocolos esenciales  
-> **Duración:** 4 horas  
+> **Duración:** 10 horas  
 > **Nivel:** Principiante
 
 ---
@@ -24,7 +24,7 @@ Al finalizar esta semana, serás capaz de:
 
 ## 📚 Contenido de la Semana
 
-### 1. Teoría (1.5 horas)
+### 1. Teoría (3 horas)
 
 | Archivo                                                             | Tema                                |
 | ------------------------------------------------------------------- | ----------------------------------- |
@@ -33,7 +33,7 @@ Al finalizar esta semana, serás capaz de:
 | [03-protocolos-esenciales.md](1-teoria/03-protocolos-esenciales.md) | TCP, UDP, HTTP, DNS, DHCP, ARP      |
 | [04-direccionamiento-ip.md](1-teoria/04-direccionamiento-ip.md)     | IPv4, subnetting, NAT               |
 
-### 2. Ejercicios Prácticos (1.5 horas)
+### 2. Ejercicios Prácticos (4 horas)
 
 | Archivo                                                       | Ejercicio                          |
 | ------------------------------------------------------------- | ---------------------------------- |
@@ -42,7 +42,7 @@ Al finalizar esta semana, serás capaz de:
 | [03-analisis-trafico.md](2-ejercicios/03-analisis-trafico.md) | Identificar protocolos en capturas |
 | [04-dns-en-accion.md](2-ejercicios/04-dns-en-accion.md)       | Resolución DNS práctica            |
 
-### 3. Proyecto de la Semana (1 hora)
+### 3. Proyecto de la Semana (3 horas)
 
 | Archivo                                                         | Proyecto                            |
 | --------------------------------------------------------------- | ----------------------------------- |
@@ -52,15 +52,15 @@ Al finalizar esta semana, serás capaz de:
 
 | Archivo                                                         | Contenido                      |
 | --------------------------------------------------------------- | ------------------------------ |
-| [lecturas-recomendadas.md](4-recursos/lecturas-recomendadas.md) | Libros y artículos sobre redes |
-| [videos-tutoriales.md](4-recursos/videos-tutoriales.md)         | Videos de networking           |
-| [herramientas.md](4-recursos/herramientas.md)                   | Software de análisis de red    |
+| [01-lecturas.md](4-recursos/01-lecturas.md) | Libros y artículos sobre redes |
+| [02-videos.md](4-recursos/02-videos.md) | Documentación oficial           |
+| [03-herramientas.md](4-recursos/03-herramientas.md)                   | Software de análisis de red    |
 
 ### 5. Glosario
 
 | Archivo                                                   | Contenido         |
 | --------------------------------------------------------- | ----------------- |
-| [glosario-semana-02.md](5-glosario/glosario-semana-02.md) | Términos de redes |
+| [glosario-redes.md](5-glosario/glosario-redes.md) | Términos de redes |
 
 ---
 

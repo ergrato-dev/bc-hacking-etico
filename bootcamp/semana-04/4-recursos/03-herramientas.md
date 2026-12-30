@@ -295,6 +295,6 @@ git clone https://github.com/hmaverickadams/TCM-Security-Report-Template.git
 ---
 
 <p align="center">
-  <a href="02-videos.md">← Videos</a> |
+  <a href="02-videos.md">← Documentación</a> |
   <a href="../5-glosario/glosario-metodologias.md">Glosario →</a>
 </p>

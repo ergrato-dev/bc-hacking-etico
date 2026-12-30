@@ -1,7 +1,7 @@
 # 📅 Semana 01: Introducción al Hacking Ético
 
 > **Tema:** Conceptos fundamentales, legalidad y setup del laboratorio  
-> **Duración:** 4 horas  
+> **Duración:** 10 horas  
 > **Nivel:** Principiante absoluto
 
 ---
@@ -20,7 +20,7 @@ Al finalizar esta semana, serás capaz de:
 
 ## 📚 Contenido de la Semana
 
-### 1. Teoría (1.5 horas)
+### 1. Teoría (3 horas)
 
 | Archivo                                                           | Tema                                 |
 | ----------------------------------------------------------------- | ------------------------------------ |
@@ -29,7 +29,7 @@ Al finalizar esta semana, serás capaz de:
 | [03-marco-legal.md](1-teoria/03-marco-legal.md)                   | Legislación y aspectos legales       |
 | [04-metodologias-pentest.md](1-teoria/04-metodologias-pentest.md) | PTES, OWASP, OSSTMM                  |
 
-### 2. Ejercicios Prácticos (1.5 horas)
+### 2. Ejercicios Prácticos (4 horas)
 
 | Archivo                                                             | Ejercicio                      |
 | ------------------------------------------------------------------- | ------------------------------ |
@@ -38,7 +38,7 @@ Al finalizar esta semana, serás capaz de:
 | [03-configurar-red.md](2-ejercicios/03-configurar-red.md)           | Configuración de red en VM     |
 | [04-primeros-comandos.md](2-ejercicios/04-primeros-comandos.md)     | Comandos básicos en Kali       |
 
-### 3. Proyecto de la Semana (1 hora)
+### 3. Proyecto de la Semana (3 horas)
 
 | Archivo                                                       | Proyecto                        |
 | ------------------------------------------------------------- | ------------------------------- |
@@ -49,7 +49,7 @@ Al finalizar esta semana, serás capaz de:
 | Archivo                                                         | Contenido              |
 | --------------------------------------------------------------- | ---------------------- |
 | [lecturas-recomendadas.md](4-recursos/lecturas-recomendadas.md) | Libros y artículos     |
-| [videos-tutoriales.md](4-recursos/videos-tutoriales.md)         | Videos complementarios |
+| [videos-tutoriales.md](4-recursos/videos-tutoriales.md)         | Documentación y práctica |
 | [herramientas.md](4-recursos/herramientas.md)                   | Software necesario     |
 
 ### 5. Glosario

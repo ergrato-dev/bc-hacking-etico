@@ -328,6 +328,6 @@ rsync -avP origen/ destino/
 ---
 
 <p align="center">
-  <a href="02-videos.md">← Videos</a> |
+  <a href="02-videos.md">← Documentación</a> |
   <a href="../5-glosario/glosario-linux.md">Glosario →</a>
 </p>

@@ -314,6 +314,6 @@ sudo apt install whois
 ---
 
 <p align="center">
-  <a href="02-videos.md">← Videos</a> |
+  <a href="02-videos.md">← Documentación</a> |
   <a href="../5-glosario/glosario-redes.md">Glosario →</a>
 </p>

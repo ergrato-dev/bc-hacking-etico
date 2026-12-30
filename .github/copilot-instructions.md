@@ -2,19 +2,20 @@
 
 ## 🎯 Contexto del Proyecto
 
-Este es un **Bootcamp de Hacking Ético** de 16 semanas, diseñado para llevar a los estudiantes de nivel cero a un nivel intermedio en ciberseguridad ofensiva, con una dedicación de 4 horas semanales.
+Este es un **Bootcamp de Hacking Ético** de 24 semanas, diseñado para llevar a los estudiantes de nivel cero a un nivel intermedio en ciberseguridad ofensiva, con una dedicación de 10 horas semanales.
 
 ## 📚 Estructura del Bootcamp
 
-| Fase             | Semanas | Contenido                                     |
-| ---------------- | ------- | --------------------------------------------- |
-| Fundamentos      | 1-4     | Redes, Linux, protocolos TCP/IP, terminología |
-| Reconocimiento   | 5-6     | OSINT, footprinting, enumeración              |
-| Escaneo          | 7-8     | Nmap, Nessus, análisis de vulnerabilidades    |
-| Explotación      | 9-11    | Metasploit, exploits, escalada de privilegios |
-| Web Hacking      | 12-14   | OWASP Top 10, SQLi, XSS, Burp Suite           |
-| Post-Explotación | 15      | Persistencia, pivoting                        |
-| Reporting        | 16      | Documentación, aspectos legales               |
+| Fase | Semanas | Contenido |
+| --- | --- | --- |
+| Fundamentos | 1-4 | Introducción al Hacking Ético; Fundamentos de Redes; Linux para Hackers; Terminología de Seguridad |
+| Reconocimiento | 5-6 | OSINT y Footprinting; Enumeración Activa |
+| Escaneo | 7 | Escaneo con Nmap |
+| Web Hacking | 8-11 | Web Hacking I; Web Hacking II; Burp Suite Avanzado; Pruebas a APIs |
+| Vulnerabilidades y Explotación | 12-15 | Análisis de Vulnerabilidades; Introducción a Metasploit; Explotación Manual; Ataques a Credenciales |
+| Privilegios y Active Directory | 16-19 | Escalada de Privilegios en Linux; Escalada de Privilegios en Windows; Active Directory I; Active Directory II |
+| Post-Explotación y Entornos Modernos | 20-22 | Post-Explotación; Contenedores y Nube; Aplicaciones con LLM |
+| Reporte y Cierre | 23-24 | Reporting Profesional; Pentest Integrador |
 
 ## 🛠️ Instrucciones para Copilot
 

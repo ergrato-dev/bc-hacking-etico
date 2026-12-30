@@ -4,20 +4,20 @@
 
 # 🔐 Bootcamp Hacking Ético
 
-> **Zero to Hero en 16 semanas** | Dedicación: 4 horas semanales
+> **Zero to Hero en 24 semanas** | Dedicación: 10 horas semanales (240 horas en total)
 
 Bootcamp completo de ciberseguridad ofensiva diseñado para llevar a los estudiantes de nivel cero a un nivel intermedio, capacitándolos para realizar pruebas de penetración de forma profesional y ética.
 
 ---
 
-> 🚧 **En construcción: 4 de 16 semanas publicadas.** Hoy están disponibles las semanas 01 a 04; el resto está pendiente y su temario puede cambiar.
+> 🚧 **En construcción: 4 de 24 semanas publicadas.** Hoy están disponibles las semanas 01 a 04; el resto está pendiente y su temario puede cambiar.
 
 ## 📋 Tabla de Contenidos
 
 - [Sobre el Bootcamp](#-sobre-el-bootcamp)
 - [Requisitos Previos](#-requisitos-previos)
 - [Estructura del Curso](#-estructura-del-curso)
-- [Roadmap de 16 Semanas](#-roadmap-de-16-semanas)
+- [Roadmap de 24 Semanas](#-roadmap-de-24-semanas)
 - [Herramientas](#-herramientas)
 - [Cómo Empezar](#-cómo-empezar)
 - [Recursos Adicionales](#-recursos-adicionales)
@@ -54,8 +54,9 @@ Este bootcamp está diseñado con un enfoque **100% práctico**, donde cada conc
 - 🔍 Técnicas de reconocimiento y OSINT
 - 📡 Escaneo y análisis de vulnerabilidades
 - 💥 Explotación con Metasploit y herramientas manuales
-- 🌍 Web Hacking (OWASP Top 10)
+- 🌍 Web Hacking (OWASP Top 10:2025) y pruebas a APIs
 - 🚀 Post-explotación y escalada de privilegios
+- 🏢 Active Directory, contenedores, nube y aplicaciones con LLM
 - 📝 Documentación profesional de hallazgos
 
 ### ¿Para quién es?
@@ -64,6 +65,13 @@ Este bootcamp está diseñado con un enfoque **100% práctico**, donde cada conc
 - Desarrolladores que quieren entender seguridad ofensiva
 - Administradores de sistemas buscando especializarse
 - Entusiastas de la tecnología con curiosidad por el hacking ético
+
+### Relación con Cybersecurity
+
+Este bootcamp cubre el **ataque autorizado** en laboratorio y su reporte. [Bootcamp Cybersecurity](https://github.com/ergrato-dev/bc-cybersecurity) cubre la **defensa**: prevenir, detectar, mitigar y responder.
+
+- **Orden sugerido**: primero Cybersecurity, después este. Es una recomendación, no un requisito: aquí se empieza desde cero.
+- **Temas compartidos**: OWASP Top 10, CVE/CVSS, APIs, contenedores, nube y LLM aparecen en ambos. Aquí se estudian para explotar en laboratorio y reportar; allá, para mitigar y priorizar.
 
 ---
 
@@ -75,7 +83,7 @@ Este bootcamp está diseñado con un enfoque **100% práctico**, donde cada conc
 | 🖥️ **Software**      | VirtualBox o VMware instalado               |
 | 🌐 **Internet**      | Conexión estable para descargar ISOs y labs |
 | 🧠 **Conocimientos** | Ninguno, empezamos desde cero               |
-| ⏰ **Tiempo**        | 4 horas semanales de dedicación             |
+| ⏰ **Tiempo**        | 10 horas semanales de dedicación             |
 
 ---
 
@@ -97,53 +105,75 @@ bootcamp/
 
 ---
 
-## 🗺️ Roadmap de 16 Semanas
+## 🗺️ Roadmap de 24 Semanas
 
 ### Fase 1: Fundamentos (Semanas 1-4)
 
-| Semana                    | Tema                          | Descripción                                 |
-| ------------------------- | ----------------------------- | ------------------------------------------- |
-| [01](bootcamp/semana-01/) | Introducción al Hacking Ético | Conceptos, legalidad, setup del laboratorio |
-| [02](bootcamp/semana-02/) | Fundamentos de Redes          | Modelo OSI, TCP/IP, protocolos esenciales   |
-| [03](bootcamp/semana-03/) | Linux para Hackers            | Comandos, permisos, bash scripting básico   |
-| [04](bootcamp/semana-04/) | Terminología de Seguridad     | CVE, exploits, payloads, metodologías       |
+| Semana | Tema | Descripción |
+| --- | --- | --- |
+| [01](bootcamp/semana-01/README.md) | [Introducción al Hacking Ético](bootcamp/semana-01/README.md) | Conceptos, legalidad, setup del laboratorio |
+| [02](bootcamp/semana-02/README.md) | [Fundamentos de Redes](bootcamp/semana-02/README.md) | Modelo OSI, TCP/IP, protocolos esenciales |
+| [03](bootcamp/semana-03/README.md) | [Linux para Hackers](bootcamp/semana-03/README.md) | Comandos, permisos, bash scripting básico |
+| [04](bootcamp/semana-04/README.md) | [Terminología de Seguridad](bootcamp/semana-04/README.md) | CVE, exploits, payloads, metodologías |
 
 ### Fase 2: Reconocimiento (Semanas 5-6)
 
-| Semana                    | Tema                 | Descripción                        |
-| ------------------------- | -------------------- | ---------------------------------- |
-| [05](bootcamp/semana-05/) | OSINT y Footprinting | Recolección de información pública |
-| [06](bootcamp/semana-06/) | Enumeración Activa   | DNS, subdominios, tecnologías web  |
+| Semana | Tema | Descripción |
+| --- | --- | --- |
+| 05 | OSINT y Footprinting | Recolección de información pública |
+| 06 | Enumeración Activa | DNS, subdominios, tecnologías web |
 
-### Fase 3: Escaneo (Semanas 7-8)
+### Fase 3: Escaneo (Semana 7)
 
-| Semana                    | Tema                         | Descripción                                   |
-| ------------------------- | ---------------------------- | --------------------------------------------- |
-| [07](bootcamp/semana-07/) | Escaneo con Nmap             | Técnicas de escaneo, scripts NSE              |
-| [08](bootcamp/semana-08/) | Análisis de Vulnerabilidades | Nessus, OpenVAS, interpretación de resultados |
+| Semana | Tema | Descripción |
+| --- | --- | --- |
+| 07 | Escaneo con Nmap | Técnicas de escaneo, scripts NSE |
 
-### Fase 4: Explotación (Semanas 9-11)
+### Fase 4: Web Hacking (Semanas 8-11)
 
-| Semana                    | Tema                      | Descripción                               |
-| ------------------------- | ------------------------- | ----------------------------------------- |
-| [09](bootcamp/semana-09/) | Introducción a Metasploit | Framework, módulos, primeros exploits     |
-| [10](bootcamp/semana-10/) | Explotación Manual        | Exploits públicos, compilación, ejecución |
-| [11](bootcamp/semana-11/) | Escalada de Privilegios   | Linux y Windows privesc techniques        |
+| Semana | Tema | Descripción |
+| --- | --- | --- |
+| 08 | Web Hacking I | Burp Suite básico, OWASP Top 10:2025: inyección, XSS, autenticación |
+| 09 | Web Hacking II | OWASP Top 10:2025: IDOR, control de acceso, configuración insegura |
+| 10 | Burp Suite Avanzado | Intruder, Repeater, extensiones |
+| 11 | Pruebas a APIs | Autorización por objeto y función, OWASP API Security Top 10 |
 
-### Fase 5: Web Hacking (Semanas 12-14)
+### Fase 5: Vulnerabilidades y Explotación (Semanas 12-15)
 
-| Semana                    | Tema                   | Descripción                     |
-| ------------------------- | ---------------------- | ------------------------------- |
-| [12](bootcamp/semana-12/) | OWASP Top 10 (Parte 1) | Injection, Broken Auth, XSS     |
-| [13](bootcamp/semana-13/) | OWASP Top 10 (Parte 2) | IDOR, Security Misconfig, más   |
-| [14](bootcamp/semana-14/) | Burp Suite Avanzado    | Intruder, Repeater, extensiones |
+| Semana | Tema | Descripción |
+| --- | --- | --- |
+| 12 | Análisis de Vulnerabilidades | Nessus, OpenVAS, interpretación de resultados |
+| 13 | Introducción a Metasploit | Framework, módulos, primeros exploits |
+| 14 | Explotación Manual | Exploits públicos, compilación, ejecución |
+| 15 | Ataques a Credenciales | Hashes, diccionarios, password spraying, mitigaciones |
 
-### Fase 6: Post-Explotación y Cierre (Semanas 15-16)
+### Fase 6: Privilegios y Active Directory (Semanas 16-19)
 
-| Semana                    | Tema                  | Descripción                               |
-| ------------------------- | --------------------- | ----------------------------------------- |
-| [15](bootcamp/semana-15/) | Post-Explotación      | Persistencia, pivoting, exfiltración      |
-| [16](bootcamp/semana-16/) | Reporting Profesional | Documentación, informes, aspectos legales |
+| Semana | Tema | Descripción |
+| --- | --- | --- |
+| 16 | Escalada de Privilegios en Linux | SUID, sudo, cron, servicios, LinPEAS |
+| 17 | Escalada de Privilegios en Windows | Servicios, permisos, tokens, WinPEAS |
+| 18 | Active Directory I | Arquitectura, Kerberos, enumeración |
+| 19 | Active Directory II | Ataques comunes, detección y mitigación |
+
+### Fase 7: Post-Explotación y Entornos Modernos (Semanas 20-22)
+
+| Semana | Tema | Descripción |
+| --- | --- | --- |
+| 20 | Post-Explotación | Persistencia, pivoting, exfiltración |
+| 21 | Contenedores y Nube | Configuraciones inseguras, secretos, permisos |
+| 22 | Aplicaciones con LLM | Prompt injection, OWASP Top 10 for LLM Applications 2025 |
+
+### Fase 8: Reporte y Cierre (Semanas 23-24)
+
+| Semana | Tema | Descripción |
+| --- | --- | --- |
+| 23 | Reporting Profesional | Documentación, informes, aspectos legales |
+| 24 | Pentest Integrador | Prueba completa en laboratorio, reporte y sustentación |
+
+Desde la semana 08, cada proyecto entrega sus hallazgos en formato de reporte.
+
+Índice de avance: [bootcamp/README.md](bootcamp/README.md).
 
 ---
 
@@ -180,7 +210,7 @@ bootcamp/
 ### 1. Clona el repositorio
 
 ```bash
-git clone https://github.com/tu-usuario/bc-hacking-etico.git
+git clone https://github.com/ergrato-dev/bc-hacking-etico.git
 cd bc-hacking-etico
 ```
 

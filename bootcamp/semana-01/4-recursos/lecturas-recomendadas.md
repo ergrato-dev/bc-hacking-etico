@@ -148,12 +148,12 @@ Selecciona al menos uno de cada categoría para leer/ver esta semana:
 
 1. [ ] Un artículo introductorio
 2. [ ] Un capítulo de un libro
-3. [ ] Un video de YouTube
+3. [ ] Una página de la documentación oficial
 4. [ ] Un episodio de podcast
 
 ---
 
 <p align="center">
   <a href="../3-proyecto/proyecto-laboratorio.md">← Proyecto</a> |
-  <a href="videos-tutoriales.md">Siguiente: Videos →</a>
+  <a href="videos-tutoriales.md">Siguiente: Documentación →</a>
 </p>

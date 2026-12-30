@@ -31,7 +31,7 @@
   </text>
   
   <!-- Subtitle -->
-  <text x="400" y="125" font-family="SF Mono, Monaco, Consolas, monospace" font-size="14" fill="#58a6ff" text-anchor="middle">Zero to Hero en 16 semanas | 4h/semana</text>
+  <text x="400" y="125" font-family="SF Mono, Monaco, Consolas, monospace" font-size="14" fill="#58a6ff" text-anchor="middle">Zero to Hero en 24 semanas | 10h/semana</text>
   
   <!-- Command line prompt -->
   <text x="80" y="155" font-family="SF Mono, Monaco, Consolas, monospace" font-size="12" fill="#8b949e">

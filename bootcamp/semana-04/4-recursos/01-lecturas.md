@@ -186,5 +186,5 @@
 
 <p align="center">
   <a href="../3-proyecto/proyecto-plan-pentest.md">← Proyecto</a> |
-  <a href="02-videos.md">Videos →</a>
+  <a href="02-videos.md">Documentación →</a>
 </p>
