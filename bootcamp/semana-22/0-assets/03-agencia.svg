@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" role="img" aria-labelledby="t d" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title id="t">Salida insegura y agencia</title>
+  <desc id="d">La salida del LLM es entrada no confiable; una inyección secuestra las herramientas.</desc>
+  <defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9aa4af"/></marker></defs>
+  <rect width="900" height="300" fill="#0d1117"/>
+  <text x="450" y="36" font-size="22" font-weight="700" fill="#e6edf3" text-anchor="middle">Salida insegura y agencia</text>
+  <line x1="260" y1="112" x2="400" y2="87" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="600" y1="87" x2="680" y2="87" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="260" y1="132" x2="400" y2="193" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="600" y1="193" x2="680" y2="193" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="40" y="95" width="220" height="56" rx="8" fill="#3a1618" stroke="#f85149" stroke-width="2"/>
+  <text x="150" y="117.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">salida del LLM</text>
+  <text x="150" y="138.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">envenenada</text>
+  <rect x="400" y="62" width="200" height="50" rx="8" fill="#16243d" stroke="#58a6ff" stroke-width="2"/>
+  <text x="500" y="81.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">app la usa</text>
+  <text x="500" y="102.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">sin validar</text>
+  <rect x="680" y="62" width="200" height="50" rx="8" fill="#3a1618" stroke="#f85149" stroke-width="2"/>
+  <text x="780" y="81.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">XSS/SSRF/SQLi</text>
+  <text x="780" y="102.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">RCE</text>
+  <rect x="400" y="168" width="200" height="50" rx="8" fill="#2b2110" stroke="#d29922" stroke-width="2"/>
+  <text x="500" y="187.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">agente</text>
+  <text x="500" y="208.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">herramientas</text>
+  <rect x="680" y="168" width="200" height="50" rx="8" fill="#3a1618" stroke="#f85149" stroke-width="2"/>
+  <text x="780" y="187.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">acción abusada</text>
+  <text x="780" y="208.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">enviar, borrar</text>
+  <text x="450" y="265" font-size="15" fill="#9aa4af" text-anchor="middle">Defensa: validar la salida (LLM05) y mínima agencia (LLM06)</text>
+</svg>

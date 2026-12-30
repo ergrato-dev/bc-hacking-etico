@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" role="img" aria-labelledby="t d" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title id="t">Escape de contenedor</title>
+  <desc id="d">Config peligrosa rompe el aislamiento y llega al host.</desc>
+  <defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9aa4af"/></marker></defs>
+  <rect width="900" height="300" fill="#0d1117"/>
+  <text x="450" y="36" font-size="22" font-weight="700" fill="#e6edf3" text-anchor="middle">Escape de contenedor</text>
+  <line x1="270" y1="93" x2="420" y2="150" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="270" y1="158" x2="420" y2="158" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="270" y1="223" x2="420" y2="166" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="600" y1="158" x2="680" y2="158" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="40" y="70" width="230" height="46" rx="8" fill="#3a1618" stroke="#f85149" stroke-width="2"/>
+  <text x="155" y="98" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">docker.sock montado</text>
+  <rect x="40" y="135" width="230" height="46" rx="8" fill="#3a1618" stroke="#f85149" stroke-width="2"/>
+  <text x="155" y="163" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">--privileged</text>
+  <rect x="40" y="200" width="230" height="46" rx="8" fill="#3a1618" stroke="#f85149" stroke-width="2"/>
+  <text x="155" y="228" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">CAP_SYS_ADMIN</text>
+  <rect x="420" y="130" width="180" height="56" rx="8" fill="#2b2110" stroke="#d29922" stroke-width="2"/>
+  <text x="510" y="152.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">escape</text>
+  <text x="510" y="173.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">al host</text>
+  <rect x="680" y="130" width="200" height="56" rx="8" fill="#3a1618" stroke="#f85149" stroke-width="2"/>
+  <text x="780" y="152.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">host</text>
+  <text x="780" y="173.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">root</text>
+  <text x="450" y="275" font-size="15" fill="#9aa4af" text-anchor="middle">Defensa: no montar el socket, sin --privileged, sin root</text>
+</svg>

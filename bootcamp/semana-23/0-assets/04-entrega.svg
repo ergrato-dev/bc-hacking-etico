@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" role="img" aria-labelledby="t d" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title id="t">El ciclo del pentest</title>
+  <desc id="d">Del informe a la reprueba y el cierre.</desc>
+  <defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9aa4af"/></marker></defs>
+  <rect width="900" height="260" fill="#0d1117"/>
+  <text x="450" y="36" font-size="22" font-weight="700" fill="#e6edf3" text-anchor="middle">El ciclo del pentest</text>
+  <line x1="160" y1="128" x2="200" y2="128" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="340" y1="128" x2="380" y2="128" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="540" y1="128" x2="580" y2="128" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="720" y1="128" x2="760" y2="128" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="20" y="100" width="140" height="56" rx="8" fill="#2b2110" stroke="#d29922" stroke-width="2"/>
+  <text x="90" y="133" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">pentest</text>
+  <rect x="200" y="100" width="140" height="56" rx="8" fill="#12291b" stroke="#3fb950" stroke-width="2"/>
+  <text x="270" y="133" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">informe</text>
+  <rect x="380" y="100" width="160" height="56" rx="8" fill="#16243d" stroke="#58a6ff" stroke-width="2"/>
+  <text x="460" y="122.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">remediación</text>
+  <text x="460" y="143.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">cliente</text>
+  <rect x="580" y="100" width="140" height="56" rx="8" fill="#12291b" stroke="#3fb950" stroke-width="2"/>
+  <text x="650" y="133" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">reprueba</text>
+  <rect x="760" y="100" width="120" height="56" rx="8" fill="#12291b" stroke="#3fb950" stroke-width="2"/>
+  <text x="820" y="133" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">cierre</text>
+  <text x="450" y="210" font-size="15" fill="#9aa4af" text-anchor="middle">La reprueba verifica las correcciones; el informe es confidencial</text>
+</svg>

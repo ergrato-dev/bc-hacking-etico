@@ -1,6 +1,6 @@
 # 🗓️ Índice de semanas
 
-24 semanas de 10 horas (240 horas). Publicadas: 19 de 24.
+24 semanas de 10 horas (240 horas). Publicadas: 24 de 24. ✅ Bootcamp completo.
 
 | Semana | Tema | Estado |
 | --- | --- | --- |
@@ -23,11 +23,11 @@
 | [17](semana-17/README.md) | [Escalada de Privilegios en Windows](semana-17/README.md) | ✅ |
 | [18](semana-18/README.md) | [Active Directory I](semana-18/README.md) | ✅ |
 | [19](semana-19/README.md) | [Active Directory II](semana-19/README.md) | ✅ |
-| 20 | Post-Explotación | 🚧 |
-| 21 | Contenedores y Nube | 🚧 |
-| 22 | Aplicaciones con LLM | 🚧 |
-| 23 | Reporting Profesional | 🚧 |
-| 24 | Pentest Integrador | 🚧 |
+| [20](semana-20/README.md) | [Post-Explotación](semana-20/README.md) | ✅ |
+| [21](semana-21/README.md) | [Contenedores y Nube](semana-21/README.md) | ✅ |
+| [22](semana-22/README.md) | [Aplicaciones con LLM](semana-22/README.md) | ✅ |
+| [23](semana-23/README.md) | [Reporte Profesional](semana-23/README.md) | ✅ |
+| [24](semana-24/README.md) | [Pentest Integrador](semana-24/README.md) | ✅ |
 
 ✅ Publicada · 🚧 Pendiente. El temario de las semanas pendientes puede cambiar.
 

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 280" role="img" aria-labelledby="t d" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title id="t">Contenedor frente a VM</title>
+  <desc id="d">La VM virtualiza hardware; el contenedor comparte el kernel del host.</desc>
+  <defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9aa4af"/></marker></defs>
+  <rect width="900" height="280" fill="#0d1117"/>
+  <text x="450" y="36" font-size="22" font-weight="700" fill="#e6edf3" text-anchor="middle">Contenedor frente a VM</text>
+  <rect x="40" y="90" width="360" height="120" rx="8" fill="#12291b" stroke="#3fb950" stroke-width="2"/>
+  <text x="220" y="123.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">VM</text>
+  <text x="220" y="144.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">app → SO invitado</text>
+  <text x="220" y="165.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">→ hipervisor → host</text>
+  <text x="220" y="186.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">aislamiento fuerte</text>
+  <rect x="500" y="90" width="360" height="120" rx="8" fill="#2b2110" stroke="#d29922" stroke-width="2"/>
+  <text x="680" y="123.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Contenedor</text>
+  <text x="680" y="144.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">app → runtime</text>
+  <text x="680" y="165.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">→ KERNEL del host</text>
+  <text x="680" y="186.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">aislamiento más fino</text>
+  <text x="450" y="250" font-size="15" fill="#9aa4af" text-anchor="middle">Kernel compartido: un escape de contenedor te pone en el host</text>
+</svg>

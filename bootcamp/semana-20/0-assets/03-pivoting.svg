@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" role="img" aria-labelledby="t d" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title id="t">Pivoting</title>
+  <desc id="d">El equipo comprometido es el puente a la red interna.</desc>
+  <defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9aa4af"/></marker></defs>
+  <rect width="900" height="260" fill="#0d1117"/>
+  <text x="450" y="36" font-size="22" font-weight="700" fill="#e6edf3" text-anchor="middle">Pivoting</text>
+  <line x1="200" y1="132" x2="340" y2="132" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="520" y1="132" x2="680" y2="132" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="40" y="100" width="160" height="64" rx="8" fill="#12291b" stroke="#3fb950" stroke-width="2"/>
+  <text x="120" y="126.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Kali</text>
+  <text x="120" y="147.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">atacante</text>
+  <rect x="340" y="100" width="180" height="64" rx="8" fill="#2b2110" stroke="#d29922" stroke-width="2"/>
+  <text x="430" y="126.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">equipo pivote</text>
+  <text x="430" y="147.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">comprometido</text>
+  <rect x="680" y="100" width="200" height="64" rx="8" fill="#3a1618" stroke="#f85149" stroke-width="2"/>
+  <text x="780" y="126.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">red interna</text>
+  <text x="780" y="147.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">DC, servidores</text>
+  <text x="270" y="90" font-size="15" fill="#9aa4af" text-anchor="middle">túnel/SOCKS</text>
+  <text x="600" y="90" font-size="15" fill="#9aa4af" text-anchor="middle">proxychains</text>
+  <text x="450" y="215" font-size="15" fill="#9aa4af" text-anchor="middle">chisel/ligolo/ssh -D abren la red que no ves directamente</text>
+</svg>

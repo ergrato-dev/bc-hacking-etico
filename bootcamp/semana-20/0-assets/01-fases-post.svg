@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 280" role="img" aria-labelledby="t d" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title id="t">Fases de la post-explotación</title>
+  <desc id="d">Recolección, persistencia, pivoting, exfiltración y limpieza.</desc>
+  <defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9aa4af"/></marker></defs>
+  <rect width="900" height="280" fill="#0d1117"/>
+  <text x="450" y="36" font-size="22" font-weight="700" fill="#e6edf3" text-anchor="middle">Fases de la post-explotación</text>
+  <line x1="170" y1="150" x2="200" y2="150" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="350" y1="150" x2="380" y2="150" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="520" y1="150" x2="550" y2="150" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="700" y1="150" x2="730" y2="150" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="20" y="120" width="150" height="60" rx="8" fill="#12291b" stroke="#3fb950" stroke-width="2"/>
+  <text x="95" y="144.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">recolección</text>
+  <text x="95" y="165.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">qué hay</text>
+  <rect x="200" y="120" width="150" height="60" rx="8" fill="#2b2110" stroke="#d29922" stroke-width="2"/>
+  <text x="275" y="144.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">persistencia</text>
+  <text x="275" y="165.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">mantener</text>
+  <rect x="380" y="120" width="140" height="60" rx="8" fill="#2b2110" stroke="#d29922" stroke-width="2"/>
+  <text x="450" y="144.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">pivoting</text>
+  <text x="450" y="165.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">expandir</text>
+  <rect x="550" y="120" width="150" height="60" rx="8" fill="#3a1618" stroke="#f85149" stroke-width="2"/>
+  <text x="625" y="144.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">exfiltración</text>
+  <text x="625" y="165.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">impacto</text>
+  <rect x="730" y="120" width="150" height="60" rx="8" fill="#12291b" stroke="#3fb950" stroke-width="2"/>
+  <text x="805" y="144.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">limpieza</text>
+  <text x="805" y="165.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">devolver</text>
+  <text x="450" y="230" font-size="15" fill="#9aa4af" text-anchor="middle">OPSEC: cada acción deja rastro; lo que hagas se acuerda con el cliente</text>
+</svg>

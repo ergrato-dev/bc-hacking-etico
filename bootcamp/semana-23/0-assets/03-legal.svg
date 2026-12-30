@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 280" role="img" aria-labelledby="t d" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title id="t">Autorización: la línea legal</title>
+  <desc id="d">Las mismas acciones son servicio con contrato o delito sin él.</desc>
+  <defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9aa4af"/></marker></defs>
+  <rect width="900" height="280" fill="#0d1117"/>
+  <text x="450" y="36" font-size="22" font-weight="700" fill="#e6edf3" text-anchor="middle">Autorización: la línea legal</text>
+  <line x1="400" y1="90" x2="250" y2="150" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="520" y1="90" x2="680" y2="150" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="330" y="40" width="260" height="50" rx="8" fill="#2b2110" stroke="#d29922" stroke-width="2"/>
+  <text x="460" y="59.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">mismas acciones</text>
+  <text x="460" y="80.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">escanear, explotar</text>
+  <rect x="60" y="150" width="300" height="60" rx="8" fill="#12291b" stroke="#3fb950" stroke-width="2"/>
+  <text x="210" y="174.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">CON autorización escrita</text>
+  <text x="210" y="195.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">servicio de pentest</text>
+  <rect x="560" y="150" width="320" height="60" rx="8" fill="#3a1618" stroke="#f85149" stroke-width="2"/>
+  <text x="720" y="174.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">SIN autorización</text>
+  <text x="720" y="195.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">delito (Ley 1273 de 2009)</text>
+  <text x="450" y="250" font-size="15" fill="#9aa4af" text-anchor="middle">El alcance del contrato es sagrado: salir de él puede ser delito</text>
+</svg>

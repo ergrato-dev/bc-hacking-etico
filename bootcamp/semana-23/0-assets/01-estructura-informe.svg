@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330" role="img" aria-labelledby="t d" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title id="t">Estructura de un informe</title>
+  <desc id="d">Secciones para dirección y para técnicos.</desc>
+  <defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9aa4af"/></marker></defs>
+  <rect width="900" height="330" fill="#0d1117"/>
+  <text x="450" y="36" font-size="22" font-weight="700" fill="#e6edf3" text-anchor="middle">Estructura de un informe</text>
+  <line x1="440" y1="104" x2="440" y2="123" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="440" y1="169" x2="440" y2="188" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="440" y1="234" x2="440" y2="253" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="300" y="58" width="280" height="46" rx="8" fill="#12291b" stroke="#3fb950" stroke-width="2"/>
+  <text x="440" y="75.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">resumen ejecutivo</text>
+  <text x="440" y="96.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">dirección</text>
+  <rect x="300" y="123" width="280" height="46" rx="8" fill="#16243d" stroke="#58a6ff" stroke-width="2"/>
+  <text x="440" y="151" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">alcance y metodología</text>
+  <rect x="300" y="188" width="280" height="46" rx="8" fill="#2b2110" stroke="#d29922" stroke-width="2"/>
+  <text x="440" y="205.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">hallazgos detallados</text>
+  <text x="440" y="226.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">técnicos</text>
+  <rect x="300" y="253" width="280" height="46" rx="8" fill="#16243d" stroke="#58a6ff" stroke-width="2"/>
+  <text x="440" y="281" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">conclusiones y anexos</text>
+  <text x="130" y="81" font-size="15" fill="#9aa4af" text-anchor="middle">negocio →</text>
+  <text x="130" y="211" font-size="15" fill="#9aa4af" text-anchor="middle">técnico →</text>
+  <text x="700" y="81" font-size="15" fill="#9aa4af" text-anchor="middle">sin jerga</text>
+  <text x="700" y="211" font-size="15" fill="#9aa4af" text-anchor="middle">CVSS, evidencia</text>
+  <text x="440" y="320" font-size="15" fill="#9aa4af" text-anchor="middle">El informe es el entregable real: comunica qué arreglar</text>
+</svg>
