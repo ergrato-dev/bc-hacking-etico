@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" role="img" aria-labelledby="t d" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title id="t">Session handling</title>
+  <desc id="d">Cuando la sesión caduca durante un ataque, una regla ejecuta la macro de login y reintenta.</desc>
+  <defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9aa4af"/></marker></defs>
+  <rect width="900" height="300" fill="#0d1117"/>
+  <text x="450" y="36" font-size="22" font-weight="700" fill="#e6edf3" text-anchor="middle">Session handling</text>
+  <line x1="240" y1="145" x2="360" y2="145" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="560" y1="145" x2="680" y2="145" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="780" y1="180" x2="780" y2="230" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="780" y1="230" x2="140" y2="230" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="140" y1="230" x2="140" y2="180" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="40" y="110" width="200" height="70" rx="8" fill="#12291b" stroke="#3fb950" stroke-width="2"/>
+  <text x="140" y="139.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Intruder</text>
+  <text x="140" y="160.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">ataque largo</text>
+  <rect x="360" y="110" width="200" height="70" rx="8" fill="#3a1618" stroke="#f85149" stroke-width="2"/>
+  <text x="460" y="150" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">sesión caduca</text>
+  <rect x="680" y="110" width="200" height="70" rx="8" fill="#2b2110" stroke="#d29922" stroke-width="2"/>
+  <text x="780" y="139.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">macro de login</text>
+  <text x="780" y="160.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">reautentica</text>
+  <text x="460" y="265" font-size="15" fill="#9aa4af" text-anchor="middle">La regla reinicia la sesión sola y el ataque continúa</text>
+</svg>

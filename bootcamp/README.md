@@ -1,6 +1,6 @@
 # 🗓️ Índice de semanas
 
-24 semanas de 10 horas (240 horas). Publicadas: 9 de 24.
+24 semanas de 10 horas (240 horas). Publicadas: 14 de 24.
 
 | Semana | Tema | Estado |
 | --- | --- | --- |
@@ -13,11 +13,11 @@
 | [07](semana-07/README.md) | [Escaneo con Nmap](semana-07/README.md) | ✅ |
 | [08](semana-08/README.md) | [Web Hacking I](semana-08/README.md) | ✅ |
 | [09](semana-09/README.md) | [Web Hacking II](semana-09/README.md) | ✅ |
-| 10 | Burp Suite Avanzado | 🚧 |
-| 11 | Pruebas a APIs | 🚧 |
-| 12 | Análisis de Vulnerabilidades | 🚧 |
-| 13 | Introducción a Metasploit | 🚧 |
-| 14 | Explotación Manual | 🚧 |
+| [10](semana-10/README.md) | [Burp Suite Avanzado](semana-10/README.md) | ✅ |
+| [11](semana-11/README.md) | [Pruebas a APIs](semana-11/README.md) | ✅ |
+| [12](semana-12/README.md) | [Análisis de Vulnerabilidades](semana-12/README.md) | ✅ |
+| [13](semana-13/README.md) | [Introducción a Metasploit](semana-13/README.md) | ✅ |
+| [14](semana-14/README.md) | [Explotación Manual](semana-14/README.md) | ✅ |
 | 15 | Ataques a Credenciales | 🚧 |
 | 16 | Escalada de Privilegios en Linux | 🚧 |
 | 17 | Escalada de Privilegios en Windows | 🚧 |

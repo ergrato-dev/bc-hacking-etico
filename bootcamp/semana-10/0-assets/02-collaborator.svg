@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" role="img" aria-labelledby="t d" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title id="t">Burp Collaborator (OOB)</title>
+  <desc id="d">El payload lleva un dominio único; si el objetivo lo contacta, Collaborator lo registra y confirma la vulnerabilidad ciega.</desc>
+  <defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9aa4af"/></marker></defs>
+  <rect width="900" height="320" fill="#0d1117"/>
+  <text x="450" y="36" font-size="22" font-weight="700" fill="#e6edf3" text-anchor="middle">Burp Collaborator (OOB)</text>
+  <line x1="240" y1="155" x2="360" y2="155" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="560" y1="155" x2="700" y2="155" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="40" y="120" width="200" height="70" rx="8" fill="#12291b" stroke="#3fb950" stroke-width="2"/>
+  <text x="140" y="149.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Pentester</text>
+  <text x="140" y="170.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">inyecta dominio OOB</text>
+  <rect x="360" y="120" width="200" height="70" rx="8" fill="#2b2110" stroke="#d29922" stroke-width="2"/>
+  <text x="460" y="149.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Objetivo</text>
+  <text x="460" y="170.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">SSRF ciego</text>
+  <rect x="700" y="120" width="180" height="70" rx="8" fill="#3a1618" stroke="#f85149" stroke-width="2"/>
+  <text x="790" y="149.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Collaborator</text>
+  <text x="790" y="170.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">registra DNS/HTTP</text>
+  <text x="300" y="110" font-size="15" fill="#9aa4af" text-anchor="middle">payload</text>
+  <text x="630" y="110" font-size="15" fill="#9aa4af" text-anchor="middle">el objetivo contacta</text>
+  <text x="460" y="250" font-size="15" fill="#9aa4af" text-anchor="middle">La respuesta no muestra nada, pero la interacción lo confirma</text>
+  <text x="460" y="290" font-size="15" fill="#9aa4af" text-anchor="middle">Libre: interactsh, webhook.site</text>
+</svg>

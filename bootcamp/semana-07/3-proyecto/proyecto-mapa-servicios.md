@@ -1,5 +1,11 @@
 # 🎯 Proyecto: Mapa de servicios de un objetivo
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## 📋 Descripción
 
 Escanearás a fondo un objetivo de laboratorio autorizado y entregarás un **mapa de servicios** con versiones y vulnerabilidades potenciales, en formato de informe.

@@ -10,7 +10,7 @@ Bootcamp completo de ciberseguridad ofensiva diseñado para llevar a los estudia
 
 ---
 
-> 🚧 **En construcción: 9 de 24 semanas publicadas.** Hoy están disponibles las semanas 01 a 09; el resto está pendiente y su temario puede cambiar.
+> 🚧 **En construcción: 14 de 24 semanas publicadas.** Hoy están disponibles las semanas 01 a 14; el resto está pendiente y su temario puede cambiar.
 
 ## 📋 Tabla de Contenidos
 

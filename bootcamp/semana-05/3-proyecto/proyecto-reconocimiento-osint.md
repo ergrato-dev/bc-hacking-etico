@@ -1,5 +1,11 @@
 # 🎯 Proyecto: Informe de reconocimiento pasivo (OSINT)
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## 📋 Descripción
 
 Realizarás un **reconocimiento 100 % pasivo** de un objetivo autorizado y entregarás un informe profesional de footprinting, como el que abre un pentest real (fase *Intelligence Gathering* de PTES).

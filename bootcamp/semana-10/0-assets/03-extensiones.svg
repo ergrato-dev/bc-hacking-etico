@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" role="img" aria-labelledby="t d" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title id="t">Extensiones esenciales</title>
+  <desc id="d">Autorize para control de acceso, Param Miner para parámetros ocultos, JWT Editor para tokens, Turbo Intruder para fuzzing.</desc>
+  <defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9aa4af"/></marker></defs>
+  <rect width="900" height="320" fill="#0d1117"/>
+  <text x="450" y="36" font-size="22" font-weight="700" fill="#e6edf3" text-anchor="middle">Extensiones esenciales</text>
+  <rect x="40" y="70" width="200" height="70" rx="8" fill="#12291b" stroke="#3fb950" stroke-width="2"/>
+  <text x="140" y="99.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Autorize</text>
+  <text x="140" y="120.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">IDOR a escala</text>
+  <rect x="260" y="70" width="200" height="70" rx="8" fill="#12291b" stroke="#3fb950" stroke-width="2"/>
+  <text x="360" y="99.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Param Miner</text>
+  <text x="360" y="120.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">params ocultos</text>
+  <rect x="480" y="70" width="200" height="70" rx="8" fill="#2b2110" stroke="#d29922" stroke-width="2"/>
+  <text x="580" y="99.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">JWT Editor</text>
+  <text x="580" y="120.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">atacar tokens</text>
+  <rect x="700" y="70" width="180" height="70" rx="8" fill="#12291b" stroke="#3fb950" stroke-width="2"/>
+  <text x="790" y="99.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Turbo Intruder</text>
+  <text x="790" y="120.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">fuzzing rápido</text>
+  <text x="460" y="200" font-size="15" fill="#9aa4af" text-anchor="middle">Autorize: Bypassed! = acceso indebido</text>
+  <text x="460" y="235" font-size="15" fill="#9aa4af" text-anchor="middle">Param Miner: encuentra debug=true, X-Forwarded-For...</text>
+  <text x="460" y="285" font-size="15" fill="#9aa4af" text-anchor="middle">JWT Editor: alg:none, confusión RS256/HS256, claims</text>
+</svg>

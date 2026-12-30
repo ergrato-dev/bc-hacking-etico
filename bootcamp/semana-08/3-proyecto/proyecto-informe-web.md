@@ -1,5 +1,11 @@
 # 🎯 Proyecto: Informe de hallazgos de seguridad web
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## 📋 Descripción
 
 A partir de esta semana, tus proyectos se entregan en **formato de informe profesional**, como el de un pentest real. Auditarás una aplicación web vulnerable autorizada y entregarás un **informe de hallazgos** con evidencia, severidad y remediación.

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" role="img" aria-labelledby="t d" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title id="t">Tipos de ataque de Intruder</title>
+  <desc id="d">Sniper una posición a la vez; battering ram el mismo valor; pitchfork parejas; cluster bomb todas las combinaciones.</desc>
+  <defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9aa4af"/></marker></defs>
+  <rect width="900" height="360" fill="#0d1117"/>
+  <text x="450" y="36" font-size="22" font-weight="700" fill="#e6edf3" text-anchor="middle">Tipos de ataque de Intruder</text>
+  <rect x="40" y="70" width="180" height="70" rx="8" fill="#12291b" stroke="#3fb950" stroke-width="2"/>
+  <text x="130" y="99.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Sniper</text>
+  <text x="130" y="120.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">1 posición a la vez</text>
+  <rect x="250" y="70" width="180" height="70" rx="8" fill="#16243d" stroke="#58a6ff" stroke-width="2"/>
+  <text x="340" y="99.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Battering ram</text>
+  <text x="340" y="120.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">mismo valor en todas</text>
+  <rect x="470" y="70" width="180" height="70" rx="8" fill="#2b2110" stroke="#d29922" stroke-width="2"/>
+  <text x="560" y="99.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Pitchfork</text>
+  <text x="560" y="120.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">parejas en paralelo</text>
+  <rect x="690" y="70" width="190" height="70" rx="8" fill="#3a1618" stroke="#f85149" stroke-width="2"/>
+  <text x="785" y="99.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Cluster bomb</text>
+  <text x="785" y="120.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">todas las combinaciones</text>
+  <text x="460" y="210" font-size="15" fill="#9aa4af" text-anchor="middle">Login con lista de usuarios Y de contraseñas = cluster bomb</text>
+  <text x="460" y="250" font-size="15" fill="#9aa4af" text-anchor="middle">Credenciales filtradas (user:pass) = pitchfork</text>
+  <text x="460" y="300" font-size="15" fill="#f0883e" text-anchor="middle">Community estrangula Intruder: usa Turbo Intruder o ffuf</text>
+</svg>
