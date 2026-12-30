@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" role="img" aria-labelledby="t d" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title id="t">Pasivo vs activo</title>
+  <desc id="d">El reconocimiento pasivo consulta a terceros; el activo envía paquetes al objetivo y deja huella en sus logs.</desc>
+  <defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9aa4af"/></marker></defs>
+  <rect width="900" height="360" fill="#0d1117"/>
+  <text x="450" y="36" font-size="22" font-weight="700" fill="#e6edf3" text-anchor="middle">Pasivo vs activo</text>
+  <line x1="260" y1="90" x2="640" y2="90" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="260" y1="120" x2="640" y2="255" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="60" y="60" width="200" height="60" rx="8" fill="#12291b" stroke="#3fb950" stroke-width="2"/>
+  <text x="160" y="95" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Pentester</text>
+  <rect x="640" y="60" width="220" height="60" rx="8" fill="#16243d" stroke="#58a6ff" stroke-width="2"/>
+  <text x="750" y="84.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Terceros</text>
+  <text x="750" y="105.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">Shodan, crt.sh</text>
+  <rect x="640" y="240" width="220" height="60" rx="8" fill="#2b2110" stroke="#d29922" stroke-width="2"/>
+  <text x="750" y="264.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">OBJETIVO</text>
+  <text x="750" y="285.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">sus logs te ven</text>
+  <text x="450" y="78" font-size="15" fill="#3fb950" text-anchor="middle">PASIVO: consulta a terceros</text>
+  <text x="450" y="170" font-size="15" fill="#f0883e" text-anchor="middle">ACTIVO: paquetes directos</text>
+  <text x="450" y="340" font-size="15" fill="#9aa4af" text-anchor="middle">El activo deja huella y exige autorización escrita</text>
+</svg>

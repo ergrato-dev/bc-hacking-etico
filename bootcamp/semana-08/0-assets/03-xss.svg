@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" role="img" aria-labelledby="t d" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title id="t">XSS almacenado</title>
+  <desc id="d">El payload se guarda y se ejecuta en el navegador de cada visitante.</desc>
+  <defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9aa4af"/></marker></defs>
+  <rect width="900" height="320" fill="#0d1117"/>
+  <text x="450" y="36" font-size="22" font-weight="700" fill="#e6edf3" text-anchor="middle">XSS almacenado</text>
+  <line x1="240" y1="70" x2="360" y2="70" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="460" y1="100" x2="460" y2="200" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="560" y1="230" x2="700" y2="230" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="40" y="40" width="200" height="60" rx="8" fill="#3a1618" stroke="#f85149" stroke-width="2"/>
+  <text x="140" y="64.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Atacante</text>
+  <text x="140" y="85.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">deja comentario</text>
+  <rect x="360" y="40" width="200" height="60" rx="8" fill="#2b2110" stroke="#d29922" stroke-width="2"/>
+  <text x="460" y="64.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Base de datos</text>
+  <text x="460" y="85.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">&lt;script&gt;...</text>
+  <rect x="360" y="200" width="200" height="60" rx="8" fill="#16243d" stroke="#58a6ff" stroke-width="2"/>
+  <text x="460" y="235" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Página web</text>
+  <rect x="700" y="200" width="180" height="60" rx="8" fill="#3a1618" stroke="#f85149" stroke-width="2"/>
+  <text x="790" y="224.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Víctima</text>
+  <text x="790" y="245.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">ejecuta script</text>
+  <text x="460" y="300" font-size="15" fill="#9aa4af" text-anchor="middle">XSS ataca al USUARIO; SQLi ataca la BASE DE DATOS</text>
+</svg>

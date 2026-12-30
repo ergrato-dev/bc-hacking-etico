@@ -1,6 +1,6 @@
 # 🗓️ Índice de semanas
 
-24 semanas de 10 horas (240 horas). Publicadas: 4 de 24.
+24 semanas de 10 horas (240 horas). Publicadas: 9 de 24.
 
 | Semana | Tema | Estado |
 | --- | --- | --- |
@@ -8,11 +8,11 @@
 | [02](semana-02/README.md) | [Fundamentos de Redes](semana-02/README.md) | ✅ |
 | [03](semana-03/README.md) | [Linux para Hackers](semana-03/README.md) | ✅ |
 | [04](semana-04/README.md) | [Terminología de Seguridad](semana-04/README.md) | ✅ |
-| 05 | OSINT y Footprinting | 🚧 |
-| 06 | Enumeración Activa | 🚧 |
-| 07 | Escaneo con Nmap | 🚧 |
-| 08 | Web Hacking I | 🚧 |
-| 09 | Web Hacking II | 🚧 |
+| [05](semana-05/README.md) | [OSINT y Footprinting](semana-05/README.md) | ✅ |
+| [06](semana-06/README.md) | [Enumeración Activa](semana-06/README.md) | ✅ |
+| [07](semana-07/README.md) | [Escaneo con Nmap](semana-07/README.md) | ✅ |
+| [08](semana-08/README.md) | [Web Hacking I](semana-08/README.md) | ✅ |
+| [09](semana-09/README.md) | [Web Hacking II](semana-09/README.md) | ✅ |
 | 10 | Burp Suite Avanzado | 🚧 |
 | 11 | Pruebas a APIs | 🚧 |
 | 12 | Análisis de Vulnerabilidades | 🚧 |

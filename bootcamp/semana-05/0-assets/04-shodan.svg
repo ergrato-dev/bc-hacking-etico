@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 340" role="img" aria-labelledby="t d" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title id="t">Shodan: servicios expuestos</title>
+  <desc id="d">Shodan escanea toda internet y guarda banners; el pentester solo consulta su base.</desc>
+  <defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9aa4af"/></marker></defs>
+  <rect width="900" height="340" fill="#0d1117"/>
+  <text x="450" y="36" font-size="22" font-weight="700" fill="#e6edf3" text-anchor="middle">Shodan: servicios expuestos</text>
+  <line x1="220" y1="172" x2="360" y2="172" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="560" y1="160" x2="700" y2="85" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="560" y1="172" x2="700" y2="165" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="560" y1="185" x2="700" y2="245" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="40" y="140" width="180" height="64" rx="8" fill="#12291b" stroke="#3fb950" stroke-width="2"/>
+  <text x="130" y="166.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Pentester</text>
+  <text x="130" y="187.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">consulta</text>
+  <rect x="360" y="140" width="200" height="64" rx="8" fill="#16243d" stroke="#58a6ff" stroke-width="2"/>
+  <text x="460" y="166.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Shodan</text>
+  <text x="460" y="187.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">base de banners</text>
+  <rect x="700" y="60" width="180" height="50" rx="8" fill="#16243d" stroke="#58a6ff" stroke-width="2"/>
+  <text x="790" y="90" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">servidor web</text>
+  <rect x="700" y="140" width="180" height="50" rx="8" fill="#3a1618" stroke="#f85149" stroke-width="2"/>
+  <text x="790" y="170" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">RDP :3389</text>
+  <rect x="700" y="220" width="180" height="50" rx="8" fill="#3a1618" stroke="#f85149" stroke-width="2"/>
+  <text x="790" y="250" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">MongoDB :27017</text>
+  <text x="280" y="130" font-size="15" fill="#9aa4af" text-anchor="middle">consulta pasiva</text>
+  <text x="460" y="300" font-size="15" fill="#3fb950" text-anchor="middle">Shodan ya escaneó: tú no envías nada al objetivo</text>
+</svg>

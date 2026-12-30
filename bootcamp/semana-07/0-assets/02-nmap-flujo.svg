@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 370" role="img" aria-labelledby="t d" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title id="t">Estrategia de escaneo por fases</title>
+  <desc id="d">Descubrir hosts, escaneo rápido, todos los puertos, y profundizar solo en los abiertos.</desc>
+  <defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9aa4af"/></marker></defs>
+  <rect width="900" height="370" fill="#0d1117"/>
+  <text x="450" y="36" font-size="22" font-weight="700" fill="#e6edf3" text-anchor="middle">Estrategia de escaneo por fases</text>
+  <line x1="460" y1="105" x2="460" y2="135" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="460" y1="185" x2="460" y2="215" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="460" y1="265" x2="460" y2="295" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="330" y="55" width="260" height="50" rx="8" fill="#12291b" stroke="#3fb950" stroke-width="2"/>
+  <text x="460" y="74.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">1. Descubrir hosts</text>
+  <text x="460" y="95.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">nmap -sn</text>
+  <rect x="330" y="135" width="260" height="50" rx="8" fill="#16243d" stroke="#58a6ff" stroke-width="2"/>
+  <text x="460" y="154.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">2. Escaneo rápido</text>
+  <text x="460" y="175.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">nmap -F -T4</text>
+  <rect x="330" y="215" width="260" height="50" rx="8" fill="#16243d" stroke="#58a6ff" stroke-width="2"/>
+  <text x="460" y="234.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">3. Todos los puertos</text>
+  <text x="460" y="255.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">nmap -p- -oA full</text>
+  <rect x="330" y="295" width="260" height="50" rx="8" fill="#2b2110" stroke="#d29922" stroke-width="2"/>
+  <text x="460" y="314.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">4. Profundo en abiertos</text>
+  <text x="460" y="335.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">nmap -sV -sC -p ...</text>
+  <text x="150" y="240" font-size="15" fill="#9aa4af" text-anchor="middle">-p- con -sV</text>
+  <text x="150" y="260" font-size="15" fill="#9aa4af" text-anchor="middle">a la vez = lento</text>
+</svg>

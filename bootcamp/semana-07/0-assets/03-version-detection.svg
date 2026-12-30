@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" role="img" aria-labelledby="t d" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title id="t">De la versión al exploit</title>
+  <desc id="d">La detección de versión lleva a buscar exploits conocidos.</desc>
+  <defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9aa4af"/></marker></defs>
+  <rect width="900" height="300" fill="#0d1117"/>
+  <text x="450" y="36" font-size="22" font-weight="700" fill="#e6edf3" text-anchor="middle">De la versión al exploit</text>
+  <line x1="270" y1="150" x2="360" y2="150" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="590" y1="150" x2="680" y2="150" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="40" y="120" width="230" height="60" rx="8" fill="#12291b" stroke="#3fb950" stroke-width="2"/>
+  <text x="155" y="144.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">nmap -sV</text>
+  <text x="155" y="165.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">Apache 2.4.49</text>
+  <rect x="360" y="120" width="230" height="60" rx="8" fill="#16243d" stroke="#58a6ff" stroke-width="2"/>
+  <text x="475" y="144.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">searchsploit</text>
+  <text x="475" y="165.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">apache 2.4.49</text>
+  <rect x="680" y="120" width="200" height="60" rx="8" fill="#2b2110" stroke="#d29922" stroke-width="2"/>
+  <text x="780" y="144.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">exploit</text>
+  <text x="780" y="165.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">semanas 13-14</text>
+  <text x="460" y="250" font-size="15" fill="#f0883e" text-anchor="middle">Una versión vulnerable puede estar parcheada: verifica antes de afirmar</text>
+</svg>

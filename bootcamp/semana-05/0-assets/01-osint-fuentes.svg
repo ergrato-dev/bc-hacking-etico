@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" role="img" aria-labelledby="t d" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title id="t">Fuentes de OSINT</title>
+  <desc id="d">El reconocimiento pasivo reúne datos de DNS, buscadores, redes sociales, Shodan, certificados y brechas, sin tocar al objetivo.</desc>
+  <defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9aa4af"/></marker></defs>
+  <rect width="900" height="400" fill="#0d1117"/>
+  <text x="450" y="36" font-size="22" font-weight="700" fill="#e6edf3" text-anchor="middle">Fuentes de OSINT</text>
+  <line x1="140" y1="96" x2="400" y2="165" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="460" y1="96" x2="460" y2="165" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="780" y1="96" x2="520" y2="165" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="140" y1="300" x2="400" y2="235" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="460" y1="300" x2="460" y2="235" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="780" y1="300" x2="520" y2="235" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="360" y="165" width="200" height="70" rx="8" fill="#2b2110" stroke="#d29922" stroke-width="2"/>
+  <text x="460" y="194.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">OBJETIVO</text>
+  <text x="460" y="215.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">empresa.com</text>
+  <rect x="40" y="40" width="200" height="56" rx="8" fill="#16243d" stroke="#58a6ff" stroke-width="2"/>
+  <text x="140" y="62.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">DNS / WHOIS</text>
+  <text x="140" y="83.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">dominios, IP</text>
+  <rect x="360" y="40" width="200" height="56" rx="8" fill="#16243d" stroke="#58a6ff" stroke-width="2"/>
+  <text x="460" y="62.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Buscadores</text>
+  <text x="460" y="83.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">dorks, PDF</text>
+  <rect x="680" y="40" width="200" height="56" rx="8" fill="#16243d" stroke="#58a6ff" stroke-width="2"/>
+  <text x="780" y="62.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Shodan / Censys</text>
+  <text x="780" y="83.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">servicios</text>
+  <rect x="40" y="300" width="200" height="56" rx="8" fill="#16243d" stroke="#58a6ff" stroke-width="2"/>
+  <text x="140" y="322.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Redes sociales</text>
+  <text x="140" y="343.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">personas</text>
+  <rect x="360" y="300" width="200" height="56" rx="8" fill="#16243d" stroke="#58a6ff" stroke-width="2"/>
+  <text x="460" y="322.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Cert. Transparency</text>
+  <text x="460" y="343.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">subdominios</text>
+  <rect x="680" y="300" width="200" height="56" rx="8" fill="#16243d" stroke="#58a6ff" stroke-width="2"/>
+  <text x="780" y="322.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Brechas / GitHub</text>
+  <text x="780" y="343.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">fugas</text>
+  <text x="460" y="385" font-size="15" fill="#9aa4af" text-anchor="middle">Ninguna flecha toca al objetivo: todo viene de terceros</text>
+</svg>

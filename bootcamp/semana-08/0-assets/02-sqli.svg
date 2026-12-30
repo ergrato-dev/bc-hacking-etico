@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" role="img" aria-labelledby="t d" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title id="t">Inyección SQL</title>
+  <desc id="d">La entrada del usuario se concatena a la consulta y cambia su lógica.</desc>
+  <defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9aa4af"/></marker></defs>
+  <rect width="900" height="320" fill="#0d1117"/>
+  <text x="450" y="36" font-size="22" font-weight="700" fill="#e6edf3" text-anchor="middle">Inyección SQL</text>
+  <line x1="460" y1="100" x2="460" y2="150" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="460" y1="210" x2="460" y2="250" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="300" y="40" width="320" height="60" rx="8" fill="#3a1618" stroke="#f85149" stroke-width="2"/>
+  <text x="460" y="75" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">entrada: ' OR '1'='1</text>
+  <rect x="160" y="150" width="600" height="60" rx="8" fill="#2b2110" stroke="#d29922" stroke-width="2"/>
+  <text x="460" y="185" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">SELECT * FROM usuarios WHERE nombre='' OR '1'='1'</text>
+  <rect x="300" y="250" width="320" height="46" rx="8" fill="#3a1618" stroke="#f85149" stroke-width="2"/>
+  <text x="460" y="278" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">devuelve TODOS los usuarios</text>
+  <text x="460" y="130" font-size="15" fill="#9aa4af" text-anchor="middle">la comilla rompe y 1=1 siempre es verdadero</text>
+</svg>
