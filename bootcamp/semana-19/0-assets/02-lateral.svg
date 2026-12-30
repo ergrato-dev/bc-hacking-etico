@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 280" role="img" aria-labelledby="t d" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title id="t">Movimiento lateral</title>
+  <desc id="d">Saltar de equipo en equipo recogiendo credenciales hasta el DC.</desc>
+  <defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9aa4af"/></marker></defs>
+  <rect width="900" height="280" fill="#0d1117"/>
+  <text x="450" y="36" font-size="22" font-weight="700" fill="#e6edf3" text-anchor="middle">Movimiento lateral</text>
+  <line x1="210" y1="142" x2="330" y2="142" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="510" y1="142" x2="630" y2="142" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="30" y="110" width="180" height="64" rx="8" fill="#2b2110" stroke="#d29922" stroke-width="2"/>
+  <text x="120" y="136.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">PC usuario</text>
+  <text x="120" y="157.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">creds</text>
+  <rect x="330" y="110" width="180" height="64" rx="8" fill="#2b2110" stroke="#d29922" stroke-width="2"/>
+  <text x="420" y="136.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">servidor</text>
+  <text x="420" y="157.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">más creds</text>
+  <rect x="630" y="110" width="180" height="64" rx="8" fill="#3a1618" stroke="#f85149" stroke-width="2"/>
+  <text x="720" y="136.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">DC</text>
+  <text x="720" y="157.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">Domain Admin</text>
+  <text x="270" y="100" font-size="15" fill="#9aa4af" text-anchor="middle">PtH / PtT</text>
+  <text x="570" y="100" font-size="15" fill="#9aa4af" text-anchor="middle">PtH / PtT</text>
+  <text x="460" y="230" font-size="15" fill="#9aa4af" text-anchor="middle">NetExec "Pwn3d!" = acceso admin. BloodHound marcó el camino</text>
+</svg>

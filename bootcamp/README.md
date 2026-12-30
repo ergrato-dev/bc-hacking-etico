@@ -1,6 +1,6 @@
 # 🗓️ Índice de semanas
 
-24 semanas de 10 horas (240 horas). Publicadas: 14 de 24.
+24 semanas de 10 horas (240 horas). Publicadas: 19 de 24.
 
 | Semana | Tema | Estado |
 | --- | --- | --- |
@@ -18,11 +18,11 @@
 | [12](semana-12/README.md) | [Análisis de Vulnerabilidades](semana-12/README.md) | ✅ |
 | [13](semana-13/README.md) | [Introducción a Metasploit](semana-13/README.md) | ✅ |
 | [14](semana-14/README.md) | [Explotación Manual](semana-14/README.md) | ✅ |
-| 15 | Ataques a Credenciales | 🚧 |
-| 16 | Escalada de Privilegios en Linux | 🚧 |
-| 17 | Escalada de Privilegios en Windows | 🚧 |
-| 18 | Active Directory I | 🚧 |
-| 19 | Active Directory II | 🚧 |
+| [15](semana-15/README.md) | [Ataques a Credenciales](semana-15/README.md) | ✅ |
+| [16](semana-16/README.md) | [Escalada de Privilegios en Linux](semana-16/README.md) | ✅ |
+| [17](semana-17/README.md) | [Escalada de Privilegios en Windows](semana-17/README.md) | ✅ |
+| [18](semana-18/README.md) | [Active Directory I](semana-18/README.md) | ✅ |
+| [19](semana-19/README.md) | [Active Directory II](semana-19/README.md) | ✅ |
 | 20 | Post-Explotación | 🚧 |
 | 21 | Contenedores y Nube | 🚧 |
 | 22 | Aplicaciones con LLM | 🚧 |

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" role="img" aria-labelledby="t d" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title id="t">Defensa de Active Directory</title>
+  <desc id="d">Contraseñas de servicio fuertes, gMSA, LAPS, monitorización.</desc>
+  <defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9aa4af"/></marker></defs>
+  <rect width="900" height="300" fill="#0d1117"/>
+  <text x="450" y="36" font-size="22" font-weight="700" fill="#e6edf3" text-anchor="middle">Defensa de Active Directory</text>
+  <rect x="40" y="70" width="230" height="56" rx="8" fill="#12291b" stroke="#3fb950" stroke-width="2"/>
+  <text x="155" y="92.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">contraseñas 25+ / gMSA</text>
+  <text x="155" y="113.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">frena Kerberoasting</text>
+  <rect x="300" y="70" width="230" height="56" rx="8" fill="#12291b" stroke="#3fb950" stroke-width="2"/>
+  <text x="415" y="92.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">preautenticación</text>
+  <text x="415" y="113.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">frena AS-REP</text>
+  <rect x="560" y="70" width="230" height="56" rx="8" fill="#12291b" stroke="#3fb950" stroke-width="2"/>
+  <text x="675" y="92.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">LAPS</text>
+  <text x="675" y="113.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">admin local único</text>
+  <rect x="160" y="160" width="230" height="56" rx="8" fill="#12291b" stroke="#3fb950" stroke-width="2"/>
+  <text x="275" y="182.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">tier model / PAW</text>
+  <text x="275" y="203.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">limita lateral</text>
+  <rect x="440" y="160" width="260" height="56" rx="8" fill="#2b2110" stroke="#d29922" stroke-width="2"/>
+  <text x="570" y="182.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">monitorización 4769/4625</text>
+  <text x="570" y="203.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">detecta ataques</text>
+  <text x="460" y="250" font-size="15" fill="#9aa4af" text-anchor="middle">La defensa más barata: contraseñas de servicio largas (hash incrackeable)</text>
+</svg>

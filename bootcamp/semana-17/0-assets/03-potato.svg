@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 280" role="img" aria-labelledby="t d" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title id="t">Ataques potato</title>
+  <desc id="d">SeImpersonate permite robar el token de SYSTEM.</desc>
+  <defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9aa4af"/></marker></defs>
+  <rect width="900" height="280" fill="#0d1117"/>
+  <text x="450" y="36" font-size="22" font-weight="700" fill="#e6edf3" text-anchor="middle">Ataques potato</text>
+  <line x1="270" y1="140" x2="380" y2="140" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="600" y1="140" x2="700" y2="140" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="40" y="105" width="230" height="70" rx="8" fill="#2b2110" stroke="#d29922" stroke-width="2"/>
+  <text x="155" y="134.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">SeImpersonate</text>
+  <text x="155" y="155.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">cuenta de servicio</text>
+  <rect x="380" y="105" width="220" height="70" rx="8" fill="#12291b" stroke="#3fb950" stroke-width="2"/>
+  <text x="490" y="134.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">potato</text>
+  <text x="490" y="155.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">PrintSpoofer / Juicy</text>
+  <rect x="700" y="105" width="180" height="70" rx="8" fill="#3a1618" stroke="#f85149" stroke-width="2"/>
+  <text x="790" y="145" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">SYSTEM</text>
+  <text x="460" y="225" font-size="15" fill="#9aa4af" text-anchor="middle">Fuerza a un proceso de SYSTEM a autenticarse; roba su token</text>
+  <text x="460" y="255" font-size="15" fill="#9aa4af" text-anchor="middle">Variante según la versión de Windows</text>
+</svg>

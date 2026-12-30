@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" role="img" aria-labelledby="t d" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title id="t">Ataques online</title>
+  <desc id="d">Fuerza bruta, spraying y stuffing contra servicios en vivo.</desc>
+  <defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9aa4af"/></marker></defs>
+  <rect width="900" height="320" fill="#0d1117"/>
+  <text x="450" y="36" font-size="22" font-weight="700" fill="#e6edf3" text-anchor="middle">Ataques online</text>
+  <line x1="300" y1="90" x2="560" y2="160" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="300" y1="170" x2="560" y2="170" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="300" y1="250" x2="560" y2="180" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="40" y="60" width="260" height="60" rx="8" fill="#3a1618" stroke="#f85149" stroke-width="2"/>
+  <text x="170" y="84.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">fuerza bruta</text>
+  <text x="170" y="105.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">muchas claves × 1 usuario</text>
+  <rect x="40" y="140" width="260" height="60" rx="8" fill="#2b2110" stroke="#d29922" stroke-width="2"/>
+  <text x="170" y="164.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">spraying</text>
+  <text x="170" y="185.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">1 clave común × muchos</text>
+  <rect x="40" y="220" width="260" height="60" rx="8" fill="#2b2110" stroke="#d29922" stroke-width="2"/>
+  <text x="170" y="244.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">stuffing</text>
+  <text x="170" y="265.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">credenciales filtradas</text>
+  <rect x="560" y="140" width="300" height="60" rx="8" fill="#16243d" stroke="#58a6ff" stroke-width="2"/>
+  <text x="710" y="164.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">servicio en vivo</text>
+  <text x="710" y="185.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">SSH, RDP, web, SMB</text>
+  <text x="430" y="120" font-size="15" fill="#9aa4af" text-anchor="middle">ruidoso, en logs</text>
+  <text x="460" y="305" font-size="15" fill="#9aa4af" text-anchor="middle">Defensa: MFA, lockout, CAPTCHA, detección de spraying</text>
+</svg>

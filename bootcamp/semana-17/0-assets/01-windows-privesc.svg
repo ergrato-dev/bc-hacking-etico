@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 280" role="img" aria-labelledby="t d" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title id="t">El objetivo: SYSTEM</title>
+  <desc id="d">De un usuario limitado a Administrador y a SYSTEM.</desc>
+  <defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9aa4af"/></marker></defs>
+  <rect width="900" height="280" fill="#0d1117"/>
+  <text x="450" y="36" font-size="22" font-weight="700" fill="#e6edf3" text-anchor="middle">El objetivo: SYSTEM</text>
+  <line x1="260" y1="145" x2="360" y2="145" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="560" y1="145" x2="680" y2="145" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="40" y="110" width="220" height="70" rx="8" fill="#2b2110" stroke="#d29922" stroke-width="2"/>
+  <text x="150" y="139.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">usuario limitado</text>
+  <text x="150" y="160.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">token reducido</text>
+  <rect x="360" y="110" width="200" height="70" rx="8" fill="#16243d" stroke="#58a6ff" stroke-width="2"/>
+  <text x="460" y="139.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Administrador</text>
+  <text x="460" y="160.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">sin elevar (UAC)</text>
+  <rect x="680" y="110" width="200" height="70" rx="8" fill="#3a1618" stroke="#f85149" stroke-width="2"/>
+  <text x="780" y="139.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">SYSTEM</text>
+  <text x="780" y="160.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">control total</text>
+  <text x="460" y="230" font-size="15" fill="#9aa4af" text-anchor="middle">SeImpersonate habilitado → camino casi seguro a SYSTEM (potato)</text>
+</svg>

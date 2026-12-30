@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" role="img" aria-labelledby="t d" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title id="t">Hashes de contraseñas</title>
+  <desc id="d">El sistema guarda el hash, no la contraseña; el atacante debe crackearlo.</desc>
+  <defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9aa4af"/></marker></defs>
+  <rect width="900" height="300" fill="#0d1117"/>
+  <text x="450" y="36" font-size="22" font-weight="700" fill="#e6edf3" text-anchor="middle">Hashes de contraseñas</text>
+  <line x1="240" y1="140" x2="360" y2="140" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="40" y="110" width="200" height="60" rx="8" fill="#12291b" stroke="#3fb950" stroke-width="2"/>
+  <text x="140" y="134.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">contraseña</text>
+  <text x="140" y="155.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">Verano2026!</text>
+  <rect x="360" y="110" width="160" height="60" rx="8" fill="#2b2110" stroke="#d29922" stroke-width="2"/>
+  <text x="440" y="134.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">H(salt+pass)</text>
+  <text x="440" y="155.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">irreversible</text>
+  <rect x="640" y="110" width="240" height="60" rx="8" fill="#12291b" stroke="#3fb950" stroke-width="2"/>
+  <text x="760" y="134.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">hash almacenado</text>
+  <text x="760" y="155.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">$6$...  o  NTLM</text>
+  <text x="440" y="100" font-size="15" fill="#9aa4af" text-anchor="middle">una vía</text>
+  <text x="460" y="220" font-size="15" fill="#9aa4af" text-anchor="middle">Sin salt (NTLM) → rainbow tables. Con salt (bcrypt) → de uno en uno</text>
+  <text x="460" y="255" font-size="15" fill="#9aa4af" text-anchor="middle">bcrypt/Argon2 son lentos a propósito: frustran la fuerza bruta</text>
+</svg>

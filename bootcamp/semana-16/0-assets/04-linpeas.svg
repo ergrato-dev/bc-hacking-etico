@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" role="img" aria-labelledby="t d" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title id="t">Enumeración automatizada</title>
+  <desc id="d">linpeas resalta vectores por color; tú confirmas y entiendes.</desc>
+  <defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9aa4af"/></marker></defs>
+  <rect width="900" height="300" fill="#0d1117"/>
+  <text x="450" y="36" font-size="22" font-weight="700" fill="#e6edf3" text-anchor="middle">Enumeración automatizada</text>
+  <line x1="240" y1="130" x2="380" y2="90" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="240" y1="160" x2="380" y2="170" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="600" y1="85" x2="720" y2="130" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="600" y1="175" x2="720" y2="150" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="40" y="110" width="200" height="70" rx="8" fill="#12291b" stroke="#3fb950" stroke-width="2"/>
+  <text x="140" y="139.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">linpeas / pspy</text>
+  <text x="140" y="160.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">enumera</text>
+  <rect x="380" y="60" width="220" height="50" rx="8" fill="#3a1618" stroke="#f85149" stroke-width="2"/>
+  <text x="490" y="79.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">rojo/amarillo</text>
+  <text x="490" y="100.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">99% PE vector</text>
+  <rect x="380" y="150" width="220" height="50" rx="8" fill="#2b2110" stroke="#d29922" stroke-width="2"/>
+  <text x="490" y="169.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">amarillo</text>
+  <text x="490" y="190.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">a revisar</text>
+  <rect x="720" y="110" width="160" height="70" rx="8" fill="#12291b" stroke="#3fb950" stroke-width="2"/>
+  <text x="800" y="139.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">tú confirmas</text>
+  <text x="800" y="160.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">y entiendes</text>
+  <text x="460" y="265" font-size="15" fill="#9aa4af" text-anchor="middle">"linpeas lo marcó" no es un informe: explica el vector</text>
+</svg>

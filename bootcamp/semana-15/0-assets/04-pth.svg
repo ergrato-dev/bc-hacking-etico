@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" role="img" aria-labelledby="t d" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title id="t">Pass-the-hash</title>
+  <desc id="d">Con NTLM basta el hash para autenticarse, sin crackearlo.</desc>
+  <defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9aa4af"/></marker></defs>
+  <rect width="900" height="300" fill="#0d1117"/>
+  <text x="450" y="36" font-size="22" font-weight="700" fill="#e6edf3" text-anchor="middle">Pass-the-hash</text>
+  <line x1="260" y1="145" x2="420" y2="145" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="620" y1="145" x2="720" y2="145" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="40" y="110" width="220" height="70" rx="8" fill="#3a1618" stroke="#f85149" stroke-width="2"/>
+  <text x="150" y="139.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">hash NTLM robado</text>
+  <text x="150" y="160.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">de SAM/LSASS</text>
+  <rect x="420" y="110" width="200" height="70" rx="8" fill="#2b2110" stroke="#d29922" stroke-width="2"/>
+  <text x="520" y="139.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">autenticación</text>
+  <text x="520" y="160.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">sin contraseña</text>
+  <rect x="720" y="110" width="180" height="70" rx="8" fill="#3a1618" stroke="#f85149" stroke-width="2"/>
+  <text x="810" y="139.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">acceso</text>
+  <text x="810" y="160.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">nuevo sistema</text>
+  <text x="460" y="235" font-size="15" fill="#9aa4af" text-anchor="middle">NTLM no exige la contraseña: el hash ES la credencial</text>
+  <text x="460" y="270" font-size="15" fill="#9aa4af" text-anchor="middle">Por eso un hash NTLM robado vale tanto (Responder, Mimikatz)</text>
+</svg>
